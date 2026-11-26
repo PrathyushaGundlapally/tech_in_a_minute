@@ -64,7 +64,7 @@ class Ranker:
 
 
 def select(stories: list[Story], profile: dict, limit: int, per_kind: int, skip_keys: set[str],
-           skip_titles: list[str]) -> list[Story]:
+           skip_titles: list[str], per_kind_override: dict | None = None, min_noisy: float = 0.5) -> list[Story]:
     from .dedupe import jaccard
     r = Ranker(profile)
     keep = []
@@ -72,7 +72,7 @@ def select(stories: list[Story], profile: dict, limit: int, per_kind: int, skip_
         r.score(s)
         if s.breakdown["profile"] <= 0:
             continue  # off-topic for this team
-        if any(i.require_match for i in s.items) and all(i.require_match for i in s.items) and s.breakdown["profile"] < 0.3:
+        if any(i.require_match for i in s.items) and all(i.require_match for i in s.items) and s.breakdown["profile"] < min_noisy:
             continue
         if any(i.key in skip_keys for i in s.items):
             continue  # already made a card for this on a previous day
@@ -83,7 +83,7 @@ def select(stories: list[Story], profile: dict, limit: int, per_kind: int, skip_
     out, counts = [], {}
     for s in keep:
         k = s.lead.kind
-        if counts.get(k, 0) >= per_kind:
+        if counts.get(k, 0) >= (per_kind_override or {}).get(k, per_kind):
             continue
         counts[k] = counts.get(k, 0) + 1
         out.append(s)

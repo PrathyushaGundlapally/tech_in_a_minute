@@ -93,7 +93,8 @@ def main() -> int:
 
     hist = load_history()
     picked = select(stories, cfg["profile"], int(run["max_cards_per_day"]), int(run["max_per_source_kind"]),
-                    skip_keys=set(hist["keys"]), skip_titles=[t[0] for t in hist["titles"]])
+                    skip_keys=set(hist["keys"]), skip_titles=[t[0] for t in hist["titles"]],
+                    per_kind_override=run.get("max_per_kind_override"), min_noisy=float(run.get("min_profile_noisy", 0.5)))
 
     if args.dry_run:
         for s in picked:
@@ -104,6 +105,7 @@ def main() -> int:
     audience = cfg["profile"]["audience"]
     min_words = int(run["min_source_words"])
     cards: list[dict] = []
+    thin = rejected = 0
     for s in picked:
         if len(cards) >= int(run["max_cards_per_day"]):
             break
@@ -111,6 +113,7 @@ def main() -> int:
             enrich(s.lead, min_words)
         if len(s.combined_text().split()) < min_words:
             log.info("skip (thin source text): %s", s.lead.title[:70])
+            thin += 1
             continue
         card = write_card(s, llm, audience)
         if card:
@@ -118,6 +121,8 @@ def main() -> int:
             for it in s.items:
                 hist["keys"][it.key] = date
             hist["titles"].append([s.lead.title, date])
+        else:
+            rejected += 1
 
     # within a day: act now > watch > skip, then score
     rank = {"act now": 0, "watch": 1, "skip": 2}
@@ -135,6 +140,25 @@ def main() -> int:
     if not args.fixtures:
         save_history(hist, int(run["history_days"]))
     log.info("wrote %d cards to %s (%d LLM calls)", len(cards), out.relative_to(ROOT), llm.calls)
+
+    llm_errors = getattr(llm, "errors", [])
+    summary = [
+        "## Tech in a minute run",
+        f"- Items collected: **{len(items)}** (from {len({i.source for i in items})} sources)",
+        f"- Stories after merging duplicates: **{len(stories)}**",
+        f"- On-topic stories picked for cards: **{len(picked)}**",
+        f"- Skipped for too little source text: {thin}",
+        f"- Card failed (LLM error or broke the rules twice): {rejected}",
+        f"- **Cards written: {len(cards)}** ({llm.calls} LLM calls)",
+    ]
+    if llm_errors:
+        summary.append(f"- First LLM error: `{llm_errors[0][:300]}`")
+    if not os.getenv("GEMINI_API_KEY") and not args.mock_llm:
+        summary.append("- **GEMINI_API_KEY is not set.** Add it under Settings > Secrets and variables > Actions.")
+    print("\n".join(summary))
+    if os.getenv("GITHUB_STEP_SUMMARY"):
+        with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
+            f.write("\n".join(summary) + "\n")
 
     if not args.no_notify and not args.fixtures and cards:
         post_top(cards, int(cfg.get("notify", {}).get("top_n", 5)), date)

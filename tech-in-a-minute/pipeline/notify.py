@@ -33,13 +33,23 @@ def post_top(cards: list[dict], n: int, date: str) -> None:
 
     teams = os.getenv("TEAMS_WEBHOOK_URL")
     if teams:
-        # Teams workflows/incoming webhooks accept simple markdown text in a MessageCard
-        md = text.replace("*", "**")
-        import re
-        md = re.sub(r"<([^|>]+)\|([^>]+)>", r"[\2](\1)", md).replace("\n", "\n\n")
+        # Teams "Workflows" webhooks (Power Automate) expect an Adaptive Card wrapped in a message.
+        body = [{"type": "TextBlock", "size": "Large", "weight": "Bolder", "wrap": True,
+                 "text": f"Tech in a minute: top {len(top)} for {date}"}]
+        for c in top:
+            link = f"{site}/#card={c['id']}" if site else c["sources"][0]["url"]
+            body.append({"type": "TextBlock", "wrap": True, "spacing": "Medium",
+                         "text": f"{ICON.get(c['label'], '•')} **[{c['title']}]({link})**"})
+            body.append({"type": "TextBlock", "wrap": True, "spacing": "None", "isSubtle": True, "text": c["hook"]})
+        card = {"$schema": "http://adaptivecards.io/schemas/adaptive-card.json", "type": "AdaptiveCard",
+                "version": "1.4", "body": body}
+        if site:
+            card["actions"] = [{"type": "Action.OpenUrl", "title": "Open the full deck", "url": site}]
+        payload = {"type": "message", "attachments": [
+            {"contentType": "application/vnd.microsoft.card.adaptive", "contentUrl": None, "content": card}]}
         try:
-            requests.post(teams, json={"@type": "MessageCard", "@context": "https://schema.org/extensions",
-                                       "summary": "Tech in a minute", "text": md}, timeout=20).raise_for_status()
-            log.info("posted to Teams")
+            r = requests.post(teams, json=payload, timeout=30)
+            r.raise_for_status()
+            log.info("posted to Teams (%s)", r.status_code)
         except Exception as e:
             log.warning("Teams post failed: %s", e)
