@@ -1,0 +1,106 @@
+# Tech in a minute: all the knobs live here.
+
+run:
+  lookback_hours: 36        # how far back the daily job collects
+  max_cards_per_day: 15     # top-ranked stories sent to the LLM
+  max_per_source_kind: 4    # diversity: at most N cards from rss/arxiv/hn/github/hf in one day
+  min_source_words: 40      # drop a story if we can't get at least this much source text
+  history_days: 45          # remember published stories this long to avoid repeats
+
+llm:
+  # Tried in order; a provider is skipped if its key/endpoint is missing or it fails.
+  order: [gemini, groq, ollama]
+  gemini_model: gemini-flash-latest      # free tier; swap for gemini-2.5-flash etc. if needed
+  groq_model: llama-3.3-70b-versatile
+  ollama_model: qwen2.5:7b-instruct
+  ollama_url: http://localhost:11434
+  temperature: 0.3
+  seconds_between_calls: 6               # keeps under free-tier requests-per-minute limits
+
+dedupe:
+  embed_model: BAAI/bge-small-en-v1.5    # ~130 MB, runs on CPU inside the Actions job
+  similarity: 0.86                       # cosine above this = same story
+
+# Relevance profile. weight = how much a topic matters (0..1). Keywords are case-insensitive
+# and matched as whole words/phrases against title + text.
+profile:
+  audience: >-
+    Data scientists and AI engineers in pharma analytics. They build GenAI apps and agents,
+    ML models on Databricks/PySpark, and explain models with SHAP. Busy; want what's new and usable.
+  topics:
+    - name: AI models
+      weight: 1.0
+      keywords: [llm, large language model, gpt, gemini, claude, llama, qwen, mistral, deepseek, open-weight, open weights, frontier model, reasoning model, multimodal, foundation model, small language model, slm, mixture of experts, moe]
+    - name: Agents & MCP
+      weight: 1.0
+      keywords: [agent, agents, agentic, mcp, model context protocol, tool use, tool calling, function calling, multi-agent, a2a, computer use, browser agent, copilot]
+    - name: LLM evaluation
+      weight: 0.9
+      keywords: [eval, evals, evaluation, benchmark, llm-as-a-judge, llm as a judge, hallucination, guardrails, red teaming, observability, tracing]
+    - name: RAG & retrieval
+      weight: 0.9
+      keywords: [rag, retrieval-augmented, retrieval augmented, vector search, vector database, embeddings, reranker, reranking, knowledge graph, graphrag, semantic search, chunking]
+    - name: ML research
+      weight: 0.8
+      keywords: [fine-tuning, fine tuning, lora, rlhf, dpo, reinforcement learning, distillation, quantization, inference, speculative decoding, test-time compute, transformer, diffusion, context window, long context, interpretability]
+    - name: Data engineering
+      weight: 0.8
+      keywords: [spark, pyspark, delta lake, iceberg, lakehouse, dbt, airflow, data pipeline, etl, duckdb, polars, unity catalog, streaming, kafka, data quality, feature store]
+    - name: Dev tools
+      weight: 0.7
+      keywords: [ide, coding assistant, code generation, vs code, cursor, github copilot, sdk, cli, open source, python, api, framework, langchain, langgraph, llamaindex, dspy]
+    - name: Explainability & ML practice
+      weight: 0.7
+      keywords: [shap, explainability, explainable ai, xai, conformal prediction, uncertainty, causal inference, mlops, model monitoring, drift, automl]
+  # Small extra boost for the team's own stack (added on top of topic score).
+  stack_boost: 0.15
+  stack_keywords: [databricks, genie, ai/bi, mosaic, mlflow, copilot studio, power platform, azure openai, microsoft fabric, pyspark, shap, unity catalog]
+  domain_boost: 0.1
+  domain_keywords: [pharma, pharmaceutical, life sciences, clinical trial, real-world evidence, rwe, oncology, cancer, hiv, prep, drug discovery, fda, healthcare ai, patient]
+  # Stories mentioning these get pushed down.
+  negative_keywords: [crypto, bitcoin, nft, stock price, earnings call, lawsuit, layoffs, smartphone, gaming console]
+
+sources:
+  rss:
+    # quality: 0..1 how much we trust/value this source. require_match: only keep items that hit a profile topic.
+    - {name: OpenAI, url: "https://openai.com/news/rss.xml", quality: 0.9}
+    - {name: Google DeepMind, url: "https://deepmind.google/blog/rss.xml", quality: 0.9}
+    - {name: Google Research, url: "https://research.google/blog/rss/", quality: 0.85}
+    - {name: Microsoft Research, url: "https://www.microsoft.com/en-us/research/feed/", quality: 0.75, require_match: true}
+    - {name: Hugging Face, url: "https://huggingface.co/blog/feed.xml", quality: 0.85}
+    - {name: Databricks, url: "https://www.databricks.com/feed", quality: 0.8}
+    - {name: Copilot Studio, url: "https://www.microsoft.com/en-us/microsoft-copilot/blog/copilot-studio/feed/", quality: 0.75}
+    - {name: GitHub Blog AI, url: "https://github.blog/ai-and-ml/feed/", quality: 0.75}
+    - {name: AWS ML, url: "https://aws.amazon.com/blogs/machine-learning/feed/", quality: 0.6, require_match: true}
+    - {name: NVIDIA Developer, url: "https://developer.nvidia.com/blog/feed", quality: 0.65, require_match: true}
+    - {name: Simon Willison, url: "https://simonwillison.net/atom/everything/", quality: 0.85}
+    - {name: Latent Space, url: "https://www.latent.space/feed", quality: 0.8}
+    - {name: MLflow, url: "https://mlflow.org/blog/rss.xml", quality: 0.7}
+    # pharma, kept light and filtered hard
+    - {name: FDA press, url: "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml", quality: 0.5, require_match: true}
+    - {name: Fierce Biotech, url: "https://www.fiercebiotech.com/rss/xml", quality: 0.5, require_match: true}
+  arxiv:
+    enabled: true
+    categories: [cs.CL, cs.LG, cs.AI, cs.IR]
+    max_results: 150
+    quality: 0.6
+    require_match: true
+  huggingface_papers:
+    enabled: true
+    quality: 0.8
+    min_upvotes: 5
+  hackernews:
+    enabled: true
+    min_points: 80
+    quality: 0.6
+    require_match: true
+  github:
+    enabled: true
+    created_within_days: 10
+    min_stars: 150
+    quality: 0.6
+    require_match: true
+
+notify:
+  top_n: 5
+  # Webhook URLs come from env vars SLACK_WEBHOOK_URL / TEAMS_WEBHOOK_URL; site link from SITE_URL.

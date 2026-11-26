@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tech in a minute</title>
+<meta name="description" content="Short explainer cards on what's new in AI, data and dev tools.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@700;800&family=Red+Hat+Text:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <h1>Tech in a minute</h1>
+      <span id="updated" class="updated"></span>
+    </div>
+    <p class="lede">What's new in AI, data and dev tools. One card per idea: what it is, how it works, why it matters. About a minute each.</p>
+    <div class="chips" id="chips" role="group" aria-label="Time range"></div>
+    <div class="filters" id="filters" role="group" aria-label="Label filter"></div>
+    <div class="deckhead">
+      <span id="count" aria-live="polite"></span>
+      <div class="nav"><button id="prev" aria-label="Previous card">‹</button><button id="next" aria-label="Next card">›</button></div>
+    </div>
+    <div class="deck" id="deck" tabindex="0" aria-label="Cards"></div>
+  </div>
+</header>
+<footer class="foot wrap">
+  <p>Cards are written by an AI model from the linked sources only, and checked by code for length and invented numbers. Open "Go deeper" before acting on anything important.</p>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+<script src="app.js"></script>
+</body>
+</html>

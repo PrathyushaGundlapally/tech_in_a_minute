@@ -1,0 +1,12 @@
+[
+ {"title":"Introducing open-weight reasoning model Qwen-Next with 128k context window","url":"https://example.com/qwen-next?utm_source=x","source":"Hugging Face","kind":"rss","quality":0.85,"hours_ago":5,
+  "text":"Today we release an open-weight reasoning model with a 128k context window. The model uses a mixture of experts design with 30B total and 3B active parameters. It scores well on coding and agent benchmarks and supports tool calling. Weights are on the Hub under Apache 2.0. You can run it with vLLM or Ollama on a single GPU."},
+ {"title":"Qwen-Next open weights released, 128k context","url":"https://news.example.org/qwen","source":"Hacker News","kind":"hackernews","quality":0.6,"popularity":0.7,"hours_ago":3,"require_match":true,
+  "text":"Discussion of the new open-weight reasoning model with 128k context window and mixture of experts."},
+ {"title":"Databricks Genie adds trusted assets for more reliable answers","url":"https://www.databricks.com/blog/genie-trusted","source":"Databricks","kind":"rss","quality":0.8,"hours_ago":20,
+  "text":"Genie spaces in Databricks AI/BI now support trusted assets: certified SQL functions and example queries that Genie must prefer when answering. When an answer uses a trusted asset it is marked as trusted, so business users know it was verified by the data team. This reduces wrong answers on key metrics. Trusted assets are managed in Unity Catalog."},
+ {"title":"New iPhone case colors announced","url":"https://example.com/iphone","source":"Hacker News","kind":"hackernews","quality":0.6,"popularity":0.9,"hours_ago":2,"require_match":true,
+  "text":"Apple has new colors for cases."},
+ {"title":"LLM-as-a-judge evaluation with MLflow 3","url":"https://mlflow.org/blog/judges","source":"MLflow","kind":"rss","quality":0.7,"hours_ago":40,
+  "text":"MLflow 3 adds built-in LLM judges for evaluation of GenAI apps and agents. You define scorers for correctness, groundedness and safety, then run them on traces collected in production. Results show in the MLflow UI next to each trace, so teams can catch hallucination regressions before release."}
+]
