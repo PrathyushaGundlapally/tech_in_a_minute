@@ -25,7 +25,18 @@
 "https://arxiv.org/abs/2611.34825": "2026-11-26",
 "https://arxiv.org/abs/2611.34821": "2026-11-26",
 "https://simonwillison.net/2026/Nov/26/jack-despain-zhou": "2026-11-26",
-"https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them": "2026-11-26"
+"https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them": "2026-11-26",
+"https://github.com/alesha-pro/llm.asm": "2026-11-26",
+"https://github.com/danielwh2/sprite-stacking": "2026-11-26",
+"https://devnull.land/amd-specific-llama-cpp": "2026-11-26",
+"https://arxiv.org/abs/2611.34347": "2026-11-26",
+"https://arxiv.org/abs/2611.34929": "2026-11-26",
+"https://arxiv.org/abs/2611.34420": "2026-11-26",
+"https://arxiv.org/abs/2611.28010": "2026-11-26",
+"https://arxiv.org/abs/2611.34818": "2026-11-26",
+"https://arxiv.org/abs/2611.34813": "2026-11-26",
+"https://arxiv.org/abs/2611.34777": "2026-11-26",
+"https://simonwillison.net/2026/Nov/25/datasette-charts": "2026-11-26"
 },
 "titles": [
 [
@@ -130,6 +141,50 @@
 ],
 [
 "[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
+"2026-11-26"
+],
+[
+"alesha-pro/llm.asm: Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, ",
+"2026-11-26"
+],
+[
+"danielwh2/sprite-stacking: Agent skill: turn four pixel art views into fake-3D sprites you can spin. Works with Claude Code, Codex, Cursor, OpenCode, Gemini CLI, Pi.",
+"2026-11-26"
+],
+[
+"AMD Specific Patches for Llama.cpp",
+"2026-11-26"
+],
+[
+"AIRIS: Benchmarking Social Embodied Intelligence in Egocentric Streaming Videos",
+"2026-11-26"
+],
+[
+"High-Fidelity Image Matting with Pixel-Space Diffusion Transformers",
+"2026-11-26"
+],
+[
+"DocSEAM: Bidirectional Cross-Page Encoding for Multi-Page Document Understanding",
+"2026-11-26"
+],
+[
+"Beyond Code and Pixels: Co-Generating Editable and Visually Rich Presentations",
+"2026-11-26"
+],
+[
+"Deep Reinforcement Learning for Multi-UAV Data Harvesting Under Variable Team Sizes and Agent Loss",
+"2026-11-26"
+],
+[
+"Solve Vision with Code: Coding Agents Are Stronger Visual Reasoners Than Video Models",
+"2026-11-26"
+],
+[
+"When Every Rollout Fails: Splicing Learner-Conditioned Options into Long-Horizon Agent RL",
+"2026-11-26"
+],
+[
+"datasette-charts 0.3a0",
 "2026-11-26"
 ]
 ]

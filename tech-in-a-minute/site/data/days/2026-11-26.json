@@ -1,7 +1,349 @@
 {
  "date": "2026-11-26",
- "generated_at": "2026-11-26T18:43:46+00:00",
+ "generated_at": "2026-11-26T19:05:05+00:00",
  "cards": [
+  {
+   "id": "73a6964afff4",
+   "title": "SPLICE for long-horizon agent RL",
+   "hook": "SPLICE repairs failed training rollouts online so group-based reinforcement learning can learn from hard tasks.",
+   "what": "A method that constructs local training targets from failed current-policy trajectories instead of using expensive full solutions.",
+   "how": [
+    "A proposal model finds a splice point in a failed trajectory and generates bounded options",
+    "Repeated current-policy continuations estimate the value of each option",
+    "Positive estimates become a return-weighted local target to fit the current policy"
+   ],
+   "why": "Improves reinforcement learning for complex tasks like software engineering agents without costly full-trajectory guidance. Act now.",
+   "label": "act now",
+   "type": "Technique",
+   "tags": [
+    "reinforcement-learning",
+    "agents",
+    "llm"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5789,
+   "published": "2026-11-25T17:38:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2611.34777v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "1d45997e4997",
+   "title": "AMD specific patches for llama.cpp",
+   "hook": "A small set of AMD-specific patches speeds up prefill and token generation on llama.cpp.",
+   "what": "A repository of minimal patches applied to llama.cpp that adds AMD-specific hardware improvements for better inference speeds.",
+   "how": [
+    "Apply the minimal set of changes against a pinned commit of llama.cpp",
+    "Use pre-built container images with ROCm libraries installed",
+    "Run the inference server sandboxed via podman using your AMD device flags"
+   ],
+   "why": "Relevant if you run local LLMs on AMD hardware for development or testing. Watch for now if you rely on standard stable releases.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "inference",
+    "hardware",
+    "llama.cpp"
+   ],
+   "topic": "AI models",
+   "score": 0.6967,
+   "published": "2026-11-26T17:11:29+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://devnull.land/amd-specific-llama-cpp"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50657265"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "1c6934231d39",
+   "title": "AIRIS streaming benchmark",
+   "hook": "AIRIS tests if video models can safely judge social cues and timing without cheating on future frames.",
+   "what": "A causal streaming benchmark evaluating social embodied intelligence through Attention, Intention, Reaction, and Interaction across egocentric videos.",
+   "how": [
+    "Models receive only the observation prefix available at that precise timestamp",
+    "Metrics reward waiting for enough evidence and penalize premature commitments",
+    "It uses 8,000 expert-curated questions grounded in 357 egocentric clips"
+   ],
+   "why": "Helps you diagnose if your video models or agents know when to wait versus when to intervene in human environments. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "benchmarking",
+    "video",
+    "agents"
+   ],
+   "topic": "Data engineering",
+   "score": 0.6823,
+   "published": "2026-11-24T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2611.34347"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2611.34347"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "36c2735393fa",
+   "title": "DocSEAM for multi-page document models",
+   "hook": "Injects local cross-page context into visual tokens to fix feature boundaries in document models.",
+   "what": "A lightweight module for vision-language models that fuses information from neighbor pages into center-page visual representations.",
+   "how": [
+    "Forms a local triplet for each page with its two neighbors",
+    "Applies center-anchored masked self-attention with directional salience gates",
+    "Returns enriched center-page tokens without changing the total token count"
+   ],
+   "why": "Improves multi-page document visual question answering and cross-page span localization for open-weight models under ten billion parameters. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "vision-language",
+    "documents",
+    "multimodal"
+   ],
+   "topic": "AI models",
+   "score": 0.6364,
+   "published": "2026-11-24T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2611.34420"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2611.34420"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2611.34420v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "5c49c2837d89",
+   "title": "SlidesWeaver multi-agent presentation system",
+   "hook": "A multi-agent system co-generates presentations that are both visually rich and fully editable.",
+   "what": "A hybrid multi-agent system called SlidesWeaver that coordinates language and vision agents to build PPTX presentations.",
+   "how": [
+    "Coordinates language and vision agents using shared deck- and slide-level states",
+    "Uses staged multimodal commitment and diffusion-based composition planning",
+    "Applies two generation schedules balancing composition freedom and text preservation"
+   ],
+   "why": "Relevant if your team builds specialized GenAI agent apps for reporting or documentation. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "multimodal",
+    "generation"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6148,
+   "published": "2026-11-24T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2611.28010"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2611.28010"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "95649ff922cb",
+   "title": "F-MADDPG for UAV Data Harvesting",
+   "hook": "A reinforcement learning method keeps UAV teams working even when drones fail or team sizes change.",
+   "what": "A flexible variant of Multi-Agent Deep Deterministic Policy Gradient called F-MADDPG that supports data harvesting with varying numbers of wireless sensors and unmanned aerial vehicles.",
+   "how": [
+    "Trains teams using team-size sampling to handle changing sensor and UAV populations",
+    "Accommodates unexpected catastrophic failures that permanently remove agents during a mission",
+    "Completes missions faster on average than a standard multilayer perceptron baseline"
+   ],
+   "why": "Relevant if your pipeline coordinates autonomous agents in remote or unreliable environments. Skip if you do not build multi-agent systems. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "reinforcement learning",
+    "agents",
+    "optimization"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5794,
+   "published": "2026-11-25T18:03:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2611.34818v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "86b16d1b32dc",
+   "title": "Coding agents for visual reasoning",
+   "hook": "Writing programs that render video answers beats video generation models at visual reasoning tasks.",
+   "what": "A study compared video models against coding agents that write programs to render answer videos from a first frame and prompt.",
+   "how": [
+    "Coding agents receive the same first frame and prompt as video models",
+    "The agents write a program that renders the answer video",
+    "An unmodified rule-based evaluator scores the rendered output"
+   ],
+   "why": "Shows that program synthesis is a more reliable route to visual reasoning than video generation for computable tasks. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "vision",
+    "agents",
+    "reasoning"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5794,
+   "published": "2026-11-25T18:01:22+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2611.34813v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "9527dd371e58",
+   "title": "Datasette-charts 0.3a0 release",
+   "hook": "You can now add lines, shaded areas, and labels directly onto charts in Datasette.",
+   "what": "A new release of a charting plugin for Datasette that adds chart annotations.",
+   "how": [
+    "Render a chart and annotate it with lines, shaded areas, or labels",
+    "Tweak annotations using the chart builder UI in Datasette Lite",
+    "Use Datasette Agent to build annotated charts automatically from prompts"
+   ],
+   "why": "Relevant if you use Datasette for data exploration or lightweight internal data apps. Watch.",
+   "label": "watch",
+   "type": "Release",
+   "tags": [
+    "visualization",
+    "datasette",
+    "charts"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5057,
+   "published": "2026-11-25T18:16:50+00:00",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Nov/25/datasette-charts/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "a519f60a2170",
+   "title": "llm.asm: Pure Assembly LLM Projects",
+   "hook": "Three complete LLM inference and training projects written in pure x86-64 assembly with zero dependencies.",
+   "what": "A project providing Qwen3-0.6B inference, a bootable bare-metal OS, and a Mini-GPT trainer written entirely in hand-written x86-64 NASM assembly without C, C++, Rust, or libc.",
+   "how": [
+    "Uses hand-written math kernels, AVX2+FMA+F16C GEMM engines, and a built-in BPE tokenizer",
+    "Runs Qwen3-0.6B inference and a bare-metal OS supporting SMP and multi-turn KV-cache chat",
+    "Trains a Mini-GPT from scratch with an analytical backward pass, AdamW optimizer, and Braille TUI"
+   ],
+   "why": "Demonstrates extreme low-level optimization beating standard CPU inference libraries. Purely an academic and engineering curiosity for ML engineers; skip for production pipelines. Skip.",
+   "label": "skip",
+   "type": "Tool",
+   "tags": [
+    "assembly",
+    "inference",
+    "training"
+   ],
+   "topic": "AI models",
+   "score": 0.7885,
+   "published": "2026-11-26T19:02:51+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/alesha-pro/llm.asm"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "5d113ff9d489",
+   "title": "Sprite stacking agent skill",
+   "hook": "Turn four pixel art views into rotatable fake-3D sprites using your coding agent.",
+   "what": "An open-source agent skill that converts four orthographic pixel art views into fake-3D sprites using Python, Pillow, and NumPy.",
+   "how": [
+    "A voxel survives only where the top, side, front, and back views cover it",
+    "The volume is sliced into flat layers, then rotated, squashed, and rendered",
+    "Works with Claude Code, Cursor, Codex, Gemini CLI, OpenCode, and Pi"
+   ],
+   "why": "Irrelevant for pharma data science or AI engineering workflows. Skip.",
+   "label": "skip",
+   "type": "Tool",
+   "tags": [
+    "agent-skills",
+    "python",
+    "sprite-stacking"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7828,
+   "published": "2026-11-26T19:02:51+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/danielwh2/sprite-stacking"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "6da70a697393",
+   "title": "PixelMatte for high-fidelity image matting",
+   "hook": "Pixel-space diffusion transformers predict alpha mattes accurately without needing compressed latent representations.",
+   "what": "A framework called PixelMatte that adapts pretrained pixel-space diffusion transformers for high-fidelity image matting.",
+   "how": [
+    "Reuses the backbone patch embedding to jointly process the input image, trimap, and noisy matte as aligned tokens",
+    "Uses pixel-accurate synthetic supervision and real-image fine-tuning to predict mattes in a single forward pass",
+    "Applies LayerShift and High-Pass Refiner calibration modules to improve opacity accuracy and boundary fidelity"
+   ],
+   "why": "Relevant if your data pipelines handle complex image segmentation or precision visual data in pharma. Skip unless working on image matting tasks.",
+   "label": "skip",
+   "type": "Paper",
+   "tags": [
+    "diffusion",
+    "vision"
+   ],
+   "topic": "ML research",
+   "score": 0.642,
+   "published": "2026-11-24T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2611.34929"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2611.34929"
+    }
+   ],
+   "model": "gemini"
+  },
   {
    "id": "8b4b8bbecfaf",
    "title": "Agy-fast MCP plugin",
