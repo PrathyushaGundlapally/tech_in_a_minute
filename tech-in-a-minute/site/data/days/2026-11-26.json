@@ -1,7 +1,340 @@
 {
  "date": "2026-11-26",
- "generated_at": "2026-11-26T18:24:32+00:00",
+ "generated_at": "2026-11-26T18:43:46+00:00",
  "cards": [
+  {
+   "id": "8b4b8bbecfaf",
+   "title": "Agy-fast MCP plugin",
+   "hook": "A local MCP plugin cuts Google Antigravity LLM turns by 34 percent and upload traffic by 40 percent.",
+   "what": "A zero-dependency local Model Context Protocol plugin for Google Antigravity that batches tool calls and snapshots workspaces.",
+   "how": [
+    "Consolidates high-frequency searches and multi-file edits into batched local calls",
+    "Injects a sub-50 millisecond workspace snapshot once per session",
+    "Maintains native UI, diff viewers, and safety checks without changes"
+   ],
+   "why": "Reduces billable token quotas and wall-clock latency for developers using Google Antigravity agents. Act now if you use Antigravity and want lower latency.",
+   "label": "act now",
+   "type": "Tool",
+   "tags": [
+    "mcp",
+    "latency",
+    "agents"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7946,
+   "published": "2026-11-26T18:40:34+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/INK-Q/agy-fast"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "064d969f6938",
+   "title": "Routeability audit for LLM selection",
+   "hook": "Audit your model benchmark results before building a router to ensure different models actually win on different prompts.",
+   "what": "Routeability Audit Protocol and RouteabilityBench check if a portfolio of models and a benchmark have enough variation to make routing useful.",
+   "how": [
+    "Run the audit retrospectively after you have the benchmark-portfolio score matrix",
+    "Check for tied-best models and run portfolio-dependent settings and family-corrected statistical tests"
+   ],
+   "why": "Generic routing enhancements often do not beat the single best model on coarse benchmarks like GPQA and MMLU-Pro. Act now to audit your routing setups.",
+   "label": "act now",
+   "type": "Paper",
+   "tags": [
+    "llm routing",
+    "evaluation",
+    "benchmarks"
+   ],
+   "topic": "AI models",
+   "score": 0.58,
+   "published": "2026-11-25T18:08:01+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2611.34825v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "b6556b037038",
+   "title": "LoopTitan parameter revisit",
+   "hook": "Revisiting layer parameters in mixture-of-experts models buys almost nothing once controls match.",
+   "what": "A study on looped mixture-of-experts architectures, which reuse layer parameters across depths to increase effective depth.",
+   "how": [
+    "Non-revisit controls show gains come from network shape and residual scale",
+    "Residual scale acts as a lower learning rate, which disappears under the Muon optimizer",
+    "A deeper standard mixture-of-experts matches looped gains using added compute"
+   ],
+   "why": "Shows you can get looped mixture-of-expert gains with standard architectures and the Muon optimizer instead of parameter reuse. Act now.",
+   "label": "act now",
+   "type": "Paper",
+   "tags": [
+    "moe",
+    "architecture",
+    "optimization"
+   ],
+   "topic": "AI models",
+   "score": 0.5799,
+   "published": "2026-11-25T18:04:31+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2611.34821v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "21ba123e16ac",
+   "title": "KuroCat MCP desktop companion",
+   "hook": "An open-source desktop pet and AI coding companion you can control via built-in MCP tools.",
+   "what": "A cross-platform 3D and 2D typing assistant written in Rust and Tauri v2 that includes a Model Context Protocol server for direct AI tool control.",
+   "how": [
+    "Enable the built-in MCP server inside the app settings",
+    "Copy the generated Stdio or HTTP configuration into your AI client",
+    "Use natural language to change skins, adjust scaling, or trigger animations"
+   ],
+   "why": "Provides a ready-to-use reference implementation for building local MCP servers that interface with system desktop apps. Watch if exploring local MCP workflows.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "mcp",
+    "agents",
+    "desktop"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7888,
+   "published": "2026-11-26T18:40:34+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/qianyiai/KuroCat"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "f5d260551373",
+   "title": "VibeVideoAgent for Code Video",
+   "hook": "Agents write code to make videos, but clean code can still yield broken visuals or audio.",
+   "what": "A training-free framework that lets coding agents inspect video and audio drafts throughout production via multimodal perception.",
+   "how": [
+    "Perception runs in short-lived contexts, returning compact findings",
+    "Seven primitives explore media, verify requirements, and measure signals",
+    "A staged protocol tests the riskiest decision on a minimal preview"
+   ],
+   "why": "Relevant if your team builds multimodal agents or automated reporting pipelines. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "multimodal"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7243,
+   "published": "2026-11-24T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2611.34237"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2611.34237"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "fb70fae50c8d",
+   "title": "Agentic LongLive for video memory",
+   "hook": "An asynchronous agent memory keeps characters and places consistent during real-time video generation.",
+   "what": "An asynchronous memory system for real-time video generators that maintains text and image states for characters, objects, and scenes.",
+   "how": [
+    "A memory agent on separate GPUs reads only revealed prompts to track text and image states",
+    "An auxiliary GPU prefills global and per-shot memory images into the generator before the next shot",
+    "The system operates with about one percent extra generation time on H100 hardware"
+   ],
+   "why": "Improves entity consistency and identity in generated video without slowing down live streams. Watch if your work involves video generation.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "video",
+    "agents",
+    "memory"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7223,
+   "published": "2026-11-24T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2611.34907"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2611.34907"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "ae0af256fde4",
+   "title": "SEEK framework for robot manipulation",
+   "hook": "Robots learn from past attempts instead of making the same mistakes every time.",
+   "what": "SEEK is an agentic framework that lets robots retain execution knowledge across attempts while keeping the underlying model fixed.",
+   "how": [
+    "Encodes manipulation as executable procedures called Self-Evolving Programmatic Policies",
+    "Records measured effects of actions in a Persistent Action-Effect Bank",
+    "Uses past evidence to revise procedures when current conditions are not covered"
+   ],
+   "why": "Relevant if you build robotic or agentic systems that must improve through execution feedback. Watch for now.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "robotics",
+    "agents",
+    "multimodal"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7009,
+   "published": "2026-11-24T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2611.33915"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2611.33915"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "07891f29af81",
+   "title": "Real2SimLab platform",
+   "hook": "A unified platform for real-to-simulation transfer that solves the N times M integration problem across benchmarks.",
+   "what": "A platform that evaluates simulation methods by running generated programs and scoring the output with original benchmark scorers.",
+   "how": [
+    "Runs written programs and scores the output simulation with the original benchmark scorer",
+    "Provides a training data and reward annotation pipeline that avoids data contamination",
+    "Supports 47 coding agents and 5 non-agent methods across 6 benchmarks"
+   ],
+   "why": "Simplifies evaluation and training data creation if you work on simulation or robotics tasks. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "simulation",
+    "benchmarks",
+    "platform"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6979,
+   "published": "2026-11-24T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2611.34849"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2611.34849"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "38d96de02cd0",
+   "title": "DRBench Pro",
+   "hook": "A new benchmark measures whether deep research agents cover topics broadly and explore them deeply.",
+   "what": "A knowledge-centric benchmark to evaluate which research directions a report covers and how deeply it explores them.",
+   "how": [
+    "Builds local knowledge trees from Wikipedia to generate research queries and evidence-grounded rubrics",
+    "Measures breadth across major directions and depth along knowledge chains using their geometric mean",
+    "Includes 144 cases across 24 domains and 44,102 rubrics for evaluation"
+   ],
+   "why": "Provides a structured way to test report quality for agents gathering multi-source information. Watch this benchmark as agent evaluations evolve.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "benchmarks",
+    "agents",
+    "evaluation"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5803,
+   "published": "2026-11-25T18:25:30+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2611.34852v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "c7c801f91e25",
+   "title": "AI-Generated Math Proofs",
+   "hook": "AI models are producing complex math proofs and matrix multiplication results faster than humans can read them.",
+   "what": "Recent preprints from OpenAI, Anthropic, and Google claim massive math breakthroughs, including fixed exponents and automated Lean proofs.",
+   "how": [
+    "OpenAI claims a matching lower bound making matrix multiplication exponent omega exactly 9/4",
+    "Google's Cogentic agent harness produced six math papers on GitHub without a formal announcement",
+    "OpenHuman used AI agents to prove 17 follow-on results within three days using a Lean proof"
+   ],
+   "why": "Signals a massive shift toward automated mathematical discovery and advanced code reasoning that will soon impact complex data optimization tasks. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "math",
+    "agents",
+    "research"
+   ],
+   "topic": "AI models",
+   "score": 0.5579,
+   "published": "2026-11-25T22:23:41+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "069f94445fa0",
+   "title": "AI de-individualization",
+   "hook": "People notice the same AI model voice everywhere, from videos to professional emails.",
+   "what": "A quote observation on how widespread AI usage causes a loss of distinct individual voice in written and spoken media.",
+   "how": [
+    "Noticed in YouTube videos, conference presentations, and email pitches",
+    "Attributed to the widespread use of Claude for generating content",
+    "Spotted by Jack Despain Zhou and collected by Simon Willison"
+   ],
+   "why": "Highlights public fatigue with generic model outputs. Worth knowing when generating pharma communications that need a human tone. Skip.",
+   "label": "skip",
+   "type": "News",
+   "tags": [
+    "ai",
+    "llms",
+    "claude"
+   ],
+   "topic": "AI models",
+   "score": 0.5709,
+   "published": "2026-11-26T15:09:31+00:00",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Nov/26/jack-despain-zhou/"
+    }
+   ],
+   "model": "gemini"
+  },
   {
    "id": "3400785e0033",
    "title": "fast-anything",

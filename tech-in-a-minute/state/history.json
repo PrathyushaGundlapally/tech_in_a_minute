@@ -14,7 +14,18 @@
 "https://arxiv.org/abs/2611.34875": "2026-11-26",
 "https://arxiv.org/abs/2611.34862": "2026-11-26",
 "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents": "2026-11-26",
-"https://research.google/blog/verifiable-social-reasoning-for-llm-assistants": "2026-11-26"
+"https://research.google/blog/verifiable-social-reasoning-for-llm-assistants": "2026-11-26",
+"https://github.com/INK-Q/agy-fast": "2026-11-26",
+"https://github.com/qianyiai/KuroCat": "2026-11-26",
+"https://arxiv.org/abs/2611.34237": "2026-11-26",
+"https://arxiv.org/abs/2611.34907": "2026-11-26",
+"https://arxiv.org/abs/2611.33915": "2026-11-26",
+"https://arxiv.org/abs/2611.34849": "2026-11-26",
+"https://arxiv.org/abs/2611.34852": "2026-11-26",
+"https://arxiv.org/abs/2611.34825": "2026-11-26",
+"https://arxiv.org/abs/2611.34821": "2026-11-26",
+"https://simonwillison.net/2026/Nov/26/jack-despain-zhou": "2026-11-26",
+"https://latent.space/p/ainews-math-proofs-are-landing-faster-than-we-can-read-them": "2026-11-26"
 },
 "titles": [
 [
@@ -75,6 +86,50 @@
 ],
 [
 "Verifiable Social Reasoning for LLM Assistants",
+"2026-11-26"
+],
+[
+"INK-Q/agy-fast: Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
+"2026-11-26"
+],
+[
+"qianyiai/KuroCat: KuroCat \u2014 Free open-source 3D/2D desktop typing cat & AI coding companion (Bongo Cat alternative \u00b7 Tauri v2 + Rust + MCP \u00b7 Claude/Codex/DeepSeek/OBS \u00b7 Win/Mac/Linux/Android)\uff5c\u5f00\u6e903D\u684c\u9762\u6253\u5b57",
+"2026-11-26"
+],
+[
+"VibeVideoAgent: Closing the Perceptual Loop for Code-Driven Video Generation",
+"2026-11-26"
+],
+[
+"Agentic LongLive: Asynchronous Agentic Memory for Long Video Generation",
+"2026-11-26"
+],
+[
+"SEEK: Self-Evolution through Execution Knowledge for Agentic Robot Manipulation",
+"2026-11-26"
+],
+[
+"Real2SimLab: A Unified Platform for Real-to-Simulation Transfer",
+"2026-11-26"
+],
+[
+"DRBench Pro: A Knowledge-Centric Benchmark for Professional Deep Research Agents",
+"2026-11-26"
+],
+[
+"Routeability Before Routing: Routeability Audit Protocol (RAP) and RouteabilityBench for Audited LLM Model Selection",
+"2026-11-26"
+],
+[
+"LoopTitan: What Does Parameter Revisit Buy a Mixture-of-Experts?",
+"2026-11-26"
+],
+[
+"Quoting Jack Despain Zhou",
+"2026-11-26"
+],
+[
+"[AINews] Math Proofs Are Landing Faster Than We Can Read Them",
 "2026-11-26"
 ]
 ]
