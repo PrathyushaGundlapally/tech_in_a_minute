@@ -9,6 +9,7 @@ from .common import Story, log, truncate_words, word_count
 from .llm import LLM, LLMError
 
 LABELS = ("act now", "watch", "skip")
+REJECTIONS: list[str] = []   # why cards failed validation, for the run summary
 TYPES = ("Release", "Paper", "Tool", "Technique", "News", "Buzzword")
 
 LIMITS = {"title": 9, "hook": 22, "what": 40, "how_bullet": 18, "how_total": 48, "why": 38, "total": 150}
@@ -177,4 +178,5 @@ def write_card(story: Story, llm: LLM, audience: str) -> dict | None:
                 "sources": links_for(story), "model": f"{provider}",
             }
         log.info("card rejected (attempt %d) for %r: %s", attempt + 1, story.lead.title[:60], errors)
+        REJECTIONS.append("; ".join(errors)[:200])
     return None

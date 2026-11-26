@@ -27,55 +27,96 @@ def _extract_json(text: str) -> dict:
         return json.loads(m.group(0))
 
 
-GEMINI_FALLBACKS = ["gemini-flash-latest", "gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-2.0-flash"]
-_gemini_bad: set[str] = set()      # model names that don't exist for this key
-_gemini_good: list[str] = []       # last model that worked goes first next time
-TRANSIENT = (" 429", " 500", " 502", " 503", " 504", "timed out", "Timeout", "RESOURCE_EXHAUSTED", "UNAVAILABLE", "high demand")
+GEMINI_FALLBACKS = ["gemini-flash-latest", "gemini-flash-lite-latest", "gemini-2.5-flash", "gemini-2.5-flash-lite"]
+_SKIP_WORDS = ("image", "tts", "audio", "live", "embedding", "vision", "exp", "preview", "computer", "robotics", "native")
+_gemini_models: list[str] | None = None   # discovered once per run
+_gemini_bad: set[str] = set()             # names that 404 or have no free quota
+_gemini_good: list[str] = []              # last model that worked goes first next time
+model_notes: dict[str, str] = {}          # model -> last error, shown in the run summary
+TRANSIENT = (" 500", " 502", " 503", " 504", "timed out", "Timeout", "UNAVAILABLE", "high demand", "empty response")
 
 
 def _is_transient(msg: str) -> bool:
     return any(t in msg for t in TRANSIENT)
 
 
-def _gemini(system: str, user: str, c: dict) -> str:
-    """Try the configured model, then other Flash models.
+def _discover_gemini(key: str, configured: str) -> list[str]:
+    """Ask Google which models this key can use, so retired names never break the job."""
+    names: list[str] = []
+    try:
+        url = "https://generativelanguage.googleapis.com/v1beta/models?pageSize=1000"
+        r = requests.get(url, headers={"x-goog-api-key": key}, timeout=30)
+        r.raise_for_status()
+        for m in r.json().get("models", []):
+            n = m.get("name", "").removeprefix("models/")
+            if "generateContent" not in m.get("supportedGenerationMethods", []):
+                continue
+            if "flash" not in n or any(w in n for w in _SKIP_WORDS):
+                continue
+            names.append(n)
+    except Exception as e:  # discovery is a nice-to-have
+        log.warning("could not list Gemini models: %s", e)
 
-    404 -> that name is skipped for the rest of the run.
-    503/429/timeout (Google overloaded) -> wait and retry, then move on to the next model,
-    because the lighter models are often free when the main one is busy.
+    def rank(n: str):
+        # newest version first, full Flash before Lite
+        m = re.search(r"(\d+)(?:\.(\d+))?", n)
+        major, minor = (int(m.group(1)), int(m.group(2) or 0)) if m else (0, 0)
+        return (-major, -minor, "lite" in n, len(n), n)
+
+    found = sorted(set(names), key=rank)
+    order = [configured] + [n for n in found if n.endswith("-latest")] + found + GEMINI_FALLBACKS
+    order = list(dict.fromkeys(order))
+    if names:
+        order = [n for n in order if n in names or n == configured]
+    log.info("Gemini models to try: %s", ", ".join(order[:8]))
+    return order[:8]
+
+
+def _gemini(system: str, user: str, c: dict) -> str:
+    """Try available Flash models in order.
+
+    404 / no free quota -> skip that model for the rest of the run.
+    503 / timeout / empty reply (Google busy) -> one retry, then the next model.
     """
+    global _gemini_models
     key = os.getenv("GEMINI_API_KEY")
     if not key:
         raise LLMError("GEMINI_API_KEY not set")
-    names = _gemini_good + [c["gemini_model"]] + GEMINI_FALLBACKS
-    names = list(dict.fromkeys(names))
-    last = None
+    if _gemini_models is None:
+        _gemini_models = _discover_gemini(key, c["gemini_model"])
+    names = list(dict.fromkeys(_gemini_good + _gemini_models))
     for model in names:
         if model in _gemini_bad:
             continue
-        for wait in (0, 15, 40):
+        for wait in (0, 20):
             if wait:
-                log.info("gemini %s busy, waiting %ss", model, wait)
                 time.sleep(wait)
             try:
                 out = _gemini_call(system, user, c, key, model)
                 _gemini_good[:] = [model]
                 return out
-            except requests.RequestException as e:   # timeouts, connection resets
-                last = LLMError(f"gemini {model} timed out: {e}")
+            except requests.RequestException as e:
+                msg = f"timed out: {e}"
             except LLMError as e:
                 msg = str(e)
-                if " 404" in msg or "not found" in msg.lower():
-                    log.warning("gemini model %s not available, trying next", model)
+            model_notes[model] = msg[:220]
+            if " 404" in msg or " 400" in msg:
+                _gemini_bad.add(model)
+                break
+            if " 429" in msg or "RESOURCE_EXHAUSTED" in msg:
+                # per-minute limit -> wait once; per-day / zero quota -> give up on this model
+                if "PerDay" in msg or "per day" in msg.lower() or "limit: 0" in msg or wait:
                     _gemini_bad.add(model)
-                    last = e
                     break
-                if not _is_transient(msg):
-                    raise
-                last = e
-        else:
-            log.warning("gemini %s still busy after retries, trying next model", model)
-    raise LLMError(f"all Gemini models failed: {last}")
+                time.sleep(40)
+                continue
+            if " 401" in msg or " 403" in msg or "API_KEY_INVALID" in msg:
+                raise LLMError(msg)
+            if not _is_transient(msg):
+                break
+        log.warning("gemini %s failed: %s", model, model_notes.get(model, "")[:160])
+    raise LLMError("all Gemini models failed this time: " +
+                   " | ".join(f"{m}: {model_notes.get(m, '')[:120]}" for m in names[:4]))
 
 
 def _gemini_call(system: str, user: str, c: dict, key: str, model: str) -> str:
@@ -84,30 +125,59 @@ def _gemini_call(system: str, user: str, c: dict, key: str, model: str) -> str:
         "systemInstruction": {"parts": [{"text": system}]},
         "contents": [{"role": "user", "parts": [{"text": user}]}],
         "generationConfig": {"temperature": c.get("temperature", 0.3),
-                             "responseMimeType": "application/json", "maxOutputTokens": 4096},
+                             "responseMimeType": "application/json", "maxOutputTokens": 8192},
     }
-    r = requests.post(url, json=body, headers={"x-goog-api-key": key}, timeout=60)
+    r = requests.post(url, json=body, headers={"x-goog-api-key": key}, timeout=75)
     if r.status_code != 200:
-        raise LLMError(f"gemini {model} {r.status_code}: {r.text[:300]}")
+        raise LLMError(f"gemini {model} {r.status_code}: {r.text[:400]}")
     data = r.json()
+    cand = (data.get("candidates") or [{}])[0]
+    text = "".join(p.get("text", "") for p in (cand.get("content") or {}).get("parts", []) if not p.get("thought"))
+    if not text.strip():
+        raise LLMError(f"gemini {model} empty response (finishReason={cand.get('finishReason')}, "
+                       f"block={data.get('promptFeedback', {}).get('blockReason')})")
+    return text
+
+
+_groq_model: str | None = None
+
+
+def _groq_pick(key: str, configured: str) -> str:
+    """If the configured Groq model was retired, pick a current large chat model instead."""
     try:
-        return "".join(p.get("text", "") for p in data["candidates"][0]["content"]["parts"])
-    except (KeyError, IndexError):
-        raise LLMError(f"gemini empty response: {str(data)[:300]}")
+        r = requests.get("https://api.groq.com/openai/v1/models", headers={"Authorization": f"Bearer {key}"}, timeout=30)
+        ids = [m["id"] for m in r.json().get("data", []) if m.get("active", True)]
+    except Exception:
+        return configured
+    if configured in ids:
+        return configured
+    pref = ["gpt-oss-120b", "llama-4-maverick", "llama-3.3-70b", "qwen3-32b", "kimi-k2", "llama"]
+    for p in pref:
+        for i in ids:
+            if p in i and not any(w in i for w in ("guard", "whisper", "tts", "prompt")):
+                log.info("groq model %s not available, using %s", configured, i)
+                return i
+    return configured
 
 
 def _groq(system: str, user: str, c: dict) -> str:
+    global _groq_model
     key = os.getenv("GROQ_API_KEY")
     if not key:
         raise LLMError("GROQ_API_KEY not set")
+    if _groq_model is None:
+        _groq_model = _groq_pick(key, c["groq_model"])
     r = requests.post(
         "https://api.groq.com/openai/v1/chat/completions",
         headers={"Authorization": f"Bearer {key}"},
-        json={"model": c["groq_model"], "temperature": c.get("temperature", 0.3),
+        json={"model": _groq_model, "temperature": c.get("temperature", 0.3),
               "response_format": {"type": "json_object"},
               "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]},
         timeout=90,
     )
+    if r.status_code == 429:
+        time.sleep(20)
+        raise LLMError(f"groq busy 429: {r.text[:200]}")
     if r.status_code != 200:
         raise LLMError(f"groq {r.status_code}: {r.text[:300]}")
     return r.json()["choices"][0]["message"]["content"]
@@ -162,8 +232,10 @@ class LLM:
                     self.dead.add(name)
                     continue
                 self.fails[name] = self.fails.get(name, 0) + 1
-                if self.fails[name] >= 3:
-                    log.warning("%s failed 3 stories in a row, not using it for the rest of this run", name)
+                if self.fails[name] >= 6:
+                    log.warning("%s failed 6 stories in a row, not using it for the rest of this run", name)
                     self.dead.add(name)
+                elif all(p in self.dead or p == name for p in self.order):
+                    time.sleep(30)  # nothing else to fall back on: give Google a moment before the next story
         self.errors += errors
         raise LLMError("; ".join(errors) or "no LLM provider configured")

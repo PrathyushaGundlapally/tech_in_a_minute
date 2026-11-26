@@ -151,8 +151,14 @@ def main() -> int:
         f"- Card failed (LLM error or broke the rules twice): {rejected}",
         f"- **Cards written: {len(cards)}** ({llm.calls} LLM calls)",
     ]
+    from .cards import REJECTIONS
+    from .llm import model_notes
     if llm_errors:
-        summary.append(f"- First LLM error: `{llm_errors[0][:300]}`")
+        summary.append(f"- Last LLM error: `{llm_errors[-1][:400]}`")
+    for m, note in list(model_notes.items())[:6]:
+        summary.append(f"  - `{m}`: {note[:200]}")
+    if REJECTIONS:
+        summary.append(f"- Example rule failures: `{' | '.join(REJECTIONS[:3])}`")
     if not os.getenv("GEMINI_API_KEY") and not args.mock_llm:
         summary.append("- **GEMINI_API_KEY is not set.** Add it under Settings > Secrets and variables > Actions.")
     print("\n".join(summary))
