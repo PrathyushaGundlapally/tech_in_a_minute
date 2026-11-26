@@ -1,5 +1,485 @@
 {
  "date": "2026-11-26",
- "generated_at": "2026-11-26T18:10:57+00:00",
- "cards": []
+ "generated_at": "2026-11-26T18:24:32+00:00",
+ "cards": [
+  {
+   "id": "3400785e0033",
+   "title": "fast-anything",
+   "hook": "Profile your app, let your coding agent port only the slow 5% to Rust, and verify it.",
+   "what": "A tool that finds performance bottlenecks in Python, Node, or Ruby apps, has an AI coding agent rewrite just those hot functions in Rust, and safely swaps them in.",
+   "how": [
+    "Scans and ranks slow functions by execution time and portability",
+    "Has an agent port only those functions and records real calls to prove correctness",
+    "Replays recorded and derived edge-case calls before safely enabling the Rust swap"
+   ],
+   "why": "Speeds up slow data processing pipelines or app backends without rewriting the entire codebase in Rust. Act now if you have slow Python or Node bottlenecks.",
+   "label": "act now",
+   "type": "Tool",
+   "tags": [
+    "performance",
+    "optimization",
+    "rust"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.8159,
+   "published": "2026-11-26T18:22:19+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/EL4CTEO/fast-anything"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "6f6a6b07f17a",
+   "title": "Google Workspace MCP rules for agents",
+   "hook": "Google's new terms force AI agents to use its MCP servers, which lack key actions like sending email.",
+   "what": "An update to Google API terms requiring AI agents to access Workspace data through official Model Context Protocol servers starting February 2027.",
+   "how": [
+    "Agents must use Google Workspace MCP servers instead of direct REST API calls",
+    "Public servers lack key features like sending email or moving files, which are partner-only",
+    "OAuth clients now require checking an AI-powered agent box to work with the servers"
+   ],
+   "why": "If your agents use Gmail or Drive, direct REST calls breach terms, while public MCP servers restrict workflows. Act now to review your integrations.",
+   "label": "act now",
+   "type": "News",
+   "tags": [
+    "mcp",
+    "apis",
+    "agents"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7401,
+   "published": "2026-11-26T09:44:23+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50653477"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "09d9e4445ef2",
+   "title": "Sage-Med-Preview",
+   "hook": "A 35B parameter medical multimodal model matches some proprietary models on clinical tasks.",
+   "what": "A medical multimodal large language model that uses stage-specific data curation and progressive training to improve visual understanding.",
+   "how": [
+    "Combines stage-specific curation over 322.7 million candidate records",
+    "Uses a progressive training curriculum spanning pretraining, fine-tuning, and reinforcement learning",
+    "Features 35B total parameters with 3B activated parameters"
+   ],
+   "why": "Gives data scientists and AI engineers an open recipe for scaling medical multimodal models and a rigorous benchmark. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "multimodal",
+    "healthcare",
+    "llm"
+   ],
+   "topic": "AI models",
+   "score": 0.8231,
+   "published": "2026-11-24T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2611.34575"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2611.34575"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2611.34575v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "ba504aec0cf0",
+   "title": "NeonClipping",
+   "hook": "Turn long videos into captioned vertical clips locally in about two minutes using a local language model.",
+   "what": "A free, open-source clipping engine that runs entirely on your machine to create 9:16 vertical video clips without subscriptions.",
+   "how": [
+    "Downloads audio only or uses existing captions to find candidate moments fast",
+    "Scores moments using loudness jumps, raised voices, and transcript text",
+    "Uses a local LLM via Ollama to write titles, hooks, and score moments"
+   ],
+   "why": "Demonstrates local AI pipeline execution for audio and text tasks without cloud costs. Watch if you process video content locally.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "local-llm",
+    "video",
+    "ollama"
+   ],
+   "topic": "AI models",
+   "score": 0.8055,
+   "published": "2026-11-26T18:22:19+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/iamajmeena/neonclipping"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "0701b6365593",
+   "title": "Mixture-of-Loops Transformer (MoLT)",
+   "hook": "Reuse shared layers across loops using keys and values as memory to boost model efficiency.",
+   "what": "A Transformer architecture that reuses layers across loops while using keys and values (KV) as memory for selective reuse across depths.",
+   "how": [
+    "MoLA uses keys and values as memory for selective reuse across depths and loops",
+    "U-MoLT separates memory construction from prediction readout and skips unused decoder traversals",
+    "Enables single-traversal decoding beyond the training loop horizon"
+   ],
+   "why": "Improves token efficiency and lowers cross-entropy in pretraining without hurting inference latency. Watch if you pretrain custom models.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "transformer",
+    "efficiency",
+    "architecture"
+   ],
+   "topic": "ML research",
+   "score": 0.7793,
+   "published": "2026-11-24T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2611.34923"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2611.34923"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2611.34923v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "653fb27d2ecd",
+   "title": "EgoUseBench",
+   "hook": "A new benchmark tests how computer-use agents handle tasks driven by streaming first-person observations from AI wearables.",
+   "what": "EgoUseBench measures how agents perform when digital tasks originate from ongoing physical activities rather than explicit typed instructions.",
+   "how": [
+    "Uses over 74 hours of real-world first-person recordings to build 693 evaluation tasks",
+    "Tests across three settings: Computer-Use, Offline Ego Use, and Online Ego Use",
+    "Tracks changing user requirements, new observations, and website states separately"
+   ],
+   "why": "Tests show advanced agent success rates drop significantly under continuous first-person contexts. Watch this space if you develop multimodal smart wearable agents.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "benchmarks",
+    "agents",
+    "wearables"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7582,
+   "published": "2026-11-24T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2611.34466"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2611.34466"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2611.34466v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "397e5bf7d9f5",
+   "title": "RoboEvo^2",
+   "hook": "A framework for recursive robot self-improvement combining reasoning and practice without extra human demos.",
+   "what": "A method that co-evolves a vision-language-action policy and a code-based harness, letting robots learn new skills and adapt.",
+   "how": [
+    "Policy failures guide a coding agent to search routes and consolidate verified solutions into reusable skills",
+    "Verified trajectories provide supervised training and Counterfactual Preference Distillation to teach the policy",
+    "The improved policy helps future searches while remaining failures redirect harness evolution"
+   ],
+   "why": "Relevant if you work on robotics or physical AI agents. Watch for now as models and code will be released.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "robotics",
+    "agents",
+    "self-improvement"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7304,
+   "published": "2026-11-24T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2611.34675"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2611.34675"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2611.34675v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "244a3e8cb4f1",
+   "title": "OpenAI cuts GPT-6.2 usage allowances",
+   "hook": "A billing mistake at launch meant GPT-6.2 was discounted, so users will now reach usage limits faster.",
+   "what": "OpenAI fixed a discount bug for GPT-6.2 Astra and Sol, meaning the same work will use more of your plan's usage allowance.",
+   "how": [
+    "Limits are reached 40 percent faster on GPT-6.2 Astra",
+    "Limits are reached 25 percent faster on Sol",
+    "An apology token adds one banked reset for Go, Plus, Pro, and Business users"
+   ],
+   "why": "Your GenAI apps or daily workflows running on these models will consume plan limits much quicker than last week. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "openai",
+    "pricing",
+    "llm"
+   ],
+   "topic": "AI models",
+   "score": 0.7189,
+   "published": "2026-11-26T03:36:58+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://twitter.com/thsottiaux/status/2125784147889393806"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50651117"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "02a088434703",
+   "title": "Llama.cpp benchmark dashboard for AMD",
+   "hook": "Track local inference performance across AMD Ryzen and Radeon hardware using a new public dashboard.",
+   "what": "A Hugging Face dashboard for tracking prompt processing and text generation speeds in llama.cpp on AMD hardware.",
+   "how": [
+    "Select your hardware, model, and build in the configuration sidebar",
+    "Compare quantizations and track performance changes over time across builds",
+    "Analyze token generation throughput as context length grows"
+   ],
+   "why": "Helps you evaluate local inference speeds if you run models on AMD hardware. Watch if you deploy on AMD; skip otherwise.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "inference",
+    "benchmarking",
+    "amd"
+   ],
+   "topic": "AI models",
+   "score": 0.6318,
+   "published": "2026-11-26T11:37:17+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "967b83bfb4e4",
+   "title": "μ-Bench for multi-user voice agents",
+   "hook": "A new benchmark evaluates voice agents handling requests from multiple people in shared spaces.",
+   "what": "μ-Bench measures joint task completion in closed-loop, full-duplex multi-user voice interaction across twenty domains and one hundred scenarios.",
+   "how": [
+    "Simulated participants act from isolated profiles adapting to agent speech and tool outcomes",
+    "Joint Task Success requires all user goals, privacy boundaries, and terminal states to hold jointly",
+    "Attribution, Threading, and Coordination diagnostics localize specific agent failures"
+   ],
+   "why": "Relevant if you build voice agents for shared multi-user environments, showing current open-weight models lag proprietary systems. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "voice",
+    "benchmark",
+    "agents"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5814,
+   "published": "2026-11-25T18:58:42+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2611.34920v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "1edb70c33065",
+   "title": "Delta Residue Attribution",
+   "hook": "Agents write bigger patches than developers, but most extra edits add tests and docs.",
+   "what": "A method named Delta Residue Attribution, or DRA, that traces agent patch edits back to the steps that wrote them and tests their necessity.",
+   "how": [
+    "Replays agent trajectories and traces every block of the final patch to its writing step",
+    "Reverts each unit and reruns repository task tests to check if the unit is needed",
+    "Grades developer patches using the same replay and testing method"
+   ],
+   "why": "Helps you evaluate if your coding agents are making unneeded edits. Code necessity is not tied to high resolve rates. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "evaluation",
+    "coding"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.581,
+   "published": "2026-11-25T18:37:06+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2611.34875v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "37b5c9ba9326",
+   "title": "Scientific trust in AI agents",
+   "hook": "Using AI for research tasks does not remove your responsibility to verify the work and methods.",
+   "what": "A tech report from Ai2 on how 17 scientists view responsible AI agents, focusing on five trust dimensions: validation, privacy, objectivity, accountability, and transparency.",
+   "how": [
+    "Researchers delegate tasks like processing datasets, coding, or literature reviews to agents",
+    "Scientists must verify reproducibility, methods, source omissions, and safety constraints",
+    "Proposes participatory benchmarks where scientists define standards agents are tested against"
+   ],
+   "why": "Relevant if you build GenAI apps or agents for scientific data. Reminds you that correctness is not enough; transparency and auditability are required. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "ethics",
+    "research"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5753,
+   "published": "2026-11-25T18:52:55+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face",
+     "url": "https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "e2ee4ad33569",
+   "title": "Verifiable Social Reasoning in LLMs",
+   "hook": "Multi-agent simulations test how well LLMs infer hidden motives from subjective user narratives.",
+   "what": "An evaluation framework using multi-agent social simulations to quantify how well AI assistants understand social situations and user motives.",
+   "how": [
+    "A target agent with a hidden motive interacts in a simulated multi-scene social environment",
+    "An agent representing the user consults the evaluated assistant about the situation",
+    "The assistant attempts to infer the target's hidden motive, providing verifiable ground truth"
+   ],
+   "why": "Highlights that current models struggle with subjective user mediation and framing in everyday advice tasks. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "evaluation",
+    "llms",
+    "agents"
+   ],
+   "topic": "AI models",
+   "score": 0.5732,
+   "published": "2026-11-25T17:10:27+00:00",
+   "sources": [
+    {
+     "name": "Google Research",
+     "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "a1356d98cece",
+   "title": "Bare metal Qwen operating system",
+   "hook": "A tiny bootable operating system runs a small language model directly on hardware with no Linux or C.",
+   "what": "A standalone 24 KB assembly operating system that boots directly into an interactive multi-turn chat using the Qwen3-0.6B language model.",
+   "how": [
+    "Boots directly on x86-64 hardware or KVM in under 100 milliseconds",
+    "Binds the model zero-copy from physical RAM using huge pages",
+    "Maintains a persistent key-value cache across chat turns in memory"
+   ],
+   "why": "Demonstrates extreme bare-metal inference efficiency, but has no direct impact on standard pharma cloud or Databricks pipelines. Skip.",
+   "label": "skip",
+   "type": "Tool",
+   "tags": [
+    "inference",
+    "hardware",
+    "assembly"
+   ],
+   "topic": "AI models",
+   "score": 0.6918,
+   "published": "2026-11-25T22:15:34+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50648365"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "e5938d5e1699",
+   "title": "BOP-Refer benchmark",
+   "hook": "A new benchmark reveals current vision-language models excel at 2D object finding but fail at 3D depth.",
+   "what": "A benchmark for monocular 3D and 2D grounding of objects using images paired with human-verified referring expressions.",
+   "how": [
+    "Evaluates 17 frontier vision-language models across major proprietary and open-weight families",
+    "Tests performance on everyday and industrial objects from 9 diverse datasets",
+    "Measures accuracy using 2D and 3D bounding boxes derived from 3D models"
+   ],
+   "why": "Shows that even top models struggle with metric scale estimation in 3D. Skip unless you work on spatial AI or robotics vision.",
+   "label": "skip",
+   "type": "Paper",
+   "tags": [
+    "benchmark",
+    "computer vision",
+    "vlm"
+   ],
+   "topic": "AI models",
+   "score": 0.5808,
+   "published": "2026-11-25T18:29:36+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2611.34862v1"
+    }
+   ],
+   "model": "gemini"
+  }
+ ]
 }

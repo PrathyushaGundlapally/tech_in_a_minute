@@ -1,4 +1,81 @@
 {
-"keys": {},
-"titles": []
+"keys": {
+"https://arxiv.org/abs/2611.34575": "2026-11-26",
+"https://github.com/EL4CTEO/fast-anything": "2026-11-26",
+"https://github.com/iamajmeena/neonclipping": "2026-11-26",
+"https://arxiv.org/abs/2611.34923": "2026-11-26",
+"https://arxiv.org/abs/2611.34466": "2026-11-26",
+"https://techstackups.com/articles/google-workspace-ai-agents-mcp": "2026-11-26",
+"https://arxiv.org/abs/2611.34675": "2026-11-26",
+"https://twitter.com/thsottiaux/status/2125784147889393806": "2026-11-26",
+"https://github.com/alesha-pro/llm.asm/tree/main/02-baremetal-os": "2026-11-26",
+"https://huggingface.co/blog/ggml-org/llamacpp-amd-bench": "2026-11-26",
+"https://arxiv.org/abs/2611.34920": "2026-11-26",
+"https://arxiv.org/abs/2611.34875": "2026-11-26",
+"https://arxiv.org/abs/2611.34862": "2026-11-26",
+"https://huggingface.co/blog/allenai/where-scientists-draw-the-line-on-ai-agents": "2026-11-26",
+"https://research.google/blog/verifiable-social-reasoning-for-llm-assistants": "2026-11-26"
+},
+"titles": [
+[
+"Sage-Med: Scaling Medical Multimodal Intelligence",
+"2026-11-26"
+],
+[
+"EL4CTEO/fast-anything: Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.",
+"2026-11-26"
+],
+[
+"iamajmeena/neonclipping: Paste a link, get captioned 9:16 clips in ~2 min. Free, local, open-source clipping engine (audio-first, YouTube captions, local LLM).",
+"2026-11-26"
+],
+[
+"Mixture-of-Loops Transformer",
+"2026-11-26"
+],
+[
+"EgoUseBench: Benchmarking Computer-Use Agents under Evolving First-Person Contexts",
+"2026-11-26"
+],
+[
+"Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
+"2026-11-26"
+],
+[
+"RoboEvo^2: Recursive Robot Self-Improvement via Harness-Policy Co-Evolution",
+"2026-11-26"
+],
+[
+"OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
+"2026-11-26"
+],
+[
+"Bare Metal Qwen",
+"2026-11-26"
+],
+[
+"Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+"2026-11-26"
+],
+[
+"$\u03bc$-Bench: Benchmarking Multi-User Task Completion in Shared Interaction Voice Agents",
+"2026-11-26"
+],
+[
+"How Much Do Coding Agents Over-Edit, and Why? An Empirical Study of Unneeded Edits in Repository-Level Agent Patches",
+"2026-11-26"
+],
+[
+"BOP-Refer: Benchmark for Monocular 3D and 2D Object Grounding",
+"2026-11-26"
+],
+[
+"Where scientists draw the line on AI agents",
+"2026-11-26"
+],
+[
+"Verifiable Social Reasoning for LLM Assistants",
+"2026-11-26"
+]
+]
 }
