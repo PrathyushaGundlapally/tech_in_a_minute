@@ -4,6 +4,8 @@ run:
   lookback_hours: 36        # how far back the daily job collects
   max_cards_per_day: 15     # top-ranked stories sent to the LLM
   max_per_source_kind: 4    # diversity: at most N cards from rss/arxiv/hn/github/hf in one day
+  max_per_kind_override: {github: 2, arxiv: 3}
+  min_profile_noisy: 0.5    # noisy sources (require_match) need at least this topic match
   min_source_words: 40      # drop a story if we can't get at least this much source text
   history_days: 45          # remember published stories this long to avoid repeats
 
@@ -42,13 +44,13 @@ profile:
       keywords: [rag, retrieval-augmented, retrieval augmented, vector search, vector database, embeddings, reranker, reranking, knowledge graph, graphrag, semantic search, chunking]
     - name: ML research
       weight: 0.8
-      keywords: [fine-tuning, fine tuning, lora, rlhf, dpo, reinforcement learning, distillation, quantization, inference, speculative decoding, test-time compute, transformer, diffusion, context window, long context, interpretability]
+      keywords: [fine-tuning, fine tuning, lora, rlhf, dpo, reinforcement learning, distillation, quantized, model quantization, gguf, llm inference, speculative decoding, test-time compute, transformer, diffusion, context window, long context, interpretability]
     - name: Data engineering
       weight: 0.8
       keywords: [spark, pyspark, delta lake, iceberg, lakehouse, dbt, airflow, data pipeline, etl, duckdb, polars, unity catalog, streaming, kafka, data quality, feature store]
     - name: Dev tools
       weight: 0.7
-      keywords: [ide, coding assistant, code generation, vs code, cursor, github copilot, sdk, cli, open source, python, api, framework, langchain, langgraph, llamaindex, dspy]
+      keywords: [coding assistant, coding agent, code generation, code review, vs code, cursor, github copilot, claude code, codex, langchain, langgraph, llamaindex, dspy, pydantic ai, uv, jupyter]
     - name: Explainability & ML practice
       weight: 0.7
       keywords: [shap, explainability, explainable ai, xai, conformal prediction, uncertainty, causal inference, mlops, model monitoring, drift, automl]
