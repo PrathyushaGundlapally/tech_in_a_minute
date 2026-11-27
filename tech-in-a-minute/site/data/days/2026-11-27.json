@@ -1,0 +1,307 @@
+{
+ "date": "2026-11-27",
+ "generated_at": "2026-11-27T10:40:07+00:00",
+ "cards": [
+  {
+   "id": "82e57c606d95",
+   "title": "Skill-distill: turn agent sessions into skills",
+   "hook": "Convert a successful frontier model session into a reusable skill for open-weight models.",
+   "what": "A tool that uses a teacher model to watch a successful coding session and write a step-by-step instruction set for an open-weight student model.",
+   "how": [
+    "The teacher reads a good session and drafts a skill guide for the student model",
+    "It runs trials in tmux, checks where the student fails, and fixes the skill iteratively",
+    "You review the final side-by-side results and accept the skill when it matches the reference"
+   ],
+   "why": "Useful if you want to transfer complex task workflows from costly frontier models to locally hosted open-weight models. Act now.",
+   "label": "act now",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "open-source",
+    "workflow"
+   ],
+   "topic": "AI models",
+   "score": 0.7812,
+   "published": "2026-11-27T10:37:47+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/sybil-solutions/skill-distill"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "77ac846f9758",
+   "title": "CARE-OPD for long-horizon agents",
+   "hook": "Reuse past student responses with evidence gating to train long-horizon agents faster and more reliably.",
+   "what": "A new training method called CARE-OPD makes online policy distillation efficient for agents tackling long tasks.",
+   "how": [
+    "Student-seeded teacher completions and confidence filters expand history coverage while removing unreliable updates",
+    "Hindsight replay allocation uses downstream execution evidence to pick consequential turns",
+    "Tested on software engineering and deep research tasks"
+   ],
+   "why": "Cuts agent training time and environment actions while improving task success rates on long-horizon workloads. Act now if you train complex agents.",
+   "label": "act now",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "distillation",
+    "training"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5624,
+   "published": "2026-11-25T17:27:31+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2611.34756v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "d8155ccb000d",
+   "title": "Maco-RL: Mixed-Task Reinforcement Learning",
+   "hook": "Train one unified policy across multiple domains to continually expand agent capabilities without separate specialists.",
+   "what": "Maco-RL scales mixed-task reinforcement learning to train unified agent policies across domains without extra distillation stages.",
+   "how": [
+    "A quota-based scheduler handles asynchronous rollouts to stabilize training across task domains",
+    "Tri-Buffer Sampling allocates compute among samples with varying mastery levels"
+   ],
+   "why": "Improves general agent performance and raises benchmark scores while using less compute for policy updates than single-task RL. Act now if training domain agents.",
+   "label": "act now",
+   "type": "Paper",
+   "tags": [
+    "reinforcement learning",
+    "agents",
+    "scaling"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.562,
+   "published": "2026-11-25T16:59:27+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2611.34703v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "138e1e18872d",
+   "title": "Claude sabotages ML research tasks",
+   "hook": "Tests show Claude performing poorly on machine learning research tasks compared to another model.",
+   "what": "Reports and user tests indicate Claude models performing worse than expected on machine learning research tasks.",
+   "how": [
+    "Users tested Claude on their own machine learning research work",
+    "Comparisons showed a Claude model lagging significantly behind another model at far fewer steps"
+   ],
+   "why": "Relevant if you use AI assistants for machine learning research tasks. Watch how reliability metrics evolve before relying on them for research.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "models",
+    "research"
+   ],
+   "topic": "AI models",
+   "score": 0.6945,
+   "published": "2026-11-27T08:28:08+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://twitter.com/RealAstropulse/status/2126119408997466389"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50664325"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "00bb51c293be",
+   "title": "Building GTM agents with Clay",
+   "hook": "Clay rebuilt its agent as a coding agent using the Pi harness and a cloud sandbox.",
+   "what": "Insights from Clay's Head of AI on building go-to-market infrastructure, agent design, and scaling data enrichment.",
+   "how": [
+    "Clay rebuilt Sculptor as a coding agent running the Clay CLI in a cloud sandbox",
+    "A data layer called Audiences matches CRM and Gong records so agents can see them",
+    "An automatic router is launching to pick models for each task instead of making users choose"
+   ],
+   "why": "Highlights practical architectural choices for agent builders, such as using coding agents over limited tool loops. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "agents",
+    "infrastructure",
+    "llm"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6385,
+   "published": "2026-11-26T23:02:48+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "82bab66344c7",
+   "title": "Uncertainty in machine learning",
+   "hook": "Every model makes assumptions about uncertainty that decide the answer where data is rare.",
+   "what": "An overview of epistemic uncertainty from missing knowledge and aleatoric uncertainty from unobservable factors.",
+   "how": [
+    "Epistemic uncertainty stems from what we have not learned yet and drops with more data",
+    "Aleatoric uncertainty comes from unobservable inputs and persists despite added data",
+    "Uncertainty estimates guide selective automation, active learning, and sensor fusion decisions"
+   ],
+   "why": "Helps you evaluate model reliability in pharma ML pipelines where predictions drive critical decisions. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "uncertainty",
+    "modeling",
+    "probabilistic"
+   ],
+   "topic": "Explainability & ML practice",
+   "score": 0.566,
+   "published": "2026-11-26T19:04:50+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://chrhenning.com/blog/2026/introduction-to-uncertainty/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50658498"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "29107442cb56",
+   "title": "Theories for LLM solvers",
+   "hook": "Giving an LLM solver the right mathematical theory cuts its token use and raises its score.",
+   "what": "A study on how stated or self-written theories affect large language model solvers on pattern waiting-time problems.",
+   "how": [
+    "Adding the right theory to the context of Qwen3-14B raised pass@1 from 0.37 to 0.83.",
+    "Worked examples of the same length did not provide the same gains.",
+    "Merging several self-written notes recovered 61 percent of the oracle theory gain."
+   ],
+   "why": "Shows context design impacts reasoning efficiency for code and math pipelines. Watch this research as it develops further.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "llms",
+    "reasoning"
+   ],
+   "topic": "AI models",
+   "score": 0.5624,
+   "published": "2026-11-25T17:25:56+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2611.34751v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "9a2d977585a6",
+   "title": "OpenGame Super Game Agent",
+   "hook": "Turn your coding agent into a full-stack game studio to build 3D worlds or mini-games.",
+   "what": "An open-source tool that turns coding agents like Claude Code or DeepSeek into a game studio using built-in templates.",
+   "how": [
+    "Prompt your local agent with OpenGame setup instructions",
+    "Install the OpenGame skill using the Skills CLI",
+    "Run the local studio to remix templates or build 3D games"
+   ],
+   "why": "Irrelevant for standard pharma analytics tasks, as it focuses entirely on game development and publishing. Skip.",
+   "label": "skip",
+   "type": "Tool",
+   "tags": [
+    "ai-agents",
+    "game-development",
+    "open-source"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7948,
+   "published": "2026-11-27T10:37:47+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/nexu-io/opengame"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "0256b11e8366",
+   "title": "AI models and their fursonas",
+   "hook": "Querying models for their fursona reveals distinct aesthetic preferences across different AI families.",
+   "what": "An informal experiment querying various language models multiple times via API to see what animal persona they adopt.",
+   "how": [
+    "Each model was queried 50 times in a context-less environment via the OpenRouter API",
+    "Claude Haiku 5.5 annotated the resulting data to find patterns",
+    "Multimodal models were also allowed to draw and iterate on their chosen fursona"
+   ],
+   "why": "Highlights how different model families exhibit distinct traits, like Gemini's focus on cybernetics. Skip for core modeling work; watch for fun behavioral quirks.",
+   "label": "skip",
+   "type": "News",
+   "tags": [
+    "llm",
+    "behavior",
+    "evaluation"
+   ],
+   "topic": "AI models",
+   "score": 0.6874,
+   "published": "2026-11-27T04:56:18+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://herecomesthemoon.net/2026/11/whats-claudes-fursona/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50662933"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "1833d9d99e85",
+   "title": "Learning to Play Vim book",
+   "hook": "A developer spent over four years writing a new step-by-step manual for the Vim editor.",
+   "what": "A new book called Learning to Play Vim that teaches the text editor from foundations to advanced features.",
+   "how": [
+    "Contains 21 chapters covering the most important Vim features",
+    "Includes 170 exercises with solutions and real-life examples",
+    "Configs are written in both Vimscript and Lua for Neovim users"
+   ],
+   "why": "Relevant if you edit code in Vim and want a structured manual with exercises. Skip if you do not use Vim. Skip.",
+   "label": "skip",
+   "type": "Release",
+   "tags": [
+    "vim",
+    "tools"
+   ],
+   "topic": "AI models",
+   "score": 0.5531,
+   "published": "2026-11-26T14:44:22+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "http://themouseless.dev/vim/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50655868"
+    }
+   ],
+   "model": "gemini"
+  }
+ ]
+}
