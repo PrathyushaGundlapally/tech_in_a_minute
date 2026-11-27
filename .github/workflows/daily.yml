@@ -2,7 +2,7 @@ name: Daily cards
 
 on:
   schedule:
-    - cron: "30 5 * * *"   # 05:30 UTC every day
+    - cron: "37 2 * * *"   # 02:37 UTC = 8:07 AM IST
   workflow_dispatch: {}     # "Run workflow" button for manual runs
   push:
     branches: [main]
