@@ -46,7 +46,14 @@
 "https://arxiv.org/abs/2611.34756": "2026-11-27",
 "https://arxiv.org/abs/2611.34751": "2026-11-27",
 "https://arxiv.org/abs/2611.34703": "2026-11-27",
-"https://themouseless.dev/vim": "2026-11-27"
+"https://themouseless.dev/vim": "2026-11-27",
+"https://github.com/DeadInternetStudios/100x-engineer-skill": "2026-11-28",
+"https://github.com/leaf7684/windows-modern-media-player": "2026-11-28",
+"https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical": "2026-11-28",
+"https://latent.space/p/ainews-inside-the-exploding-coding-data-market": "2026-11-28",
+"https://simonwillison.net/2026/Nov/27/datasette-mcp": "2026-11-28",
+"https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i": "2026-11-28",
+"https://simonwillison.net/2026/Nov/27/datasette-charts": "2026-11-28"
 },
 "titles": [
 [
@@ -236,6 +243,34 @@
 [
 "Show HN: I wrote an entire Vim manual over 4 years",
 "2026-11-27"
+],
+[
+"DeadInternetStudios/100x-engineer-skill: 100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
+"2026-11-28"
+],
+[
+"leaf7684/windows-modern-media-player: Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture.",
+"2026-11-28"
+],
+[
+"GPT 6.2 Astra solves a historical mystery",
+"2026-11-28"
+],
+[
+"[AINews] Inside the exploding Coding Data Market",
+"2026-11-28"
+],
+[
+"datasette-mcp 0.4",
+"2026-11-28"
+],
+[
+"Inside the AI Training Data Market \u2014 Gabe Greenberg, G2i",
+"2026-11-28"
+],
+[
+"datasette-charts 0.4a0",
+"2026-11-28"
 ]
 ]
 }

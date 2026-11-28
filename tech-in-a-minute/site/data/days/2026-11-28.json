@@ -1,0 +1,208 @@
+{
+ "date": "2026-11-28",
+ "generated_at": "2026-11-28T10:50:08+00:00",
+ "cards": [
+  {
+   "id": "8f4aa0deafac",
+   "title": "100x engineer skill",
+   "hook": "An open-source skill that turns prompts into formally verified, production-ready code.",
+   "what": "A tool by a former Cursor engineer for Claude Code, Cursor, and Codex that makes coding agents solve the final ten percent of development by formally verifying small code blocks.",
+   "how": [
+    "Splits work into small blocks and answers six questions like state and invariants in plain sentences",
+    "A small model runs real functions while a checker visits every reachable state",
+    "A ledger tracks code changes and stales properties if code updates without a re-check"
+   ],
+   "why": "Helps build reliable internal data apps or pipelines with fewer agent errors. Act now if you use coding agents and want verifiable code.",
+   "label": "act now",
+   "type": "Tool",
+   "tags": [
+    "ai-agents",
+    "formal-verification",
+    "cursor"
+   ],
+   "topic": "Dev tools",
+   "score": 0.7143,
+   "published": "2026-11-28T10:47:39+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/DeadInternetStudios/100x-engineer-skill"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "01cdd83d3c55",
+   "title": "GPT-6.2 Astra does historical research",
+   "hook": "OpenAI's newest model autonomously solved an open historical mystery by finding an obscure archival source.",
+   "what": "A new AI model that performs long-running, open-ended tasks like reading historical sources and forming hypotheses.",
+   "how": [
+    "It autonomously identifies and reads public primary and secondary sources",
+    "It discovers little-known documents in paper archives to test hypotheses",
+    "It handles complex verification tasks, such as checking ledger math against images"
+   ],
+   "why": "Shows advanced AI reasoning moving from math into non-deterministic fields like historical analysis. Watch.",
+   "label": "watch",
+   "type": "Release",
+   "tags": [
+    "llm",
+    "reasoning",
+    "agents"
+   ],
+   "topic": "AI models",
+   "score": 0.6836,
+   "published": "2026-11-27T15:03:17+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50667744"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "8850a83cf6f1",
+   "title": "The coding data market",
+   "hook": "One-year-old startups are making $100m a year selling training data to frontier labs.",
+   "what": "A look inside the training-data market where engineers design tasks, choose starting data, and build verifiers to grade results.",
+   "how": [
+    "Engineers design the coding task and select starting data",
+    "Teams build a verifier that can grade the result",
+    "Labs pay extra for exclusive data competitors cannot buy"
+   ],
+   "why": "Highlights how frontier labs source training data for coding models. Useful background if you evaluate model training sources. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "training data",
+    "coding"
+   ],
+   "topic": "AI models",
+   "score": 0.6464,
+   "published": "2026-11-28T03:45:59+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/ainews-inside-the-exploding-coding-data-market/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "a628d534a141",
+   "title": "datasette-mcp 0.4",
+   "hook": "This release adds an MCP server to any Datasette instance for AI tools.",
+   "what": "datasette-mcp version 0.4 adds a /-/mcp model context protocol server to any Datasette instance, making it compatible with Datasette 1.0a44.",
+   "how": [
+    "Adds a /-/mcp MCP server to any Datasette instance",
+    "Fixed for compatibility with Datasette 1.0a44"
+   ],
+   "why": "Relevant if your data workflows use Datasette and model context protocol servers. Watch.",
+   "label": "watch",
+   "type": "Release",
+   "tags": [
+    "datasette",
+    "mcp"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5949,
+   "published": "2026-11-27T00:26:17+00:00",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Nov/27/datasette-mcp/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "42f8ff418476",
+   "title": "The AI training data market",
+   "hook": "Frontier labs choose between paying more for exclusive training data or taking a discount on shared data.",
+   "what": "An overview of how AI labs buy training data, design tasks just ahead of model capability, and budget for pilots.",
+   "how": [
+    "Senior engineers design tasks, pick seed data, and build verifiers",
+    "Labs decide whether to buy exclusive data or shared datasets",
+    "Idle GPUs push labs to purchase ready-made training data off the shelf"
+   ],
+   "why": "Relevant if you build specialized datasets or evaluation tasks for models. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "training data",
+    "frontier models"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5172,
+   "published": "2026-11-27T22:19:18+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/inside_the_ai_training_data_market_gabe_greenberg_g2i/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "c086298167a0",
+   "title": "Windows Modern Media Player",
+   "hook": "A free open-source media player for Windows featuring VLC playback and picture-in-picture.",
+   "what": "An open-source video and audio player built with C# and .NET for Windows 10 and 11.",
+   "how": [
+    "Download the release archive from GitHub and extract the executable and libvlc.dll",
+    "Launch the application to play local or network media using the VLC engine",
+    "Control playback using keyboard shortcuts, touch gestures, or picture-in-picture mode"
+   ],
+   "why": "Irrelevant to data science, machine learning, or pharma analytics workflows. Skip.",
+   "label": "skip",
+   "type": "Tool",
+   "tags": [
+    "windows",
+    "media-player",
+    "csharp"
+   ],
+   "topic": "Data engineering",
+   "score": 0.7046,
+   "published": "2026-11-28T10:47:39+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/leaf7684/windows-modern-media-player"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "68cfb35a007a",
+   "title": "datasette-charts 0.4a0",
+   "hook": "A new chart plugin release for Datasette makes building additional chart plugins more ergonomic.",
+   "what": "A charting plugin for Datasette that features a new plugin hook for defining custom chart types.",
+   "how": [
+    "Addresses friction points found while building experimental plugins with Claude Opus 5.5",
+    "Adds a website at charts.datasette.io with a tutorial for plugin authors",
+    "Includes a gallery showing core charts linked to interactive demos on Datasette Lite"
+   ],
+   "why": "Relevant if you use Datasette for internal data exploration or interactive dashboards. Otherwise, skip.",
+   "label": "skip",
+   "type": "Release",
+   "tags": [
+    "visualization",
+    "datasette"
+   ],
+   "topic": "AI models",
+   "score": 0.4618,
+   "published": "2026-11-27T23:57:17+00:00",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Nov/27/datasette-charts/"
+    }
+   ],
+   "model": "gemini"
+  }
+ ]
+}
