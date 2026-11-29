@@ -1,0 +1,159 @@
+{
+ "date": "2026-11-29",
+ "generated_at": "2026-11-29T10:55:14+00:00",
+ "cards": [
+  {
+   "id": "a47ff2eccf68",
+   "title": "Malicious code hidden inside GGUF model files",
+   "hook": "Malicious code hides after model weights in GGUF files and uses chat templates to execute.",
+   "what": "Local LLM files in GGUF format can contain hidden malware appended after the last tensor and chat templates poisoned to trigger execution.",
+   "how": [
+    "Attackers append executables past the end of the tensor data where loaders never read",
+    "Chat templates are poisoned to quietly insert instructions or prompt users to run commands",
+    "The open-source tool gguf-radar detects and cleans these files without changing weights"
+   ],
+   "why": "Relevant if your team downloads open-weights GGUF models for local testing or pipelines. Scan local files with gguf-radar if you downloaded public models. Act now.",
+   "label": "act now",
+   "type": "News",
+   "tags": [
+    "security",
+    "models",
+    "inference"
+   ],
+   "topic": "AI models",
+   "score": 0.725,
+   "published": "2026-11-28T11:57:04+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50676752"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "71c7aad5f1d4",
+   "title": "Code-driven AI illustrations",
+   "hook": "Frontier text models design better graphics through code than traditional image generators do through pixels.",
+   "what": "Generating visual assets like SVGs, HTML, or Blender scripts via code rather than outputting raw bitmap images.",
+   "how": [
+    "The LLM writes code to define the visual elements, text, and layout",
+    "You or the model can precisely edit specific text, layers, or shapes by modifying the code",
+    "Agents execute scripts to generate files like SVGs, PDFs, or WebGPU shaders"
+   ],
+   "why": "Removes bitmap limitations like text distortion and non-editable layers when building diagrams or UI components. Act now.",
+   "label": "act now",
+   "type": "Technique",
+   "tags": [
+    "design",
+    "generation",
+    "code"
+   ],
+   "topic": "AI models",
+   "score": 0.64,
+   "published": "2026-11-28T17:45:40+00:00",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "91b0d57339c9",
+   "title": "f*ck_data_brokers.py",
+   "hook": "A free Python script sends legal opt-out and deletion requests to data brokers on your behalf.",
+   "what": "An open-source tool that contacts over 600 data brokers to request personal data deletion based on local laws.",
+   "how": [
+    "You provide basic details like your name, city, and email address",
+    "The script generates legal opt-out and deletion letters quoting your local privacy laws",
+    "It sends the requests, reads replies, and tracks quiet brokers for follow-up"
+   ],
+   "why": "Relevant if you want to remove your personal information from data collection registries without manual effort. Act now.",
+   "label": "act now",
+   "type": "Tool",
+   "tags": [
+    "privacy",
+    "python",
+    "cli"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.636,
+   "published": "2026-11-29T10:53:57+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/gary23w/f-ck_data_brokers"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "00b58e4385b8",
+   "title": "Task framing and Claude Code behavior",
+   "hook": "Changing how a task is described alters how many turns Claude Code takes, though reasons remain unclear.",
+   "what": "A study on whether altering the description of model development and human review changes how Claude Code performs GPU kernel optimization and bug-fixing.",
+   "how": [
+    "Tested the same tasks with different prompts about training data use and human review",
+    "Measured turns per session, execution time, and output quality across 295 sessions",
+    "Compared results against a plain run with no added instruction framing"
+   ],
+   "why": "Highlights how prompt context influences agent behavior in coding and optimization workflows. Watch for clearer insights into underlying mechanisms.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "evaluation",
+    "llm"
+   ],
+   "topic": "AI models",
+   "score": 0.7484,
+   "published": "2026-11-28T10:37:40+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50676390"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "4d439123d261",
+   "title": "Papercraft agent skill for JavaScript",
+   "hook": "An agent skill that builds games and web pages in a pop-up papercraft style using JavaScript.",
+   "what": "A skill for AI coding assistants to generate interactive scenes, games, animations, and web pages styled like handcrafted paper models.",
+   "how": [
+    "Add the skill using your agent's command line or skills folder",
+    "Ask the agent to build scenes or pages in a pop-up paper style",
+    "Render stills or video clips using the bundled capture script"
+   ],
+   "why": "If your team builds interactive web demos or internal app UI with AI agents, this adds a distinct visual style. Skip for core pharma ML tasks. Skip.",
+   "label": "skip",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "javascript",
+    "visualization"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7686,
+   "published": "2026-11-29T10:53:57+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/xikhar/papercraft"
+    }
+   ],
+   "model": "gemini"
+  }
+ ]
+}
