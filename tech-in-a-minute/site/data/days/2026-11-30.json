@@ -1,0 +1,224 @@
+{
+ "date": "2026-11-30",
+ "generated_at": "2026-11-30T12:10:45+00:00",
+ "cards": [
+  {
+   "id": "4e3134df7e80",
+   "title": "Clipy screen recorder",
+   "hook": "Record your screen and talk so both humans and AI agents get a complete transcript, key moments, and screenshots.",
+   "what": "An open-source, AI-native screen recorder that turns videos, Loom links, and YouTube URLs into an open AREC format for agents.",
+   "how": [
+    "Transcribes audio on your machine using Apple speech, Parakeet, or Whisper",
+    "Extracts key moments, clicks, and screenshots using ffmpeg",
+    "Outputs a plain markdown AREC file that agents like Claude Code or Cursor can read"
+   ],
+   "why": "Gives your coding agents direct visual context from bug recordings without manual screenshots. Act now if you use local AI coding assistants.",
+   "label": "act now",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "transcription",
+    "video"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.793,
+   "published": "2026-11-30T12:09:37+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/clipy-recorder/clipy"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "d42552f2269d",
+   "title": "Captae local media library with MCP server",
+   "hook": "An open source media downloader and library for local files that includes an MCP server for AI assistants.",
+   "what": "A tool that downloads videos and audio, saves them to a searchable library, transcribes audio locally, and connects to AI assistants via Model Context Protocol.",
+   "how": [
+    "Downloads media from thousands of sites using yt-dlp and browser extensions",
+    "Transcribes media locally into text transcripts without uploading audio",
+    "Exposes local tools to AI assistants like Claude and Cursor through an MCP server"
+   ],
+   "why": "Useful if you want local AI agents to search or process video and audio footage directly on your workstation. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "mcp",
+    "audio",
+    "agents"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7909,
+   "published": "2026-11-30T12:09:37+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/sol1560/Captae"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "d29d74c6430c",
+   "title": "AI helps find dwarf planet candidate",
+   "hook": "An AI model helped find a dwarf planet candidate hiding in public archives for twelve years.",
+   "what": "A researcher used a Claude model to debug orbit code, enabling the discovery of a large solar system object in archival telescope images.",
+   "how": [
+    "The AI model spotted a bug in the orbit calculation code",
+    "Fixed code tested fifty billion orbits against old public telescope images",
+    "The object was successfully identified in thirteen archival images spanning twelve years"
+   ],
+   "why": "Demonstrates AI assisting complex data validation and debugging across large scientific archives. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "ai",
+    "astronomy",
+    "debugging"
+   ],
+   "topic": "AI models",
+   "score": 0.721,
+   "published": "2026-11-29T23:39:37+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50693649"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "df7354f9899b",
+   "title": "Google account bans from Gemini",
+   "hook": "A user lost twenty years of access and income after their Google account was banned over Gemini usage.",
+   "what": "Reports highlight risks when AI tool usage triggers automated account bans that disrupt entire digital ecosystems.",
+   "how": [
+    "Users report sudden bans tied to Gemini usage without clear explanations",
+    "Loss of a primary account impacts email, income, and family sharing plans",
+    "Calls are growing for Google to limit the blast radius of bans"
+   ],
+   "why": "Highlights the business continuity risk of tying central enterprise and personal accounts to consumer AI tools. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "gemini",
+    "accounts",
+    "governance"
+   ],
+   "topic": "AI models",
+   "score": 0.7176,
+   "published": "2026-11-29T14:01:07+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://twitter.com/complex_maths/status/2126864616538165581"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50687973"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "bac68c4c09ff",
+   "title": "Coding agents and engineering skills",
+   "hook": "Coding is largely solved by agents, shifting the engineer's job from typing code to management and architecture.",
+   "what": "A discussion on how widespread adoption of coding agents changes software engineering, leaving the physical typing of code behind.",
+   "how": [
+    "Experienced engineers use core skills to evaluate what is good to build and understand trade-offs",
+    "Engineers ensure software remains performant, secure, and aligned with what is actually possible",
+    "Specialists operate coding agents rapidly because they understand the underlying technical domain"
+   ],
+   "why": "Highlights that technical judgment matters more than syntax as agents write the code. Watch for how this impacts team workflows in pharma analytics.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "coding-agents",
+    "generative-ai",
+    "llms"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5448,
+   "published": "2026-11-29T23:58:09+00:00",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "319c1a171324",
+   "title": "Google Antigravity 1.5.17 quota bug",
+   "hook": "Custom agents burn four times more Gemini quota per token in version 1.5.17.",
+   "what": "A regression in the Antigravity CLI causes custom agents to consume four times the expected Gemini weekly and 5-hour quota.",
+   "how": [
+    "Version 1.5.17 introduced a quota consumption bug specifically for custom agents",
+    "Default agents without the custom flag maintain normal token quota rates",
+    "The issue manifests during headless stdio ACP client runs using Gemini models"
+   ],
+   "why": "If your workflows use custom CLI agents with Gemini, this bug drains your token limits prematurely. Skip unless you hit this regression; watch otherwise.",
+   "label": "skip",
+   "type": "News",
+   "tags": [
+    "cli",
+    "gemini",
+    "quota"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7162,
+   "published": "2026-11-29T10:46:31+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50686688"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "e32c8892af81",
+   "title": "OpenGoat AI agents on P vs NP",
+   "hook": "Hundreds of AI agents run in public to tackle the P versus NP problem.",
+   "what": "OpenGoat is a project by Lior and Ami running hundreds of AI agents that check every result in Lean.",
+   "how": [
+    "Agents work on units of work from a public desk",
+    "Every result is checked in Lean",
+    "Sponsors pay for inference and compute costs"
+   ],
+   "why": "Highlights how crowdsourced agent fleets are applied to complex mathematical problems. Skip for your production pipelines right now.",
+   "label": "skip",
+   "type": "News",
+   "tags": [
+    "agents",
+    "compute"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6629,
+   "published": "2026-11-29T13:43:04+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://pequalnp.com/pnp"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50687817"
+    }
+   ],
+   "model": "gemini"
+  }
+ ]
+}

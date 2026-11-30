@@ -58,7 +58,14 @@
 "https://xinyadu.github.io/blog/claude-code-sabotage.html": "2026-11-29",
 "https://malspark.com/blog/malicious-gguf-models-hugging-face": "2026-11-29",
 "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations": "2026-11-29",
-"https://github.com/gary23w/f-ck_data_brokers": "2026-11-29"
+"https://github.com/gary23w/f-ck_data_brokers": "2026-11-29",
+"https://github.com/clipy-recorder/clipy": "2026-11-30",
+"https://github.com/sol1560/Captae": "2026-11-30",
+"https://joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate": "2026-11-30",
+"https://twitter.com/complex_maths/status/2126864616538165581": "2026-11-30",
+"https://github.com/google-antigravity/antigravity-cli/issues/1890": "2026-11-30",
+"https://pequalnp.com/pnp": "2026-11-30",
+"https://simonwillison.net/2026/Nov/29/lennys-podcast": "2026-11-30"
 },
 "titles": [
 [
@@ -296,6 +303,34 @@
 [
 "gary23w/f-ck_data_brokers: f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
 "2026-11-29"
+],
+[
+"clipy-recorder/clipy: The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.",
+"2026-11-30"
+],
+[
+"sol1560/Captae: Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+"2026-11-30"
+],
+[
+"Claude and I found a dwarf planet candidate",
+"2026-11-30"
+],
+[
+"Google account banned due to Gemini usage?",
+"2026-11-30"
+],
+[
+"Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+"2026-11-30"
+],
+[
+"Crowdsourcing AI Agents to Solve P Equals NP",
+"2026-11-30"
+],
+[
+"Lenny's Podcast: Coding is solved\u2014now what do we do? - Simon Willison",
+"2026-11-30"
 ]
 ]
 }
