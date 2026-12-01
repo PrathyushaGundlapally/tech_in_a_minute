@@ -1,0 +1,467 @@
+{
+ "date": "2026-12-01",
+ "generated_at": "2026-12-01T19:52:36+00:00",
+ "cards": [
+  {
+   "id": "b0d71194e0ab",
+   "title": "safe-anything",
+   "hook": "A local security scanner checks your code, dependencies, and AI agent settings for vulnerabilities.",
+   "what": "A command-line tool written in Rust that scans code, lockfiles, secrets, and AI agent setups for security flaws without uploading data.",
+   "how": [
+    "Run a single command locally with no configuration or account needed",
+    "Detects SQL injection, leaked API keys, vulnerable dependencies, and insecure agent configurations",
+    "Outputs machine-readable reports or integrates into CI using standard exit codes"
+   ],
+   "why": "If you build custom AI agents or write code on Databricks, use this to scan your configs and code for exposed secrets. Act now.",
+   "label": "act now",
+   "type": "Tool",
+   "tags": [
+    "security",
+    "devsecops",
+    "rust"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7811,
+   "published": "2026-12-01T19:50:23+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/erkamyaman/safe-anything"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "61444d911f5b",
+   "title": "Claude vs GPT prompt cache expiration",
+   "hook": "Claude drops prompt caches after 5 minutes while GPT keeps them for 30, spiking agent costs.",
+   "what": "A comparison of prompt caching time-to-live limits between Claude and GPT models across coding agent workflows.",
+   "how": [
+    "Claude uses a 5-minute cache timeout, whereas GPT uses a 30-minute minimum",
+    "Pauses longer than 5 minutes cause Claude to evict the cache and bill a full rewrite",
+    "Continuous agent loops keep the timer warm, but developer pauses trigger high rewrite costs on Claude"
+   ],
+   "why": "If your team builds agents that pause for human review, Claude's short cache window heavily increases token bills compared to GPT. Act now when budgeting agent architectures.",
+   "label": "act now",
+   "type": "News",
+   "tags": [
+    "caching",
+    "cost",
+    "agents"
+   ],
+   "topic": "AI models",
+   "score": 0.7745,
+   "published": "2026-12-01T16:27:59+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50717029"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "86eb851954be",
+   "title": "Progress-Aware On-Policy Distillation",
+   "hook": "Condition teacher supervision on actual student progress to train better multimodal agents.",
+   "what": "A distillation method that measures a student's answer readiness to adjust supervision on long-horizon tasks.",
+   "how": [
+    "Quantifies progress using the step-wise change in support for the reference answer",
+    "Applies reverse KL for progress and forward KL for low-progress interactions",
+    "Masks low-progress losses on verified-success trajectories without adding inference overhead"
+   ],
+   "why": "Improves accuracy and reduces budget exhaustion for smaller multimodal models on complex tasks without slowing inference. Act now.",
+   "label": "act now",
+   "type": "Paper",
+   "tags": [
+    "distillation",
+    "multimodal",
+    "agents"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7339,
+   "published": "2026-11-29T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2611.40952"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2611.40952"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "32dcf119bfc3",
+   "title": "Databricks Marketplace skills",
+   "hook": "Vendors can now publish governed agent instructions directly into your Databricks workspace.",
+   "what": "Unity Gateway Skills are instructions that teach an agent how to complete specific tasks, shared via Databricks Marketplace.",
+   "how": [
+    "Skills contain a SKILL.md file and optional reference files following an open specification",
+    "Customers install skills into their own Unity Catalog in a few clicks",
+    "Agents read the instructions live over Model Context Protocol or download them locally"
+   ],
+   "why": "Lets your data science agents use verified vendor expertise, like NVIDIA model configs, with full Unity Catalog security and audit logs. Act now.",
+   "label": "act now",
+   "type": "Release",
+   "tags": [
+    "agents",
+    "databricks",
+    "governance"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6544,
+   "published": "2026-12-01T17:06:00+00:00",
+   "sources": [
+    {
+     "name": "Databricks",
+     "url": "https://www.databricks.com/blog/make-your-agents-experts-databricks-marketplace-skills"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "36ab5160cd4d",
+   "title": "Lakehouse//RT for millisecond AI sales agents",
+   "hook": "Aurasell uses Databricks to cut AI agent query latency down to 200–300 ms.",
+   "what": "A platform setup where AI sales agents run directly on governed lakehouse tables without copying data.",
+   "how": [
+    "Lakehouse//RT cut serving costs 7x and query latency down to 300 ms",
+    "Unity Gateway routes agent calls to the right model",
+    "Agents access unified structured and unstructured business context"
+   ],
+   "why": "Shows how to give GenAI agents fast, governed access to enterprise data on Databricks instead of fragmented GTM tools. Act now.",
+   "label": "act now",
+   "type": "Technique",
+   "tags": [
+    "databricks",
+    "agents",
+    "lakehouse"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6523,
+   "published": "2026-12-01T16:00:00+00:00",
+   "sources": [
+    {
+     "name": "Databricks",
+     "url": "https://www.databricks.com/blog/aurasell-runs-millisecond-ai-sales-agents-lakehousert"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "1c8ff3db5d58",
+   "title": "Securing coding agents",
+   "hook": "Combine OpenShell and Databricks Lakewatch to sandbox local coding agents and monitor their data access.",
+   "what": "A reference workflow using OpenShell for local agent sandboxing and Databricks Unity Catalog plus Lakewatch for governance and telemetry.",
+   "how": [
+    "OpenShell enforces runtime filesystem and network policies around the local coding agent",
+    "Databricks Unity Catalog applies permission boundaries for Lakehouse data access",
+    "Lakewatch collects security signals and telemetry to investigate agent activity and anomalies"
+   ],
+   "why": "Relevant if your data science team deploys local coding agents that query Databricks. Connects agent actions with Lakehouse security. Act now.",
+   "label": "act now",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "security",
+    "databricks"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6458,
+   "published": "2026-12-01T12:30:00+00:00",
+   "sources": [
+    {
+     "name": "Databricks",
+     "url": "https://www.databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "a8f6fbebe3fe",
+   "title": "QFrBLiMa benchmark",
+   "hook": "A new benchmark tests if models can spot regional linguistic markers in Quebec French versus Metropolitan French.",
+   "what": "QFrBLiMa contains 1,205 sentence pairs covering 241 linguistic markers across 12 thematic categories, based on the Grand dictionnaire terminologique.",
+   "how": [
+    "Evaluates zero-shot prompting of eight large language models, where Gemini reached 93.53 percent accuracy",
+    "Evaluates supervised fine-tuning of five BERT-family encoders on a separate corpus, where CamemBERT reached 72.45 percent accuracy"
+   ],
+   "why": "Relevant if you build NLP applications for specific French regional variants. The dataset and models are available on GitHub and Hugging Face. Act now.",
+   "label": "act now",
+   "type": "Paper",
+   "tags": [
+    "nlp",
+    "benchmark",
+    "french"
+   ],
+   "topic": "LLM evaluation",
+   "score": 0.5794,
+   "published": "2026-11-30T18:52:48+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2611.41884v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "a21b88813b82",
+   "title": "Inkworks agent skill",
+   "hook": "An agent skill that builds interactive 3D engineering style how-it-works pages from code.",
+   "what": "An open source agent skill for generating interactive 3D technical explainers that look like engineering drawings, built using three.js and closed-form kinematics.",
+   "how": [
+    "Install the skill via npx, plugin commands, or curl",
+    "Ask your coding agent to build an interactive machine page",
+    "Use the kit files and python scripts to test, record, and verify the output"
+   ],
+   "why": "Relevant if you build internal technical documentation or agent-driven educational apps. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "agent-skills",
+    "3d",
+    "threejs"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7752,
+   "published": "2026-12-01T19:50:23+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/Moh4696/inkworks-skill"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "ced071965c2e",
+   "title": "Weight-space programming for LLMs",
+   "hook": "An LLM writes a compiler that populates 97% of a model's weights directly, skipping gradient steps.",
+   "what": "A language model architecture where an LLM compiles text corpus statistics into frozen sparse tables, while a tiny 103M-parameter network trains on top.",
+   "how": [
+    "Gemini 4 writes a compiler turning 31.8B tokens into a frozen 7.96 GiB sparse table bank",
+    "A Transformer reads these tables via an Engram block and gated output fusion",
+    "An external edit layer adds new facts instantly without gradient updates"
+   ],
+   "why": "Offers continual knowledge updates without retraining, solving a major pain point for proprietary domain apps. Watch.",
+   "label": "watch",
+   "type": "Technique",
+   "tags": [
+    "architecture",
+    "weights",
+    "pretraining"
+   ],
+   "topic": "AI models",
+   "score": 0.7601,
+   "published": "2026-11-30T13:00:19+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://weights-as-code.pages.dev/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50699217"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "9334d9f10816",
+   "title": "Youtu-VL 2.0",
+   "hook": "A native multimodal model that uses modality-aware capacity, routing, and memory to handle text and images.",
+   "what": "Youtu-VL2.0-32B-A4B-Base is a 32-billion parameter multimodal Mixture-of-Experts architecture trained on 15.2 trillion tokens with a 256K context window.",
+   "how": [
+    "Visual features from Qwen3-VL enter a shared decoder interleaving KDA and gated DSA layers",
+    "Token-level modality labels coordinate experts, quantile balancing, and text-selective memory",
+    "A multi-stage curriculum scales training to a 256K context window"
+   ],
+   "why": "Relevant if you evaluate large multimodal models with long context windows. Watch for open releases.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "multimodal",
+    "mixture-of-experts",
+    "vision"
+   ],
+   "topic": "AI models",
+   "score": 0.7526,
+   "published": "2026-11-29T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2611.40926"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2611.40926"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "23f82bb85c61",
+   "title": "Visual Agents and Recursive Self-Improvement",
+   "hook": "A survey of visual agents that use images, videos, and interactive feedback to solve tasks.",
+   "what": "A systematic overview of visual agents that extend language model capabilities into visual domains like understanding, generation, computer use, and embodied interaction.",
+   "how": [
+    "Visual agents operate within an associated agent harness",
+    "Mechanisms for improvement are categorized by depth of experience-driven change",
+    "Levels include within-task adaptation, self-evolution, and recursive self-improvement"
+   ],
+   "why": "Relevant if you build agents processing images or videos. Provides a reference for evaluation protocols across diverse tasks. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "vision"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7373,
+   "published": "2026-11-29T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2611.41879"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2611.41879"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "053ffcd34ab8",
+   "title": "Draftmux",
+   "hook": "A graphical editor for polishing text written by your coding agent before it goes out.",
+   "what": "A tool to refine agent-written messages like pull request descriptions or Slack updates, offering a live preview and iterative chat.",
+   "how": [
+    "Install the command line tool so your coding agent can run draftmux",
+    "Edit Markdown beside a live preview of how it looks on GitHub or Slack",
+    "Select text to get alternatives, shorten, tighten, or chat for changes"
+   ],
+   "why": "Helps you clean up agent-generated updates without using standard chat interfaces. Useful if your agents write team communications. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "workflow",
+    "gui"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.727,
+   "published": "2026-12-01T11:29:50+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://draftmux.raine.dev/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50713581"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "bc03e88ddc9c",
+   "title": "NVIDIA Reference Architecture for Data Processing",
+   "hook": "Traditional storage networks bottleneck AI agents, so this design moves storage traffic to the scale-out network.",
+   "what": "A system architecture using NVIDIA Vera servers and SuperNICs to feed data-intensive agentic workloads to GPUs faster.",
+   "how": [
+    "Routes compute and storage traffic over the scale-out network using ConnectX SuperNICs",
+    "Uses RDMA and GPUDirect Storage to move remote data directly into GPU memory",
+    "Applies CUDA-X libraries like cuDF and cuVS to accelerate SQL and vector search"
+   ],
+   "why": "Relevant if your data pipelines struggle to feed GPUs during heavy agentic retrieval. Watch if you manage enterprise infrastructure; skip for now otherwise.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "infrastructure",
+    "agents",
+    "storage"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6283,
+   "published": "2026-12-01T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "NVIDIA Developer",
+     "url": "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "4387ab13e58f",
+   "title": "EnvOpt for agent post-training",
+   "hook": "A closed-loop framework improves tool-using agents by organizing environment evolution around traceable training targets.",
+   "what": "A data-centric recursive self-improvement method that turns environment generation into an adaptive, closed-loop data improvement process for agents.",
+   "how": [
+    "A traceable behavioral map exposes recurring patterns in the model",
+    "Iterative construction faithfully realizes training targets as executable environments",
+    "Target-conditioned context refinement facilitates accumulated feedback utilization"
+   ],
+   "why": "Addresses why tool-using agents struggle with recursive self-improvement by maintaining a coherent connection from behavior to learning outcomes. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "post-training",
+    "environments"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5796,
+   "published": "2026-11-30T18:59:23+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2611.41901v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "fcd10d316494",
+   "title": "DriveStreamBench for vision-language models",
+   "hook": "Evaluate if vision-language models can monitor live driving video streams and issue calibrated user alerts.",
+   "what": "A benchmark for assessing vision-language models on continuous streaming driving videos against user-specified conditions.",
+   "how": [
+    "Organizes capabilities into four cognitive levels from shared driving events",
+    "Tests models under a unified streaming protocol",
+    "Includes DriveStream-SFT as a supervised reference baseline model"
+   ],
+   "why": "Tests streaming video tasks relevant to real-time monitoring agents, but current models fail this evaluation. Skip for now.",
+   "label": "skip",
+   "type": "Paper",
+   "tags": [
+    "vision-language",
+    "streaming",
+    "benchmark"
+   ],
+   "topic": "Data engineering",
+   "score": 0.7154,
+   "published": "2026-11-29T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2611.40972"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2611.40972"
+    }
+   ],
+   "model": "gemini"
+  }
+ ]
+}

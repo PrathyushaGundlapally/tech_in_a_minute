@@ -65,7 +65,22 @@
 "https://twitter.com/complex_maths/status/2126864616538165581": "2026-11-30",
 "https://github.com/google-antigravity/antigravity-cli/issues/1890": "2026-11-30",
 "https://pequalnp.com/pnp": "2026-11-30",
-"https://simonwillison.net/2026/Nov/29/lennys-podcast": "2026-11-30"
+"https://simonwillison.net/2026/Nov/29/lennys-podcast": "2026-11-30",
+"https://github.com/erkamyaman/safe-anything": "2026-12-01",
+"https://github.com/Moh4696/inkworks-skill": "2026-12-01",
+"https://requesty.ai/blog/claude-5-minute-prompt-cache": "2026-12-01",
+"https://weights-as-code.pages.dev": "2026-12-01",
+"https://arxiv.org/abs/2611.40926": "2026-12-01",
+"https://arxiv.org/abs/2611.41879": "2026-12-01",
+"https://arxiv.org/abs/2611.40952": "2026-12-01",
+"https://draftmux.raine.dev": "2026-12-01",
+"https://arxiv.org/abs/2611.40972": "2026-12-01",
+"https://databricks.com/blog/make-your-agents-experts-databricks-marketplace-skills": "2026-12-01",
+"https://databricks.com/blog/aurasell-runs-millisecond-ai-sales-agents-lakehousert": "2026-12-01",
+"https://databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch": "2026-12-01",
+"https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture": "2026-12-01",
+"https://arxiv.org/abs/2611.41901": "2026-12-01",
+"https://arxiv.org/abs/2611.41884": "2026-12-01"
 },
 "titles": [
 [
@@ -331,6 +346,66 @@
 [
 "Lenny's Podcast: Coding is solved\u2014now what do we do? - Simon Willison",
 "2026-11-30"
+],
+[
+"erkamyaman/safe-anything: Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules \u00b7 9 languages \u00b7 15 lockfile formats \u00b7 MCP server, Claude Code plugin a",
+"2026-12-01"
+],
+[
+"Moh4696/inkworks-skill: Inkworks: an agent skill for interactive 3D how-it-works pages drawn like an engineering sheet.",
+"2026-12-01"
+],
+[
+"Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
+"2026-12-01"
+],
+[
+"I built an LLM where Gemini 4 wrote the initial weights as code",
+"2026-12-01"
+],
+[
+"Youtu-VL 2.0: Unlocking Native Multimodal Intelligence with Modality-Aware Capacity, Routing, and Memory",
+"2026-12-01"
+],
+[
+"Vision in the Era of Agents: Toward Recursive Self-Improvement",
+"2026-12-01"
+],
+[
+"Progress-Aware On-Policy Distillation for Multimodal Agents",
+"2026-12-01"
+],
+[
+"Show HN: A GUI for polishing the text your coding agent writes",
+"2026-12-01"
+],
+[
+"DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
+"2026-12-01"
+],
+[
+"Make your agents experts with Databricks Marketplace skills",
+"2026-12-01"
+],
+[
+"Aurasell runs millisecond AI sales agents with Lakehouse//RT",
+"2026-12-01"
+],
+[
+"Securing Coding Agents with OpenShell and Databricks Lakewatch",
+"2026-12-01"
+],
+[
+"Scaling Data Processing for Agentic Workloads with NVIDIA Reference Architecture",
+"2026-12-01"
+],
+[
+"EnvOpt: Closed-Loop Environment Optimization for Agent Post-Training",
+"2026-12-01"
+],
+[
+"QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
+"2026-12-01"
 ]
 ]
 }
