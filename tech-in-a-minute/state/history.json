@@ -80,7 +80,22 @@
 "https://databricks.com/blog/securing-coding-agents-with-openshell-and-databricks-lakewatch": "2026-12-01",
 "https://developer.nvidia.com/blog/scaling-data-processing-for-agentic-workloads-with-nvidia-reference-architecture": "2026-12-01",
 "https://arxiv.org/abs/2611.41901": "2026-12-01",
-"https://arxiv.org/abs/2611.41884": "2026-12-01"
+"https://arxiv.org/abs/2611.41884": "2026-12-01",
+"https://arxiv.org/abs/2612.02442": "2026-12-03",
+"https://arxiv.org/abs/2612.02356": "2026-12-03",
+"https://arxiv.org/abs/2612.02084": "2026-12-03",
+"https://github.com/wrong-nebula/forma": "2026-12-03",
+"https://github.com/sherwinvishesh/clara": "2026-12-03",
+"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate": "2026-12-03",
+"https://arxiv.org/abs/2612.02012": "2026-12-03",
+"https://github.com/finiteloop/truss": "2026-12-03",
+"https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust": "2026-12-03",
+"https://databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster": "2026-12-03",
+"https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code": "2026-12-03",
+"https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky": "2026-12-03",
+"https://arxiv.org/abs/2612.02456": "2026-12-03",
+"https://arxiv.org/abs/2612.02448": "2026-12-03",
+"https://arxiv.org/abs/2612.02446": "2026-12-03"
 },
 "titles": [
 [
@@ -406,6 +421,66 @@
 [
 "QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers",
 "2026-12-01"
+],
+[
+"Freehand: The Bitter Lesson Comes to Agent Harnesses",
+"2026-12-03"
+],
+[
+"Sage-Med-Harness: Scaling Medical Agents with a Co-Evolving Component Ecosystem",
+"2026-12-03"
+],
+[
+"Sage-Interaction, an Omni Interaction Model with Agentic Task Delegation",
+"2026-12-03"
+],
+[
+"wrong-nebula/forma: A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents \u2014 3D B-rep modeling engine, CLI, and MCP server",
+"2026-12-03"
+],
+[
+"sherwinvishesh/clara: Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+"2026-12-03"
+],
+[
+"Gemini 4 Live and Gemini 4 Live Translate",
+"2026-12-03"
+],
+[
+"RoboEscape: Generating Verifiable Escape Rooms for Long-Horizon Robot-Use Agents",
+"2026-12-03"
+],
+[
+"Truss: A programming language optimized for agent-written software",
+"2026-12-03"
+],
+[
+"Amazon releases its first open-weight model, Ergo",
+"2026-12-03"
+],
+[
+"How we ship terabyte LLM models 50x faster",
+"2026-12-03"
+],
+[
+"How do you build securely when AI is writing more of the code?",
+"2026-12-03"
+],
+[
+"[AINews] Amazon Ergo 1.1T-A55B: new US Open Weights Leader... beating Thinky?",
+"2026-12-03"
+],
+[
+"Knowing Where Is Not Enough: Evaluating Multimodal Evidence Acquisition in Search Agents",
+"2026-12-03"
+],
+[
+"Sequence-Level Score Centering Stabilizes Off-Policy LLM Reinforcement Learning",
+"2026-12-03"
+],
+[
+"WASD: Writing Agents Steer Dreams",
+"2026-12-03"
 ]
 ]
 }

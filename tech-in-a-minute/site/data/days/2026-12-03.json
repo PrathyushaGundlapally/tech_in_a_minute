@@ -1,0 +1,483 @@
+{
+ "date": "2026-12-03",
+ "generated_at": "2026-12-03T01:02:22+00:00",
+ "cards": [
+  {
+   "id": "a4e36b23cff6",
+   "title": "Freehand agent harness",
+   "hook": "Stop hardcoding agent prompts and timeouts; give frontier models a shell and let them decide everything.",
+   "what": "A general-purpose agent framework that removes preset workflows and lets frontier models control their own tasks, memory, and actions.",
+   "how": [
+    "Provides the model with a shell, its own memory, and a meter",
+    "Removes preset prompts, tool suites, and fixed timeouts",
+    "Allows the model to decide how to approach tasks dynamically"
+   ],
+   "why": "If you build agents on frontier models, removing rigid harnesses lowers costs and improves speed. Act now if using frontier models.",
+   "label": "act now",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "harness",
+    "llm"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.8258,
+   "published": "2026-11-30T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.02442"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.02442"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.02442v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "d98472028de2",
+   "title": "Forma for AI 3D modeling",
+   "hook": "A tiny pure-Rust modeling engine replaces headless Blender for AI agents, cutting tokens and boosting pass rates.",
+   "what": "A headless 3D polyhedral modeling engine and Model Context Protocol server built for AI agents, replacing heavy Blender workflows.",
+   "how": [
+    "Uses a compact declarative pipe language instead of brittle Python scripting",
+    "Connects directly via an MCP server with a tiny tool schema",
+    "Runs transactions and studio previews without requiring a GPU"
+   ],
+   "why": "Speeds up 3D asset generation workflows and reduces token costs for agents generating CAD or structural models. Act now if building agents for 3D generation.",
+   "label": "act now",
+   "type": "Tool",
+   "tags": [
+    "ai-agents",
+    "mcp",
+    "cad"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7777,
+   "published": "2026-12-03T00:59:45+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/wrong-nebula/forma"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "bef04c4cd1bf",
+   "title": "Gemini 4 Live and Translate",
+   "hook": "Real-time voice interactions get faster, with audio latency cut by over three times.",
+   "what": "New voice models offering faster real-time audio experiences, proactive video, and live speech translation across over 70 languages.",
+   "how": [
+    "Cuts time to first audio by over 3x down to 0.39 seconds",
+    "Adds adjustable thinking levels for multi-step reasoning and tool calls",
+    "Provides over 2,000 preset voices and custom voice replication in Google AI Studio"
+   ],
+   "why": "Relevant if you build voice agents or use GenAI audio APIs on Databricks. Act now if you need low-latency voice features.",
+   "label": "act now",
+   "type": "Release",
+   "tags": [
+    "audio",
+    "llm",
+    "api"
+   ],
+   "topic": "AI models",
+   "score": 0.7485,
+   "published": "2026-12-02T17:13:01+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50732125"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "0bc637d93d75",
+   "title": "Securing AI-generated code",
+   "hook": "AI agents write code fast, but they can unintentionally introduce security vulnerabilities like SQL injection.",
+   "what": "A multi-stage approach to secure AI-generated code by combining local reviews, pull request checks, and repository scans.",
+   "how": [
+    "Run a local security review using Copilot before opening a pull request to catch issues early",
+    "Use CodeQL combined with AI scanning on pull requests to block risks before code merges",
+    "Run Standard AI Scan on the default branch to find hidden vulnerabilities in older code"
+   ],
+   "why": "Relevant if your team uses AI coding assistants or agents, helping you catch vulnerabilities without manual line-by-line reviews. Act now.",
+   "label": "act now",
+   "type": "Technique",
+   "tags": [
+    "security",
+    "ai",
+    "copilot"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6374,
+   "published": "2026-12-02T18:30:34+00:00",
+   "sources": [
+    {
+     "name": "GitHub Blog AI",
+     "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "becb796518b9",
+   "title": "Sequence-level score centering",
+   "hook": "Sequence-level score centering stops drift in language model reinforcement learning, preventing training collapse.",
+   "what": "A technique called SeqSC that cancels policy gradient drift for sequence-level reinforcement learning by subtracting each token's expected weighted score.",
+   "how": [
+    "Uses optional stopping on a running ratio to keep expected weights in closed form",
+    "Applies to sequence-level methods like Seq-TIS, GSPO, and TOPR",
+    "Trains Qwen3 models from 4B to 30B without routing replay"
+   ],
+   "why": "Improves evaluation accuracy and halves training steps for mixture-of-experts models under noisy samplers without extra per-step cost. Act now.",
+   "label": "act now",
+   "type": "Technique",
+   "tags": [
+    "reinforcement learning",
+    "llm",
+    "training"
+   ],
+   "topic": "AI models",
+   "score": 0.5735,
+   "published": "2026-12-01T18:59:31+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.02448v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "218225b68161",
+   "title": "Sage-Med-Harness",
+   "hook": "An open framework that builds medical agents on demand using a standardized component ecosystem and composer.",
+   "what": "A framework that automates medical agent creation to solve manual harness configuration for diverse tasks.",
+   "how": [
+    "Standardizes over 10,000 medical components with safety audits and a relation graph",
+    "A composer queries the graph to assemble candidate agents for specific tasks",
+    "An independent evaluator reviews trial runs to guide revisions before reuse"
+   ],
+   "why": "Relevant if you build biomedical research or clinical care agents, offering reusable verified configurations. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "biomedical",
+    "framework"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.8018,
+   "published": "2026-11-30T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.02356"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.02356"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.02356v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "7a277ab1cb53",
+   "title": "Sage-Interaction",
+   "hook": "An omni-model that talks in real time while running longer background tasks.",
+   "what": "An interaction model that combines full-duplex communication with agentic task delegation through asynchronous background execution.",
+   "how": [
+    "A real-time frontend handles the ongoing conversation and user interaction",
+    "Longer-running tasks are delegated to a backend for asynchronous execution",
+    "The frontend incorporates returned background results back into the conversation"
+   ],
+   "why": "Relevant if you build conversational agents that need to handle complex, long-running scientific or workflow tasks. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "multimodal"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.801,
+   "published": "2026-11-30T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.02084"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.02084"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.02084v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "799ef6f3056a",
+   "title": "Clara project management for coding agents",
+   "hook": "A project board stored as Markdown in your repository lets coding agents claim tickets over MCP.",
+   "what": "Project management software for teams working with coding agents, using a folder of Markdown files instead of a database or server.",
+   "how": [
+    "Tickets and project notes live as Markdown files inside your repository",
+    "Coding agents use MCP tools to claim tickets, read context, and submit work",
+    "Agents work inside separate git worktrees with strict human approval guardrails"
+   ],
+   "why": "Brings structured task tracking directly to local repositories for teams experimenting with autonomous coding agents. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "mcp",
+    "git"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7755,
+   "published": "2026-12-03T00:59:45+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/sherwinvishesh/clara"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "6deb49d1d8ed",
+   "title": "RoboEscape",
+   "hook": "A new framework generates verifiable escape rooms to test long-horizon reasoning in robot-use agents.",
+   "what": "A system that creates diverse physical environments with verifiable solutions to evaluate how well AI agents plan and act over time.",
+   "how": [
+    "Generates candidate levels by composing reusable mechanisms",
+    "Validates levels using symbolic planning and execution in Isaac Sim",
+    "Uses symbolic representation for automatic progress tracking and failure analysis"
+   ],
+   "why": "Relevant if you build agents that require multi-step physical reasoning or simulation environments. Watch this research as agent evaluation standards evolve.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "robotics",
+    "evaluation"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7335,
+   "published": "2026-11-30T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.02012"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.02012"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.02012v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "1620cb5b6d4f",
+   "title": "Truss programming language",
+   "hook": "A programming language designed for AI agents rather than human authors.",
+   "what": "Truss is a prototype programming language optimized for agent-written software, focusing on correctness and verification rather than human writing convenience.",
+   "how": [
+    "Code uses contracts that specify data structures, functions, and formally verified behaviors",
+    "Providers implement contracts and supply evidence of conformance as a proof",
+    "The compiler verifies conformance using the supplied proof rather than reconstructing it"
+   ],
+   "why": "Changes how code verification scales by shifting token spend to authoring time. It is currently just a prototype. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "languages",
+    "agents",
+    "verification"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6888,
+   "published": "2026-12-02T18:51:35+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/finiteloop/truss"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50733838"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "bb5e70027525",
+   "title": "Amazon Ergo",
+   "hook": "Amazon released Ergo, a 1.1 trillion-parameter open-weight model designed for long-horizon agent tasks.",
+   "what": "An internally developed open-weight AI model optimized to run on Amazon's homegrown Trainium3 chips and Amazon Bedrock.",
+   "how": [
+    "Can be downloaded and run on enterprise infrastructure or served via SGLang and vLLM",
+    "Achieves over 400 tokens per second on Bedrock using Trainium3 chips",
+    "Features a turbo mode that exceeds 2,000 output tokens per second"
+   ],
+   "why": "Gives your team a large open-weight model option for coding and agent tasks while protecting prompt data. Watch.",
+   "label": "watch",
+   "type": "Release",
+   "tags": [
+    "models",
+    "agents",
+    "aws"
+   ],
+   "topic": "AI models",
+   "score": 0.6713,
+   "published": "2026-12-01T17:52:57+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50718410"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "ab5f57ff986e",
+   "title": "Databricks ships terabyte models 50x faster",
+   "hook": "Giving each file transfer its own HTTP connection raised model upload throughput from 15 MB/s to 800 MB/s.",
+   "what": "Databricks fixed a bottleneck where large LLM weights were slowed down by a single HTTP/2 connection sharing one flow-control window.",
+   "how": [
+    "Replaced a single multiplexed HTTP/2 connection with separate connections for each transfer",
+    "Switched to HTTP/1.1 and copied a model file transfers in parallel",
+    "Raised throughput from 15 MB/s to 800 MB/s"
+   ],
+   "why": "Relevant if you move large model weights across regions or cloud storage. Act now if you manage large infrastructure pipelines; otherwise watch.",
+   "label": "watch",
+   "type": "Technique",
+   "tags": [
+    "databricks",
+    "infrastructure",
+    "networking"
+   ],
+   "topic": "AI models",
+   "score": 0.6531,
+   "published": "2026-12-02T21:35:28+00:00",
+   "sources": [
+    {
+     "name": "Databricks",
+     "url": "https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "43877257e4a7",
+   "title": "Amazon Ergo open model",
+   "hook": "A massive open-weights model from Amazon hits 1M context with high output speeds on custom silicon.",
+   "what": "A 1.1-trillion parameter mixture-of-experts model with 55B active parameters per token, aimed at software engineering and agents.",
+   "how": [
+    "Processes up to 1M tokens of context length",
+    "Runs on Bedrock with custom Trainium silicon",
+    "Requires a separate deal for large API businesses"
+   ],
+   "why": "Gives pharma teams a new high-context open-weights option for internal agent apps, especially on AWS. Watch how hosting costs scale.",
+   "label": "watch",
+   "type": "Release",
+   "tags": [
+    "open-weights",
+    "aws",
+    "agents"
+   ],
+   "topic": "AI models",
+   "score": 0.6195,
+   "published": "2026-12-02T00:02:51+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "ad8611534586",
+   "title": "InSite-Bench for Search Agents",
+   "hook": "Search agents often reach the right resource yet fail to inspect the views needed for answers.",
+   "what": "A new benchmark with 802 tasks across 145 websites to evaluate multimodal evidence acquisition in search agents.",
+   "how": [
+    "Each task specifies a starting URL and source boundary for studying evidence acquisition",
+    "Measures task success across representative large language models and agent harnesses",
+    "Inspects selected trajectories to identify evidence selection and observation coverage failures"
+   ],
+   "why": "Highlights why your search agents might fail even after finding the right URL. Watch this benchmark for improving agent observation. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "evaluation",
+    "search"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5735,
+   "published": "2026-12-01T18:59:57+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.02456v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "3df751006098",
+   "title": "WASD: Writing Agents Steer Dreams",
+   "hook": "Agents steer robotic models by editing their imagined futures instead of using natural language.",
+   "what": "A lightweight interface that lets a general-purpose agent steer a robotic foundation model by selectively rewriting its predicted future.",
+   "how": [
+    "WASD-Zero lets the agent read and edit predicted futures once before and once during execution without retraining",
+    "WASD-Tune adds successful guided rollouts and agent skill data into post-training to calibrate runtime guidance"
+   ],
+   "why": "Relevant if you build agents controlling robotic models, as it speeds up closed-loop control and improves recovery success. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "robotics",
+    "reasoning"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5735,
+   "published": "2026-12-01T18:59:27+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.02446v1"
+    }
+   ],
+   "model": "gemini"
+  }
+ ]
+}
