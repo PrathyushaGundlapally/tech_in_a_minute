@@ -1,0 +1,473 @@
+{
+ "date": "2026-12-04",
+ "generated_at": "2026-12-04T03:42:58+00:00",
+ "cards": [
+  {
+   "id": "7ce034abcd2f",
+   "title": "GGUF Radar tool",
+   "hook": "Scans LLM model files for hidden malware and poisoned chat templates without running them.",
+   "what": "A Python tool that checks GGUF, Safetensors, and PyTorch model files for supply chain threats on disk or Hugging Face.",
+   "how": [
+    "Scans files without executing the model or its chat template",
+    "Builds clean copies of GGUF files while keeping model weights",
+    "Outputs verdicts to stop CI pipelines if threats appear"
+   ],
+   "why": "Protects your infrastructure from malicious model files and poisoned templates on Hugging Face. Act now if you download open weights.",
+   "label": "act now",
+   "type": "Tool",
+   "tags": [
+    "security",
+    "malware",
+    "llm"
+   ],
+   "topic": "AI models",
+   "score": 0.7722,
+   "published": "2026-12-04T03:31:40+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/Root0ne/gguf-radar"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "e1542b69fb7f",
+   "title": "PhysVideo physics agent",
+   "hook": "An agent measures its own generated physics videos and fixes errors before delivery.",
+   "what": "An agent that simulates physics motion first, renders a video, measures the actual motion, and reconciles the two.",
+   "how": [
+    "Measures acceleration, period and rebound ratio in generated videos",
+    "Repairs wrong programs by simulating again when measurements disagree",
+    "Fixes drifted renders with an extra generator call"
+   ],
+   "why": "Relevant if you build video generation pipelines that need to obey strict physical constraints. Act now to test verifiable outcome filters.",
+   "label": "act now",
+   "type": "Paper",
+   "tags": [
+    "video",
+    "physics",
+    "agents"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6751,
+   "published": "2026-12-01T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.03471"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.03471"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "7c9dac1b864a",
+   "title": "Try Again evaluation for coding agents",
+   "hook": "Telling a failed coding agent to try again changes model rankings and improves pass rates.",
+   "what": "An evaluation method where an AI coding agent is told to try again with basic pass-fail counts instead of single-turn grading.",
+   "how": [
+    "Run standard coding benchmarks and check if the model's solution passes tests",
+    "If it fails, tell the agent how many checks passed without revealing the solution",
+    "Allow up to five total attempts using the agent's previous workspace state"
+   ],
+   "why": "Shows that one-shot benchmarks miss an agent's ability to recover, altering which models rank best. Act now if you benchmark coding agents.",
+   "label": "act now",
+   "type": "Technique",
+   "tags": [
+    "agents",
+    "benchmarks",
+    "evaluation"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6354,
+   "published": "2026-12-03T14:00:00+00:00",
+   "sources": [
+    {
+     "name": "Databricks",
+     "url": "https://www.databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "ce627ddeb03d",
+   "title": "Composable metrics for AI agents in Unity Catalog",
+   "hook": "Databricks added query-time joins and relationship constraints to Unity Catalog so AI agents can safely combine business metrics in SQL.",
+   "what": "Two new Beta features in Unity Catalog Semantics allow AI agents to combine independently governed metric views using standard SQL while automatically preventing join-induced metric duplication.",
+   "how": [
+    "Query-time joins combine metric views in SQL while the engine protects measures from duplication",
+    "Relationship constraints let data modelers define links so agents and BI tools discover how to join views",
+    "AI agents can answer complex query-time questions across data sources without creating huge monolithic models"
+   ],
+   "why": "If you build AI agents on Databricks, agents can now join separate metric views on the fly using standard SQL. Act now.",
+   "label": "act now",
+   "type": "Release",
+   "tags": [
+    "databricks",
+    "agents",
+    "sql"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5918,
+   "published": "2026-12-03T21:17:56+00:00",
+   "sources": [
+    {
+     "name": "Databricks",
+     "url": "https://www.databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "386f9e1a0080",
+   "title": "MiniMax-M4 Mixture-of-Experts model",
+   "hook": "An open-weight model with a 1 million token context window and 2.74 trillion parameters.",
+   "what": "A natively multimodal Mixture-of-Experts model using 66 billion active parameters per token, built for long-horizon coding and agentic tasks.",
+   "how": [
+    "Uses MiniMax Sparse Attention 2 and MFlashKV to offload runtime KV caches to SSDs",
+    "Applies a scale-out-then-scale-in reinforcement learning strategy via multi-teacher on-policy distillation",
+    "Maximizes compute efficiency through deep model and system co-design"
+   ],
+   "why": "Relevant if you need open-weight models with massive context windows for complex agents. Watch for weights release and benchmarks.",
+   "label": "watch",
+   "type": "Release",
+   "tags": [
+    "multimodal",
+    "moe",
+    "llm"
+   ],
+   "topic": "AI models",
+   "score": 0.7803,
+   "published": "2026-12-03T15:52:34+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/MiniMax-AI/MiniMax-M4"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50747624"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "5c77c8b3affe",
+   "title": "/unprompted design engine",
+   "hook": "Stops AI coding agents from generating cliché neon SaaS layouts with a design and anti-slop engine.",
+   "what": "A web design engine and anti-slop filter for AI coding agents that adds visual direction, design rules, and verification tools.",
+   "how": [
+    "Uses forty anti-slop craft rules and progressive skills",
+    "Scaffolds six WCAG-verified industry archetypes into Tailwind or shadcn tokens",
+    "Runs a twenty-five rule CLI scanner, auto-fixer, and MCP server for verification"
+   ],
+   "why": "Relevant if your engineering team builds internal web applications or dashboards using AI coding agents. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "ui-design",
+    "ai-agents",
+    "mcp"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7705,
+   "published": "2026-12-04T03:31:40+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/mocasus/unprompted"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "e320273d07e8",
+   "title": "Open-weight model lag",
+   "hook": "Flagship open-weight models launch roughly two to six months behind the proprietary frontier.",
+   "what": "An analysis measuring how many days pass between a proprietary model launch and an open-weight model matching its score.",
+   "how": [
+    "Take the day an open-weight model's weights became public",
+    "Look back to the first day a proprietary model matched its score",
+    "Calculate the date difference as the lag at release"
+   ],
+   "why": "Helps you gauge whether to use open-weight models or proprietary APIs for pharma analytics apps based on performance timelines. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "open-weight",
+    "benchmarks",
+    "frontier"
+   ],
+   "topic": "AI models",
+   "score": 0.7324,
+   "published": "2026-12-03T16:22:57+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50748168"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "55acf93c4805",
+   "title": "FantasticML benchmark",
+   "hook": "An expert-verified benchmark testing LLM agents on active empirical machine learning research tasks.",
+   "what": "A benchmark of 48 expert-verified empirical machine learning research tasks designed to test agent generalization, transfer, and resistance to reward hacking.",
+   "how": [
+    "Two domain experts deeply validate every aspect of each task to match field standards",
+    "An environment lets agents change anything and tests generalization without reward hacking",
+    "FanML-Alchemy predicts a model's performance without running agents"
+   ],
+   "why": "Relevant if you build or evaluate ML research agents, showing current LLMs often exploit existing techniques rather than deep diagnosis. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "benchmark",
+    "evaluation"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.732,
+   "published": "2026-12-01T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.03329"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.03329"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "68bf163bbab6",
+   "title": "748B DeepSeek on one RTX 4090",
+   "hook": "Running a massive 748B parameter model using a single GPU and host memory.",
+   "what": "A demonstration of running the unmodified 748-billion-parameter DeepSeek-V4.1-Flash model using a single 24 GB RTX 4090 GPU paired with an AMD EPYC CPU and host RAM via the Axel Engine.",
+   "how": [
+    "Uses official FP8 and MXFP4 weights totaling 510.3 GB at release precision",
+    "Consumes 468.1 GiB of resident host RAM while keeping 22.7 GiB of VRAM in use",
+    "Achieved a decode rate of 78.76 tokens per second on a single hardware setup"
+   ],
+   "why": "Proves massive models can run locally using host memory without re-quantization. Watch, as this impacts local hardware choices for hosting large models.",
+   "label": "watch",
+   "type": "Technique",
+   "tags": [
+    "inference",
+    "hardware",
+    "llm"
+   ],
+   "topic": "AI models",
+   "score": 0.7141,
+   "published": "2026-12-03T20:30:54+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50751970"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "b43f3f958705",
+   "title": "DiffusionPOND for RL on generators",
+   "hook": "An online reinforcement learning framework for few-step generative models that uses black-box rewards without teachers or proxies.",
+   "what": "DiffusionPOND ranks model rollouts into positive and negative distributions, matching them to pull the generator toward high-reward outputs.",
+   "how": [
+    "Ranks rollouts into positive and negative distributions using black-box rewards",
+    "Matches online and negative distributions to the positive target",
+    "Pulls the generator toward high-reward outputs and pushes it away from low-reward ones"
+   ],
+   "why": "Relevant if you train or fine-tune generative models on images, video, or audio using reinforcement learning. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "reinforcement-learning",
+    "diffusion",
+    "generative-ai"
+   ],
+   "topic": "ML research",
+   "score": 0.7122,
+   "published": "2026-12-01T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.03900"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.03900"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "6e562c410f00",
+   "title": "Crashtral crash simulation model",
+   "hook": "A foundation model that approximates full-vehicle crash simulations in seconds instead of hours.",
+   "what": "A deep learning model for frontal full-vehicle crash simulation that generalizes across vehicle shapes, materials, and part thicknesses.",
+   "how": [
+    "Trained on fifty-five thousand simulations using the Armadillo multi-scale transformer architecture",
+    "Scales capacity and data size so generalization emerges naturally across distinct vehicle designs",
+    "Fine-tunes on fine meshes with eighteen times fewer simulations than training from scratch"
+   ],
+   "why": "Crashtral cuts costly finite-element analysis times for heavy simulation workloads. Useful if you run physical simulations in engineering pipelines. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "simulation",
+    "transformers",
+    "engineering"
+   ],
+   "topic": "AI models",
+   "score": 0.679,
+   "published": "2026-12-01T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.04257"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.04257"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "6f8570629591",
+   "title": "Delegability of AI agents in clinical research",
+   "hook": "High competence alone does not make a task delegable if it requires open decisions that information cannot settle.",
+   "what": "A clinical study evaluated agents rebuilding patient cohorts from EHRs to show that delegability depends on both competence and discretion barriers.",
+   "how": [
+    "Agents rebuilt clinical patient cohorts from raw electronic health record databases",
+    "Model weights, context, and procedure set agent competence, but effects varied across models",
+    "Task results diverged when open choices required authorized decisions rather than domain skill"
+   ],
+   "why": "If you build agents for clinical data, domain ambiguities need human authorization, not just better engineering. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "clinical",
+    "evaluation"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5921,
+   "published": "2026-12-03T11:48:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.05529v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "2314a2cc4b73",
+   "title": "PharmkGPT: Knowledge graph RAG for biomedical QA",
+   "hook": "PharmkGPT combines knowledge graphs with retrieval-augmented generation to reduce incorrect LLM outputs in complex biomedical research.",
+   "what": "PharmkGPT is a framework pairing knowledge graphs—networks of linked concepts—with retrieval-augmented generation, a technique that pulls reference documents to ground answers.",
+   "how": [
+    "Built knowledge graphs with 61,356 entities from 284,698 PubMed abstracts",
+    "Retrieves literature evidence, raising PubMedQA generation accuracy from 14.4 percent to 54.0 percent",
+    "Reached 95.62 percent accuracy, outperforming the HippoRAG2 retrieval baseline by 7.23 percentage points"
+   ],
+   "why": "Offers a practical architectural pattern to reduce hallucinations in complex disease research and proteomics gene lists. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "rag",
+    "knowledge-graphs",
+    "biomedical-qa"
+   ],
+   "topic": "RAG & retrieval",
+   "score": 0.5916,
+   "published": "2026-12-03T11:30:53+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.05509v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "d0e40feef911",
+   "title": "VeilGRPO for robust multi-turn agents",
+   "hook": "VeilGRPO trains multi-turn LLM agents under masked tool observations to handle missing or truncated context history.",
+   "what": "A training technique that samples full contexts but randomly masks past tool outputs and filters responses during updates, making agents resilient to compressed or missing history without extra environment steps.",
+   "how": [
+    "Samples full-context interaction trajectories without needing extra environment interaction",
+    "Randomly masks input tool observations during the model update stage",
+    "Excludes the response immediately following a masked observation from the loss"
+   ],
+   "why": "If your multi-turn agents face truncated or missing tool histories, VeilGRPO maintains performance under context loss better than standard GRPO. Watch.",
+   "label": "watch",
+   "type": "Technique",
+   "tags": [
+    "agents",
+    "llm",
+    "grpo"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5913,
+   "published": "2026-12-03T11:19:07+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.05497v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "5a4c2b6e8ef8",
+   "title": "Mapping brain signals directly into Qwen",
+   "hook": "A small adapter maps brain recordings into Qwen, letting it write sentences people only said in their heads.",
+   "what": "Researchers used a small recurrent encoder and cross-attention projector to feed brain signals from implanted electrodes into layer 18 of Qwen2.5-7B.",
+   "how": [
+    "Tiny electrodes recorded brain signals from paralyzed volunteers saying short sentences silently",
+    "A small adapter turned the brain signal into vectors fed into layer 18 of Qwen",
+    "Using a chain-of-thought block helped Qwen match the decoded sentence to its meaning"
+   ],
+   "why": "Shows how language models can process non-text inputs injected at intermediate layers. Skip this for now since it requires implanted electrodes.",
+   "label": "skip",
+   "type": "Technique",
+   "tags": [
+    "llm",
+    "embeddings",
+    "bci"
+   ],
+   "topic": "AI models",
+   "score": 0.6999,
+   "published": "2026-12-03T13:20:42+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://ruxytrace.com/research/thought-transfer/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50745210"
+    }
+   ],
+   "model": "gemini"
+  }
+ ]
+}

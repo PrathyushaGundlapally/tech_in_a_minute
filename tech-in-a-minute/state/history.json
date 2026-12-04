@@ -95,7 +95,22 @@
 "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky": "2026-12-03",
 "https://arxiv.org/abs/2612.02456": "2026-12-03",
 "https://arxiv.org/abs/2612.02448": "2026-12-03",
-"https://arxiv.org/abs/2612.02446": "2026-12-03"
+"https://arxiv.org/abs/2612.02446": "2026-12-03",
+"https://github.com/MiniMax-AI/MiniMax-M4": "2026-12-04",
+"https://github.com/Root0ne/gguf-radar": "2026-12-04",
+"https://github.com/mocasus/unprompted": "2026-12-04",
+"https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html": "2026-12-04",
+"https://arxiv.org/abs/2612.03329": "2026-12-04",
+"https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090": "2026-12-04",
+"https://arxiv.org/abs/2612.03900": "2026-12-04",
+"https://ruxytrace.com/research/thought-transfer": "2026-12-04",
+"https://arxiv.org/abs/2612.04257": "2026-12-04",
+"https://arxiv.org/abs/2612.03471": "2026-12-04",
+"https://databricks.com/blog/one-attempt-isnt-enough-letting-coding-agents-try-again-changes-leaderboard": "2026-12-04",
+"https://arxiv.org/abs/2612.05529": "2026-12-04",
+"https://databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents": "2026-12-04",
+"https://arxiv.org/abs/2612.05509": "2026-12-04",
+"https://arxiv.org/abs/2612.05497": "2026-12-04"
 },
 "titles": [
 [
@@ -481,6 +496,66 @@
 [
 "WASD: Writing Agents Steer Dreams",
 "2026-12-03"
+],
+[
+"MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+"2026-12-04"
+],
+[
+"Root0ne/gguf-radar: Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+"2026-12-04"
+],
+[
+"mocasus/unprompted: Art-directed web design engine & anti-slop filter for AI coding agents: 6 WCAG archetypes, Tailwind v4 & shadcn exporters, 25-rule CLI gate + auto-fixer, and 5-tool MCP server.",
+"2026-12-04"
+],
+[
+"How far behind are open-weight models?",
+"2026-12-04"
+],
+[
+"Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+"2026-12-04"
+],
+[
+"Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+"2026-12-04"
+],
+[
+"DiffusionPOND: Scalable and Online Reinforcement Learning for Few-step Diffusion Models",
+"2026-12-04"
+],
+[
+"Transferring Human Thoughts into Qwen",
+"2026-12-04"
+],
+[
+"Crashtral: A Foundation Model for Full-Vehicle Crash Simulation",
+"2026-12-04"
+],
+[
+"Simulate, Render, Measure: A Video Generation Agent That Measures Its Own Physics",
+"2026-12-04"
+],
+[
+"One attempt isn't enough: Letting coding agents try again changes the leaderboard",
+"2026-12-04"
+],
+[
+"Beyond Competence: On the Delegability of Expert Work to AI Agents A Study in Clinical Research",
+"2026-12-04"
+],
+[
+"Beyond the semantic model: composable metrics for AI agents",
+"2026-12-04"
+],
+[
+"PharmkGPT A KG Enhanced RAG Framework for Reliable Biomedical Question Answering in Alzheimer's and Delirium",
+"2026-12-04"
+],
+[
+"VeilGRPO: Observation-Masked GRPO for Robust Multi-Turn LLM Agents",
+"2026-12-04"
 ]
 ]
 }
