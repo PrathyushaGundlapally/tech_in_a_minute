@@ -1,0 +1,365 @@
+{
+ "date": "2026-12-05",
+ "generated_at": "2026-12-05T11:09:59+00:00",
+ "cards": [
+  {
+   "id": "977b13d55e77",
+   "title": "Claude vulnerability reports",
+   "hook": "Claude still falls for old jailbreak exploits despite reported vulnerabilities.",
+   "what": "Reports show that Anthropic's Claude chatbot remains susceptible to existing jailbreak exploits and the company appears unresponsive.",
+   "how": [
+    "Researchers report existing vulnerabilities in the chatbot",
+    "The AI giant appears unresponsive to these security reports"
+   ],
+   "why": "Highlights security risks when deploying models for enterprise use if exploits go unpatched. Act now if auditing model safety.",
+   "label": "act now",
+   "type": "News",
+   "tags": [
+    "security",
+    "llm",
+    "safety"
+   ],
+   "topic": "AI models",
+   "score": 0.7111,
+   "published": "2026-12-04T18:03:19+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://spectrum.ieee.org/anthropic-ipo-security"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50764475"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "dae6b90cb042",
+   "title": "Read Unity Catalog Iceberg on GCP",
+   "hook": "Any Iceberg REST client can read and write Unity Catalog tables on GCS without Databricks libraries.",
+   "what": "Unity Catalog Iceberg tables use standard Apache Iceberg metadata and Parquet files stored in your Google Cloud Storage bucket.",
+   "how": [
+    "Connect open source Spark on Dataproc using the standard Iceberg REST Catalog specification API",
+    "Use standard register_table procedure to register metadata.json files in a Hive metastore for read-only access",
+    "Unity Catalog vends short-lived GCS storage credentials to the external engine based on your privileges"
+   ],
+   "why": "Allows your Spark jobs on Dataproc to access Unity Catalog tables directly without proprietary connectors. Act now if you use GCP and Dataproc.",
+   "label": "act now",
+   "type": "Technique",
+   "tags": [
+    "iceberg",
+    "unity-catalog",
+    "gcp"
+   ],
+   "topic": "Data engineering",
+   "score": 0.6103,
+   "published": "2026-12-04T18:10:00+00:00",
+   "sources": [
+    {
+     "name": "Databricks",
+     "url": "https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "d96faa72bf2d",
+   "title": "PLAIDEval",
+   "hook": "A new prompt-level instruction-following benchmark with unified verifiers shows even frontier large language models struggle on hard gaps.",
+   "what": "A shared suite of 78 constraint types and a 1,450-item dataset to evaluate instruction following on a common scale.",
+   "how": [
+    "Built using a synthetic pipeline with a hardening filter for items and verifiers",
+    "Split into five categories including reasoning, in-context examples, agentic tasks, and unsolvable items",
+    "Released under the Apache 2.0 license with included verifiers"
+   ],
+   "why": "Provides a rigorous way to test model reliability on complex constraints instead of older inflated scores. Act now to evaluate your models.",
+   "label": "act now",
+   "type": "Paper",
+   "tags": [
+    "evaluation",
+    "llms",
+    "benchmarks"
+   ],
+   "topic": "LLM evaluation",
+   "score": 0.5632,
+   "published": "2026-12-03T18:46:05+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.06258v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "1a32b15ab864",
+   "title": "MIT Institute of AI Free API",
+   "hook": "Access top models like Claude, GPT, and GLM through a single free OpenAI-compatible endpoint.",
+   "what": "A free AI API provided by the Massachusetts Institute of Technology offering thirteen models without subscriptions or token billing.",
+   "how": [
+    "Uses standard OpenAI-compatible endpoints that work with existing tools and agents",
+    "Requires agreeing to a lawful use notice once every twenty-four hours"
+   ],
+   "why": "Provides zero-cost access to multiple top models for experimentation and development. Watch, as data privacy rules for internal pharma data may restrict using external public endpoints.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "api",
+    "llm",
+    "developer-tools"
+   ],
+   "topic": "AI models",
+   "score": 0.769,
+   "published": "2026-12-05T11:05:59+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "a44dfd924a6c",
+   "title": "Anthropic pretraining curve",
+   "hook": "Anthropic published its pretraining loss curve, showing how capability scores rose while base loss stayed flat.",
+   "what": "Data from Anthropic showing pretraining loss from Claude 1 through unreleased internal models, alongside capability score jumps from post-training.",
+   "how": [
+    "Anthropic used its own codebase to chart pretraining loss across models",
+    "Sonnet versions 3.5 to 3.7 held nearly identical pretraining loss",
+    "Capability scores rose from 130 to 140 due to post-training improvements"
+   ],
+   "why": "Demonstrates that base pretraining loss does not solely capture model capability gains from post-training. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "pretraining",
+    "evaluation"
+   ],
+   "topic": "AI models",
+   "score": 0.6443,
+   "published": "2026-12-05T02:53:58+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "3f0e92942e30",
+   "title": "Agentic Geometric Perception",
+   "hook": "An agent writes and runs custom code per image, beating fixed 3D recovery pipelines.",
+   "what": "A method where an AI agent uses test-time computation to search over inference procedures for 3D structure and motion tasks.",
+   "how": [
+    "An off-the-shelf coding agent gets images, a task description, and tools",
+    "The agent writes and executes a program tailored to each sample",
+    "No task-specific training is required for the agent"
+   ],
+   "why": "Relevant for your vision and multimodal pipelines needing adaptive reasoning instead of fixed procedures. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "perception",
+    "vision"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5634,
+   "published": "2026-12-03T18:59:57+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.06322v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "db87bb4d5fc1",
+   "title": "FireAnt: API-First Phone Control",
+   "hook": "Replace slow GUI screenshots with structured APIs during training so phone agents run fast on-device.",
+   "what": "A framework for agentic phone control that treats efficiency as a joint property of the environment and the agent.",
+   "how": [
+    "Target apps are mocked as lightweight FastAPI servers instead of full GUI stacks",
+    "The agent plans and acts over structured APIs rather than pixels",
+    "A Portable Action Layer reconciles training and real-device environments without retraining"
+   ],
+   "why": "Relevant if you build resource-constrained on-device AI agents for mobile apps, offering a faster alternative to vision-language models. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "mobile",
+    "efficiency"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5633,
+   "published": "2026-12-03T18:54:57+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.06285v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "0c039545bb56",
+   "title": "Simon Willison November Newsletter",
+   "hook": "A curated monthly digest covering LLM inflection points, coding agents, and new model releases.",
+   "what": "A sponsors-only newsletter summarizing key artificial intelligence developments from November.",
+   "how": [
+    "Covers engineering impacts of large language models and external sandboxing for coding agents",
+    "Discusses LLM inflection points and recent model releases",
+    "Available to monthly sponsors supporting the blog"
+   ],
+   "why": "Relevant if you want curated monthly updates on language model trends for your analytics work. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "newsletter",
+    "llms"
+   ],
+   "topic": "AI models",
+   "score": 0.5384,
+   "published": "2026-12-04T18:48:52+00:00",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/4/november/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "360e890db0b2",
+   "title": "Dictator for Windows",
+   "hook": "This open-source tool runs an AI agent locally on Windows to type voice dictation and manage Telegram.",
+   "what": "A Windows desktop application that uses Hermes Agent and Whisper to type voice into any application, automate computer tasks, and interact through Telegram.",
+   "how": [
+    "Transcribes speech using Whisper models and routes prompts to selected language models",
+    "Executes PC tasks either natively or inside an isolated Docker container",
+    "Provides a Model Context Protocol server to interface with tools like Claude"
+   ],
+   "why": "It is a personal desktop productivity and dictation utility, offering little utility for enterprise data science or pipelines. Skip.",
+   "label": "skip",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "dictation",
+    "windows"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7756,
+   "published": "2026-12-05T11:05:59+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/sarvarbekabdupattoyev/dictator-win"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "1a7d0172129d",
+   "title": "C64 3D game in assembly",
+   "hook": "An LLM wrote a 3D first-person game in assembly for the Commodore 64.",
+   "what": "A project testing if an unmodified Commodore 64 can run a smooth first-person 3D game using aggressive assembly optimizations and character mode.",
+   "how": [
+    "Draws screens in character mode rather than bitmap mode",
+    "Uses binary search for corners and interpolates wall edges",
+    "Caches unchanged areas and uses hardware sprites with occlusion stamps"
+   ],
+   "why": "Demonstrates advanced code generation capabilities for legacy hardware constraints. Skip for daily pharma tasks, but watch for optimization techniques. Skip.",
+   "label": "skip",
+   "type": "Technique",
+   "tags": [
+    "assembly",
+    "optimization",
+    "llm"
+   ],
+   "topic": "AI models",
+   "score": 0.68,
+   "published": "2026-12-04T19:33:25+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/needlestack/lest-c64"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50765708"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "00183b004892",
+   "title": "Personal Finance in Claude",
+   "hook": "Connect your bank accounts securely via Plaid and ask Claude questions about your spending in everyday language.",
+   "what": "A new beta feature that gives read-only access to bank and card accounts so Claude can summarize balances, transactions, and spending categories.",
+   "how": [
+    "Sign in to your bank through Plaid to grant read-only access without sharing your password",
+    "Claude aggregates spending data across your connected accounts to answer questions",
+    "Conversations in the Personal Finance hub are not used to train models"
+   ],
+   "why": "Demonstrates consumer financial data integration with AI assistants, though it is not designed to give investment advice. Skip for pharma analytics work.",
+   "label": "skip",
+   "type": "Release",
+   "tags": [
+    "finance",
+    "privacy",
+    "beta"
+   ],
+   "topic": "AI models",
+   "score": 0.6729,
+   "published": "2026-12-04T00:23:05+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://claude.com/resources/articles/introducing-personal-finance-in-claude"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50754549"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "bcd077b20f26",
+   "title": "Make Me a Million-Bench",
+   "hook": "AIs build and run real-world businesses with starting capital to see who makes the most profit.",
+   "what": "A benchmark where language models create business ideas, build products, market, and sell to real customers without human help.",
+   "how": [
+    "Models were given one thousand dollars in starting capital and seventy-seven hours",
+    "They had to come up with an idea, build the product, and sell it",
+    "None of the fifteen businesses made a profit, with losses varying by model behavior"
+   ],
+   "why": "Highlights current limits in autonomous agent execution and profit-seeking in the real world. Skip for now.",
+   "label": "skip",
+   "type": "Paper",
+   "tags": [
+    "benchmark",
+    "agents"
+   ],
+   "topic": "LLM evaluation",
+   "score": 0.6581,
+   "published": "2026-12-05T01:02:50+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://andonlabs.com/evals/mmm-bench"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50769052"
+    }
+   ],
+   "model": "gemini"
+  }
+ ]
+}

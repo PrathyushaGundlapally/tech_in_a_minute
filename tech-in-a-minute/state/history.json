@@ -110,7 +110,19 @@
 "https://arxiv.org/abs/2612.05529": "2026-12-04",
 "https://databricks.com/blog/beyond-semantic-model-composable-metrics-ai-agents": "2026-12-04",
 "https://arxiv.org/abs/2612.05509": "2026-12-04",
-"https://arxiv.org/abs/2612.05497": "2026-12-04"
+"https://arxiv.org/abs/2612.05497": "2026-12-04",
+"https://github.com/sarvarbekabdupattoyev/dictator-win": "2026-12-05",
+"https://github.com/rinbayconra1977/mit-institute-free-ai-api": "2026-12-05",
+"https://spectrum.ieee.org/anthropic-ipo-security": "2026-12-05",
+"https://github.com/needlestack/lest-c64": "2026-12-05",
+"https://claude.com/resources/articles/introducing-personal-finance-in-claude": "2026-12-05",
+"https://andonlabs.com/evals/mmm-bench": "2026-12-05",
+"https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve": "2026-12-05",
+"https://databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp": "2026-12-05",
+"https://arxiv.org/abs/2612.06322": "2026-12-05",
+"https://arxiv.org/abs/2612.06285": "2026-12-05",
+"https://arxiv.org/abs/2612.06258": "2026-12-05",
+"https://simonwillison.net/2026/Dec/4/november": "2026-12-05"
 },
 "titles": [
 [
@@ -556,6 +568,54 @@
 [
 "VeilGRPO: Observation-Masked GRPO for Robust Multi-Turn LLM Agents",
 "2026-12-04"
+],
+[
+"sarvarbekabdupattoyev/dictator-win: Dictator for Windows: an AI agent for your PC that types what you say. Dictation in any app, any model, Telegram under your rules.",
+"2026-12-05"
+],
+[
+"rinbayconra1977/mit-institute-free-ai-api: Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. Free forever.",
+"2026-12-05"
+],
+[
+"Claude still falls for old jailbreak exploits",
+"2026-12-05"
+],
+[
+"C64 3D first person game written in assembly by an LLM",
+"2026-12-05"
+],
+[
+"Personal Finance in Claude",
+"2026-12-05"
+],
+[
+"Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+"2026-12-05"
+],
+[
+"[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+"2026-12-05"
+],
+[
+"How to read Unity Catalog Iceberg tables on GCP",
+"2026-12-05"
+],
+[
+"Agentic Geometric Perception",
+"2026-12-05"
+],
+[
+"FireAnt: Efficient on-device agentic phone control",
+"2026-12-05"
+],
+[
+"PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers",
+"2026-12-05"
+],
+[
+"November sponsors-only newsletter",
+"2026-12-05"
 ]
 ]
 }
