@@ -122,7 +122,17 @@
 "https://arxiv.org/abs/2612.06322": "2026-12-05",
 "https://arxiv.org/abs/2612.06285": "2026-12-05",
 "https://arxiv.org/abs/2612.06258": "2026-12-05",
-"https://simonwillison.net/2026/Dec/4/november": "2026-12-05"
+"https://simonwillison.net/2026/Dec/4/november": "2026-12-05",
+"https://github.com/openai/mcpfs": "2026-12-06",
+"https://github.com/okimesem1983/blender-ai-mcp-addon": "2026-12-06",
+"https://mistral.ai/products/vibe": "2026-12-06",
+"https://hatchery.build/blog/the-bitter-lesson-for-agent-memory": "2026-12-06",
+"https://ghollbeck.github.io/claude-coke-blog": "2026-12-06",
+"https://oleksgorpynich.com/blog/claude-drone": "2026-12-06",
+"https://simonwillison.net/2026/Dec/5/datasette-agent": "2026-12-06",
+"https://simonwillison.net/2026/Dec/5/datasette-llm": "2026-12-06",
+"https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv": "2026-12-06",
+"https://simonwillison.net/2026/Dec/4/talk-python": "2026-12-06"
 },
 "titles": [
 [
@@ -616,6 +626,46 @@
 [
 "November sponsors-only newsletter",
 "2026-12-05"
+],
+[
+"openai/mcpfs: MCP Filesystem Tools",
+"2026-12-06"
+],
+[
+"okimesem1983/blender-ai-mcp-addon: AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon,",
+"2026-12-06"
+],
+[
+"Mistral Vibe: The coding agent for chonky codebases",
+"2026-12-06"
+],
+[
+"The bitter lesson for agent memory",
+"2026-12-06"
+],
+[
+"Claude Coke: Would Al agents buy cocaine from the dark web?",
+"2026-12-06"
+],
+[
+"I gave Claude a $100 drone and some instructions",
+"2026-12-06"
+],
+[
+"Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+"2026-12-06"
+],
+[
+"datasette-llm 0.2a0",
+"2026-12-06"
+],
+[
+"Top 100 Papers of 2026 \u2014 NeurIPS 2026 Preview with alphaXiv",
+"2026-12-06"
+],
+[
+"Talk Python: Hello Python 3.15, now we can use 3.11",
+"2026-12-06"
 ]
 ]
 }
