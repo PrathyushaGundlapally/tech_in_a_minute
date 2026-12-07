@@ -132,7 +132,15 @@
 "https://simonwillison.net/2026/Dec/5/datasette-agent": "2026-12-06",
 "https://simonwillison.net/2026/Dec/5/datasette-llm": "2026-12-06",
 "https://latent.space/p/top_100_papers_of_2026_neurips_2026_preview_with_alphaxiv": "2026-12-06",
-"https://simonwillison.net/2026/Dec/4/talk-python": "2026-12-06"
+"https://simonwillison.net/2026/Dec/4/talk-python": "2026-12-06",
+"https://github.com/ibelick/skills": "2026-12-07",
+"https://github.com/JamesDimachkie/make-the-film": "2026-12-07",
+"https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb": "2026-12-07",
+"https://twitter.com/game00dev/status/2129709935953076495": "2026-12-07",
+"https://cnas.org/publications/reports/sovereign-agents": "2026-12-07",
+"https://vectoral.com/blog/llm-honeypot-network": "2026-12-07",
+"https://simonwillison.net/2026/Dec/7/llm-ui-smells": "2026-12-07",
+"https://latent.space/p/aisys": "2026-12-07"
 },
 "titles": [
 [
@@ -666,6 +674,38 @@
 [
 "Talk Python: Hello Python 3.15, now we can use 3.11",
 "2026-12-06"
+],
+[
+"ibelick/skills: Making things with agents.",
+"2026-12-07"
+],
+[
+"JamesDimachkie/make-the-film: Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
+"2026-12-07"
+],
+[
+"LLM UI smells and how to avoid them",
+"2026-12-07"
+],
+[
+"Claude now burns your own tokens preparing bug reports for Anthropic",
+"2026-12-07"
+],
+[
+"Sovereign Agents: The Pathway to Irreversible Loss of Control",
+"2026-12-07"
+],
+[
+"Learnings from running an LLM honeypot network",
+"2026-12-07"
+],
+[
+"LLM UI Smells & How to Avoid Them",
+"2026-12-07"
+],
+[
+"The Case for AI Systems Engineering",
+"2026-12-07"
 ]
 ]
 }
