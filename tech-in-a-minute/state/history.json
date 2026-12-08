@@ -140,7 +140,22 @@
 "https://cnas.org/publications/reports/sovereign-agents": "2026-12-07",
 "https://vectoral.com/blog/llm-honeypot-network": "2026-12-07",
 "https://simonwillison.net/2026/Dec/7/llm-ui-smells": "2026-12-07",
-"https://latent.space/p/aisys": "2026-12-07"
+"https://latent.space/p/aisys": "2026-12-07",
+"https://github.com/EL4CTEO/rust-blender-mcp": "2026-12-08",
+"https://github.com/liebridunin1973/meshmuse": "2026-12-08",
+"https://arxiv.org/abs/2612.11533": "2026-12-08",
+"https://arxiv.org/abs/2612.10354": "2026-12-08",
+"https://arxiv.org/abs/2612.10424": "2026-12-08",
+"https://cohere.com/blog/transcribe-2": "2026-12-08",
+"https://arxiv.org/abs/2612.10884": "2026-12-08",
+"https://doubleai.com/research/gb300-speed-on-b200-hardware": "2026-12-08",
+"https://simonwillison.net/2026/Dec/7/llm": "2026-12-08",
+"https://jakobmaier.at/posts/off-grid-lora-in-the-alps": "2026-12-08",
+"https://simonwillison.net/2026/Dec/7/datasette-llm-2": "2026-12-08",
+"https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": "2026-12-08",
+"https://simonwillison.net/2026/Dec/7/transcribe-2": "2026-12-08",
+"https://arxiv.org/abs/2612.11675": "2026-12-08",
+"https://arxiv.org/abs/2612.11667": "2026-12-08"
 },
 "titles": [
 [
@@ -706,6 +721,66 @@
 [
 "The Case for AI Systems Engineering",
 "2026-12-07"
+],
+[
+"EL4CTEO/rust-blender-mcp: Blender MCP, in Rust. 20x faster tool calls.",
+"2026-12-08"
+],
+[
+"liebridunin1973/meshmuse: AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+"2026-12-08"
+],
+[
+"LoopMax: Aggressive Speculative Decoding for Looped Transformers",
+"2026-12-08"
+],
+[
+"Nanolize Code with Agents",
+"2026-12-08"
+],
+[
+"ParaOmniAgent: Towards Native Omnimodal Agent with Active Tool Use and Parallel Collaboration",
+"2026-12-08"
+],
+[
+"Cohere Transcribe 2: Open-Weight Speech Recognition",
+"2026-12-08"
+],
+[
+"DejaVuBench: Do Agents Learn from Experience over Ultra-Long Horizons?",
+"2026-12-08"
+],
+[
+"Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+"2026-12-08"
+],
+[
+"The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+"2026-12-08"
+],
+[
+"No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+"2026-12-08"
+],
+[
+"datasette-llm 0.3a0",
+"2026-12-08"
+],
+[
+"Copilot Fusion: #1 among coding agents, at one-third the cost",
+"2026-12-08"
+],
+[
+"A web app for running live transcription through Cohere Transcribe 2",
+"2026-12-08"
+],
+[
+"HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
+"2026-12-08"
+],
+[
+"SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
+"2026-12-08"
 ]
 ]
 }

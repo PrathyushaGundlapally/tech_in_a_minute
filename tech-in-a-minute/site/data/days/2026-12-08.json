@@ -1,0 +1,470 @@
+{
+ "date": "2026-12-08",
+ "generated_at": "2026-12-08T13:47:09+00:00",
+ "cards": [
+  {
+   "id": "4682838198ed",
+   "title": "Nanolize Code with Agents",
+   "hook": "Rewrite messy code repositories from scratch into compact versions using an agent, cutting token costs.",
+   "what": "Nanolize is a method that uses agents to rewrite software repositories into compact, behavior-preserving implementations to cut downstream token costs.",
+   "how": [
+    "Strengthen and freeze tests and baseline outputs from the original repository as behavior checks",
+    "An agent rewrites the repository from scratch using a behavioral specification",
+    "Frozen checks verify that the rewrite preserves the selected behavior"
+   ],
+   "why": "Reduces token costs for coding agents when understanding large codebases. Useful if you manage large open-source libraries. Act now.",
+   "label": "act now",
+   "type": "Technique",
+   "tags": [
+    "agents",
+    "tokens",
+    "code"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7213,
+   "published": "2026-12-06T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.10354"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.10354"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "a309e17eedca",
+   "title": "Cohere Transcribe 2",
+   "hook": "Open-weight speech recognition models with top leaderboard accuracy and built-in word-level timestamps.",
+   "what": "Two new open-weight automatic speech recognition models, including the 2B Transcribe 2 and the 450M Transcribe 2 Nano, released under Apache 2.0.",
+   "how": [
+    "Achieves the lowest word error rate among open models across English and multilingual benchmarks",
+    "Runs locally, in your own cloud, via API, or on vLLM with high throughput",
+    "Includes automatic language detection, verbatim modes, and word-level timestamps"
+   ],
+   "why": "Useful if you build pipelines that process audio data or voice agents and need high accuracy across accents. Act now.",
+   "label": "act now",
+   "type": "Release",
+   "tags": [
+    "asr",
+    "speech",
+    "open-weight"
+   ],
+   "topic": "AI models",
+   "score": 0.7114,
+   "published": "2026-12-07T19:49:54+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://cohere.com/blog/transcribe-2"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50799662"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "1087f03a13c9",
+   "title": "LLM CLI tool updates",
+   "hook": "Run prompts against any OpenAI-compatible endpoint and view reasoning tokens directly from your terminal.",
+   "what": "New features in the LLM command-line tool, including reasoning support and custom endpoint integration.",
+   "how": [
+    "Display reasoning tokens as grey text on standard error and log them via the Python API",
+    "Use the llm openai endpoint command to prompt any OpenAI-compatible API endpoint",
+    "Run tools instantly without prior installation using uvx"
+   ],
+   "why": "Simplifies testing local or custom model endpoints directly from scripts. Useful for engineers evaluating local models. Act now.",
+   "label": "act now",
+   "type": "Tool",
+   "tags": [
+    "cli",
+    "openai",
+    "llms"
+   ],
+   "topic": "AI models",
+   "score": 0.6452,
+   "published": "2026-12-07T23:57:32+00:00",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/7/llm/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "0d2502ee7526",
+   "title": "LoRa for off-grid IoT sensors",
+   "hook": "Send sensor data three kilometers without internet using low-power radio modules.",
+   "what": "LoRa is a long-range wireless radio modulation technique for Internet of Things devices that sends small data amounts over kilometers.",
+   "how": [
+    "Use a Python script and a digital elevation model to verify line of sight",
+    "Pair an ESP32-C3 microcontroller with a LoRa module and an OLED display",
+    "Forward sensor readings to an MQTT broker via Wi-Fi for dashboards"
+   ],
+   "why": "Relevant if you deploy remote or off-grid sensors in the field where cellular or wired connections fail. Act now.",
+   "label": "act now",
+   "type": "Technique",
+   "tags": [
+    "iot",
+    "hardware",
+    "sensors"
+   ],
+   "topic": "ML research",
+   "score": 0.6426,
+   "published": "2026-12-07T10:46:20+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50793627"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "3ca74cf96ba6",
+   "title": "datasette-llm 0.3a0",
+   "hook": "Manage model defaults, permissions, and audit history centrally for plugins.",
+   "what": "An LLM integration plugin for other plugins to depend on, adding model configuration controls.",
+   "how": [
+    "Users with manage-llm-models permission configure settings at /-/llm",
+    "Choose default models per purpose and allow or block specific models",
+    "Changes store in the internal database with a history of who changed what"
+   ],
+   "why": "Gives data engineers centralized control over model routing and permissions within Datasette environments. Act now if you use Datasette for LLM apps.",
+   "label": "act now",
+   "type": "Release",
+   "tags": [
+    "datasette",
+    "llm",
+    "plugins"
+   ],
+   "topic": "AI models",
+   "score": 0.6229,
+   "published": "2026-12-07T07:03:41+00:00",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "2f9ccdae5d65",
+   "title": "Copilot Fusion",
+   "hook": "It routes each coding turn to the right model and workflow, cutting cost without dropping success rates.",
+   "what": "A system that picks different models and workflows turn by turn for coding agents, avoiding overpaying for routine steps.",
+   "how": [
+    "Selects an effort level and scores each turn to pick a workflow plan",
+    "Uses single models, cascades with judges, or drafting with critics",
+    "Keeps a root model to protect prompt cache hits and lower costs"
+   ],
+   "why": "Shows how to route tasks across models while preserving prompt caches in agent apps. Act now if you build agents.",
+   "label": "act now",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "routing",
+    "inference"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6149,
+   "published": "2026-12-07T16:54:29+00:00",
+   "sources": [
+    {
+     "name": "GitHub Blog AI",
+     "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "ebacc5aff535",
+   "title": "Cohere Transcribe 2",
+   "hook": "Cohere released two new open-license speech-to-text models scored well on the OpenASR leaderboard.",
+   "what": "A family of speech-to-text models under the Apache 2.0 license, including a full 4.32GB version and a 933MB nano version.",
+   "how": [
+    "Choose between the full-sized model or the smaller nano variant",
+    "Upload audio or record from a microphone to transcribe",
+    "Use live transcription mode by detecting small pauses in the audio"
+   ],
+   "why": "Relevant if you need open-source speech-to-text models for audio processing pipelines. Act now if you test audio transcription.",
+   "label": "act now",
+   "type": "Release",
+   "tags": [
+    "speech-to-text",
+    "models",
+    "cohere"
+   ],
+   "topic": "AI models",
+   "score": 0.5967,
+   "published": "2026-12-07T21:46:56+00:00",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "664af87e9b32",
+   "title": "LoopMax for Looped Transformers",
+   "hook": "LoopMax uses target model weights to draft tokens at shallow depth, speeding up looped transformers.",
+   "what": "A speculative decoding framework built specifically for looped transformers to reduce high decoding latency.",
+   "how": [
+    "Reuses pretrained weights and final-loop prefix KV cache to draft tokens in parallel at shallow depth",
+    "Uses speculative verification across recurrent depths for a single full-depth verification pass"
+   ],
+   "why": "Relevant if you deploy compact looped transformer models on Databricks and need lower decoding latency. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "inference",
+    "transformers",
+    "latency"
+   ],
+   "topic": "ML research",
+   "score": 0.7304,
+   "published": "2026-12-06T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.11533"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.11533"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.11533v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "2060ee4e7c41",
+   "title": "ParaOmniAgent for videos",
+   "hook": "An omnimodal agent uses active media exploration and parallel sub-agents to understand long videos efficiently.",
+   "what": "A framework for long-form video understanding that dynamically modulates sampling density and spatial resolution according to reasoning demands.",
+   "how": [
+    "A SubAgent tool executes delegated subtasks in parallel within isolated contexts to save memory",
+    "Joint Main-Sub Group Sequence Policy Optimization jointly optimizes main orchestration and sub-agent perception without auxiliary rewards"
+   ],
+   "why": "Relevant if your GenAI apps need to process long-form audio-visual data like clinical trial videos or recordings. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "video",
+    "agents",
+    "multimodal"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7123,
+   "published": "2026-12-06T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.10424"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.10424"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "4468b9f21bd6",
+   "title": "DejaVuBench for agentic memory",
+   "hook": "Current agent memory fails to reliably handle ultra-long-horizon tasks.",
+   "what": "A study and benchmark testing agentic memory across six long-horizon task suites, including data science and API workflows.",
+   "how": [
+    "Evaluates continual learning across tasks processing 6 to 35 million tokens per run",
+    "Tests self-improvement through repeated attempts at the same task",
+    "Compares in-context learning against external memory systems across nine models"
+   ],
+   "why": "Shows that current memory mechanisms are unreliable for long task streams and self-improvement is not guaranteed. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "memory",
+    "benchmark"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.705,
+   "published": "2026-12-06T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.10884"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.10884"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "7dc40c65088a",
+   "title": "Maxwell accelerates video generation",
+   "hook": "Maxwell achieves 1.87x faster 4K video generation on two B200s than a human-optimized pipeline.",
+   "what": "A system named Maxwell runs DeepSeek-v4.1-Flash on B200 hardware faster than comparable GB300s, generating 4K video clips in 134 seconds.",
+   "how": [
+    "Runs DeepSeek-v4.1-Flash on two B200 chips",
+    "Generates 4K video clips in 134 seconds down from 250 seconds"
+   ],
+   "why": "Relevant if you generate high-resolution video for data pipelines or simulations on modern hardware. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "video",
+    "hardware",
+    "generation"
+   ],
+   "topic": "AI models",
+   "score": 0.6591,
+   "published": "2026-12-07T08:28:33+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50792703"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "ffc274e15667",
+   "title": "HIVE: Graph-valued latent memory for multi-agent LLMs",
+   "hook": "Instead of exchanging text messages, multi-agent AI systems can share a persistent probabilistic graph memory to coordinate directly.",
+   "what": "HIVE is an architecture that replaces text-based communication between language model agents with a shared, probabilistic latent graph memory.",
+   "how": [
+    "Uses a persistent probabilistic latent graph to combine agent observations and adapt policy networks",
+    "Decouples graph node count from agent count, allowing agents with different model architectures to communicate",
+    "Uses Bayesian filtering and variational learning to optimize joint policies across agents with shared uncertainty"
+   ],
+   "why": "If you build multi-agent systems, HIVE offers a mathematical framework to skip text encoding for agent communication. Because empirical testing is still ongoing, watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "multi-agent",
+    "llm",
+    "architecture"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5876,
+   "published": "2026-12-07T18:50:24+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.11675v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "c20beb5d8651",
+   "title": "SWELL: Distilling LLM judgments into cheap classifiers",
+   "hook": "SWELL distills an LLM's text judgment into a fast embedding classifier, cutting recurring inference costs for document analysis.",
+   "what": "SWELL is a system that translates natural-language intents into text labels by distilling LLM judgments on a small sample into a lightweight classifier over frozen embeddings.",
+   "how": [
+    "An LLM judges a small sample of text passages for a specific intent",
+    "A lightweight classifier trains on frozen embeddings using those LLM labels",
+    "The classifier labels the full document corpus without recurring LLM inference"
+   ],
+   "why": "Demonstrates how to scale complex LLM text labeling across large document corpora without recurring API costs. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "distillation",
+    "embeddings",
+    "classification"
+   ],
+   "topic": "AI models",
+   "score": 0.5875,
+   "published": "2026-12-07T18:48:05+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.11667v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "68eaf2d5c550",
+   "title": "Rust Blender MCP",
+   "hook": "A Blender Model Context Protocol server written in Rust with typed tools and transaction safety.",
+   "what": "An open standard integration connecting AI assistants to Blender for 3D modeling, materials, rendering, and export tasks.",
+   "how": [
+    "Provides 21 typed tools for modeling, materials, animation, and rendering so models rarely write Python",
+    "Treats every change as a transaction with a single undo step and rollback on failure",
+    "Runs with safe defaults including a guarded Python policy or running with execution turned off"
+   ],
+   "why": "Relevant if your pipeline integrates AI agents with 3D applications or rendering tools. Skip if you do not use Blender in your workflows.",
+   "label": "skip",
+   "type": "Tool",
+   "tags": [
+    "mcp",
+    "ai-agents",
+    "blender"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7802,
+   "published": "2026-12-08T13:38:08+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/EL4CTEO/rust-blender-mcp"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "d930445f967b",
+   "title": "Meshmuse for Blender",
+   "hook": "An AI assistant and Model Context Protocol bridge that lets you build and light scenes in Blender using plain text.",
+   "what": "An add-on for Blender that uses local or cloud language models to create objects, materials, and lights step by step.",
+   "how": [
+    "You type a description of what you want in the sidebar",
+    "The assistant makes a plan and runs Blender operations",
+    "A checkpoint is saved before every change so you can undo easily"
+   ],
+   "why": "Brings model-driven automation and MCP capabilities directly into 3D design workflows. Skip unless you use Blender.",
+   "label": "skip",
+   "type": "Tool",
+   "tags": [
+    "blender",
+    "mcp",
+    "3d-modeling"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.775,
+   "published": "2026-12-08T13:38:08+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/liebridunin1973/meshmuse"
+    }
+   ],
+   "model": "gemini"
+  }
+ ]
+}
