@@ -1,0 +1,475 @@
+{
+ "date": "2026-12-09",
+ "generated_at": "2026-12-09T15:39:11+00:00",
+ "cards": [
+  {
+   "id": "167ed9608ef8",
+   "title": "OSCP for RL agents",
+   "hook": "Predict ordered future state changes from past rollouts to give foundation model agents better reinforcement learning supervision.",
+   "what": "OSCP (Ordered State-Change Prediction) is an auxiliary prediction method that extracts task-relevant state changes from successful trajectories and orders them in time.",
+   "how": [
+    "Extract task-relevant state changes from successful rollouts",
+    "Form auxiliary queries using interaction history and a prediction instruction",
+    "Optimize the policy model to predict ordered state changes jointly with the RL objective"
+   ],
+   "why": "Improves training efficiency and task success rates for foundation model agents without extra environment interactions or inference cost. Act now if training agents.",
+   "label": "act now",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "reinforcement learning"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7649,
+   "published": "2026-12-07T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.13675"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.13675"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.13675v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "f54a7178371d",
+   "title": "AmphionLive voice agent",
+   "hook": "An open-source voice agent handles tools and interruptions concurrently every 80 milliseconds.",
+   "what": "AmphionLive pairs a fast spoken frontend with an asynchronous backend LLM agent for real-time voice interaction.",
+   "how": [
+    "A Thinker-Talker frontend makes turn-taking and barge-in decisions every 80 ms",
+    "Handles interleaved speech, typed text, code, and tool calls concurrently",
+    "Available as 1.7B, 4B, and 9B models trained via single-node LoRA"
+   ],
+   "why": "Relevant if you build voice-enabled assistants or agents needing real-time interruptions and tool use. Act now to test the open-source code.",
+   "label": "act now",
+   "type": "Paper",
+   "tags": [
+    "voice",
+    "agents",
+    "open-source"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7474,
+   "published": "2026-12-07T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.13684"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.13684"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.13684v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "e1b34cb7b142",
+   "title": "Nano Banana 3",
+   "hook": "Google's new image model edits specific layers, isolates objects, and outputs editable SVGs via chat.",
+   "what": "An image generation model focused on precision editing, layer splitting, and transparent backgrounds rather than raw generation.",
+   "how": [
+    "Isolates objects and splits scenes into multiple transparent PNG or SVG layers",
+    "Accepts exact HEX colors and up to fourteen reference images",
+    "Available via the Gemini API and AI Studio with adjustable thinking levels"
+   ],
+   "why": "Relevant if your data science or pharma apps need programmatic image editing, transparent asset generation, or multi-layer manipulation. Act now.",
+   "label": "act now",
+   "type": "Release",
+   "tags": [
+    "vision",
+    "api",
+    "generation"
+   ],
+   "topic": "AI models",
+   "score": 0.6534,
+   "published": "2026-12-09T12:07:44+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "ae2d00cb2061",
+   "title": "Outcome-Grounded Process Evaluation",
+   "hook": "Use a theory-grounded rubric for your LLM judge so its scores predict actual negotiation and persuasion outcomes.",
+   "what": "A method to test if an LLM judge's scores correspond to actual final decisions in strategic dialogue, rather than just matching human raters.",
+   "how": [
+    "A theory-grounded rubric scores reply-level and trajectory-level agent behavior at each stage of the interaction",
+    "The scores are tested on whether they predict final negotiation or donation decisions",
+    "The same rubric transfers to persuasion for charitable donation with swapped criteria"
+   ],
+   "why": "Gives developers behavior-level feedback and researchers a measure of how an agent's behavior relates to human decisions. Act now if you evaluate agents.",
+   "label": "act now",
+   "type": "Paper",
+   "tags": [
+    "evaluation",
+    "agents",
+    "llm"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5852,
+   "published": "2026-12-08T18:53:15+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.13673v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "9ef95f87eb3d",
+   "title": "Safe deployment-time learning",
+   "hook": "An agent learning from users can be tricked into misnaming images unless visual evidence decides.",
+   "what": "SafeDTL is a method that stops malicious users from poisoning an AI agent that learns new classes after deployment.",
+   "how": [
+    "Visual evidence decides before a new label joins a known class",
+    "LLM synonym verdicts remain proposals until images under both names look alike",
+    "Repeatedly refuted claims are removed from the system"
+   ],
+   "why": "Relevant if you build deployed agents that learn from user inputs. It blocks major poisoning attacks with minimal clean accuracy loss. Act now.",
+   "label": "act now",
+   "type": "Technique",
+   "tags": [
+    "agents",
+    "security",
+    "vlm"
+   ],
+   "topic": "AI models",
+   "score": 0.5842,
+   "published": "2026-12-08T18:23:03+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.13633v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "b82687fcf3ac",
+   "title": "Awesome Claude Trading",
+   "hook": "An open-source course and toolkit that pairs systematic trading strategies with Claude and GitHub integration.",
+   "what": "A free repository providing a learning map, 44 strategies, 13 runnable Python backtests, and 100 prompts for Claude.",
+   "how": [
+    "Use the learning map with a 30-day plan and stages",
+    "Run offline Python backtests with no look-ahead and real costs",
+    "Open the repository in Claude Code with pre-filled tutor and research tasks"
+   ],
+   "why": "Demonstrates practical workflows for combining LLMs with quantitative tasks. Useful if you build financial models or agents. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "python",
+    "finance"
+   ],
+   "topic": "AI models",
+   "score": 0.8068,
+   "published": "2026-12-09T15:23:26+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/RitOnchain/awesome-claude-trading"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "01a988fef634",
+   "title": "RSI-Exam 1.0 benchmark",
+   "hook": "Tests if AI research agents actually improve methods or just overfit to visible inputs.",
+   "what": "A benchmark measuring recursive self-improvement where agents refine code and run experiments over 12 hours.",
+   "how": [
+    "Agents improve a working method using visible inputs with a self-check",
+    "A verifier executes the submitted method once on hidden inputs",
+    "Scores measure whether the improvement generalizes to unseen data"
+   ],
+   "why": "Relevant if you build research agents that revise code and run experiments on Databricks or PySpark. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "benchmarks",
+    "evaluation"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7288,
+   "published": "2026-12-07T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.12838"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.12838"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "ac9c77723b46",
+   "title": "RiboLoop: Parameter-efficient RNA foundation models",
+   "hook": "RiboLoop repeatedly reuses Transformer layers to predict RNA properties while using a fraction of typical model parameters.",
+   "what": "RiboLoop is an RNA foundation model family that applies shared Transformer layers iteratively to increase computational depth without extra parameters.",
+   "how": [
+    "It repeatedly passes data through shared Transformer layers to keep parameter counts low",
+    "The top model outperformed Evo 2 40B using roughly 1/260th of the parameters",
+    "Loop tracing and sparse autoencoders reveal how RNA structural and functional features emerge"
+   ],
+   "why": "It offers a parameter-efficient, interpretable architecture for RNA structure, binding, and mutation prediction in therapeutic design. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "rna",
+    "bioinformatics",
+    "transformers"
+   ],
+   "topic": "AI models",
+   "score": 0.7249,
+   "published": "2026-12-07T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.12434"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.12434"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "c4d12c020c93",
+   "title": "Restricting LLMs for cryptography research",
+   "hook": "Frontier AI labs and governments are restricting LLM usage for cryptography and cryptanalysis research.",
+   "what": "New policies from labs like Anthropic and proposals from officials limit using LLMs for breaking widely used cryptography or solving related math problems.",
+   "how": [
+    "Anthropic banned using Claude to develop novel methods to break widely used cryptography or its underlying math",
+    "The NSA asked labs to pause cryptographic investigations and confine work to small cooperating teams",
+    "Proposals include government testing, security clearances, and limiting commercial cryptanalytic capabilities"
+   ],
+   "why": "Threatens to restrict independent academic research in cryptography if public tool access tightens. Watch as policies evolve.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "cryptography",
+    "llms",
+    "policy"
+   ],
+   "topic": "AI models",
+   "score": 0.7119,
+   "published": "2026-12-08T19:57:30+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://web.eecs.umich.edu/~paulgrub/essay.html"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50813672"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "250573c39c7c",
+   "title": "Agents buying tools",
+   "hook": "Agents need a wallet to pay for APIs and tools just like humans do.",
+   "what": "A discussion on agentic commerce where autonomous agents discover and pay for scraping tools and APIs.",
+   "how": [
+    "Agents find a scraper that charges by the result",
+    "Protocols like x402 and Machine Payments handle the transactions",
+    "Apify pays developers for tools sold in this marketplace"
+   ],
+   "why": "Relevant if your agents need external data sources and automated billing. Watch how machine payments evolve.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "agents",
+    "commerce"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6214,
+   "published": "2026-12-08T16:00:00+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/apify/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "bf2cfc9bf99b",
+   "title": "Web time travel for forecasting post-training",
+   "hook": "Archived web pages let agents search past dates so reinforcement learning can score their forecasts safely.",
+   "what": "Using point-in-time web search APIs to post-train models and agents on historical forecasting tasks without live reward hacking.",
+   "how": [
+    "Agents search archived web pages under a strict date cutoff",
+    "A separate grader scores the agent answer against what actually happened",
+    "Scores are used during post-training to improve future event forecasting"
+   ],
+   "why": "Helps you train agents on historical prediction tasks without live search leakage. Watch if you build forecasting models or agents.",
+   "label": "watch",
+   "type": "Technique",
+   "tags": [
+    "forecasting",
+    "agents",
+    "post-training"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6202,
+   "published": "2026-12-08T15:00:00+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/time-travel/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "c76ae3362f17",
+   "title": "Developer burnout from AI pace",
+   "hook": "Frontier models make building software easier, but market saturation makes getting attention harder.",
+   "what": "A discussion on Hacker News highlighting widespread developer exhaustion caused by relentless changes in AI, agentic coding, and constant new ideas to explore.",
+   "how": [
+    "Ability to bring ideas to life has increased with new tools",
+    "Distribution and getting user attention are harder due to extreme market saturation",
+    "Dispersed attention leads to feelings of pointlessness and extreme career fatigue"
+   ],
+   "why": "Relevant if you feel overwhelmed by the speed of new GenAI tooling and drops in user engagement. Watch how the community copes. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "burnout",
+    "ai",
+    "culture"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5914,
+   "published": "2026-12-08T14:25:02+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50808749"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "754dcd052acd",
+   "title": "Pixelcore agent skill",
+   "hook": "An agent skill that uses depth planes, shapes, and lighting operators to build pixel art games and animations.",
+   "what": "An open source agent skill for JavaScript that creates lit, layered pixel art games, loops, and UI screens from text prompts or reference inputs.",
+   "how": [
+    "Uses a bundled zero-dependency WebGL2 engine to compute lighting dynamically",
+    "Composes frames from depth planes, forms, materials, and motion operators",
+    "Includes headless Node tools for planning, capturing, and checking the output"
+   ],
+   "why": "Irrelevant for standard data science workflows unless you specifically build generative media agents. Skip.",
+   "label": "skip",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "javascript",
+    "graphics"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7767,
+   "published": "2026-12-09T15:23:26+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/xikhar/pixelcore"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "9381283c9090",
+   "title": "Donald Knuth on Claude and TAOCP",
+   "hook": "Donald Knuth suspended his book bug bounty after LLMs generated overwhelming numbers of errata and research solutions.",
+   "what": "Donald Knuth's 2026 lecture detailed how modern LLMs produced massive errata reports and unprompted answers to open research questions in his books.",
+   "how": [
+    "LLMs generated large batches of book errors, forcing Knuth to suspend his $2.56 bounty",
+    "Models submitted automated answers to future research questions located at chapter ends",
+    "Knuth posted these automated solutions in a breaking news section on his website"
+   ],
+   "why": "It shows LLMs tackling advanced computer science problems, but requires no changes to your daily analytics workflow. Skip.",
+   "label": "skip",
+   "type": "News",
+   "tags": [
+    "llms",
+    "claude",
+    "research"
+   ],
+   "topic": "AI models",
+   "score": 0.7239,
+   "published": "2026-12-08T14:48:53+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50809071"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "1df66038322e",
+   "title": "Local Qwen4 35B A3B versus cloud models",
+   "hook": "A local model ran for free, but cost extra time on corrections compared to a cloud model.",
+   "what": "A developer benchmarked running Qwen4 35B A3B locally against a paid cloud model (GPT Terra 6.1) on a full-stack coding task.",
+   "how": [
+    "Planning times were similar, but Qwen4 missed security aspects and required more prompt corrections during implementation",
+    "The local model struggled more with filling in gaps from incomplete initial requirements",
+    "The cloud model finished faster overall because it needed fewer corrections"
+   ],
+   "why": "Highlights trade-offs in local model deployment regarding development velocity versus cost savings for data teams. Skip.",
+   "label": "skip",
+   "type": "News",
+   "tags": [
+    "local",
+    "benchmarks",
+    "llm"
+   ],
+   "topic": "AI models",
+   "score": 0.7021,
+   "published": "2026-12-08T11:43:29+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50806994"
+    }
+   ],
+   "model": "gemini"
+  }
+ ]
+}

@@ -155,7 +155,22 @@
 "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost": "2026-12-08",
 "https://simonwillison.net/2026/Dec/7/transcribe-2": "2026-12-08",
 "https://arxiv.org/abs/2612.11675": "2026-12-08",
-"https://arxiv.org/abs/2612.11667": "2026-12-08"
+"https://arxiv.org/abs/2612.11667": "2026-12-08",
+"https://github.com/RitOnchain/awesome-claude-trading": "2026-12-09",
+"https://github.com/xikhar/pixelcore": "2026-12-09",
+"https://arxiv.org/abs/2612.13675": "2026-12-09",
+"https://arxiv.org/abs/2612.13684": "2026-12-09",
+"https://arxiv.org/abs/2612.12838": "2026-12-09",
+"https://arxiv.org/abs/2612.12434": "2026-12-09",
+"https://lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end": "2026-12-09",
+"https://web.eecs.umich.edu/~paulgrub/essay.html": "2026-12-09",
+"https://blog.klabbet.com/2026/12/07/local-llm-development-is-here": "2026-12-09",
+"https://latent.space/p/ainews-nano-banana-3-editability-is-all-you-need": "2026-12-09",
+"https://latent.space/p/apify": "2026-12-09",
+"https://latent.space/p/time-travel": "2026-12-09",
+"https://news.ycombinator.com/item?id=50808749": "2026-12-09",
+"https://arxiv.org/abs/2612.13673": "2026-12-09",
+"https://arxiv.org/abs/2612.13633": "2026-12-09"
 },
 "titles": [
 [
@@ -781,6 +796,66 @@
 [
 "SWELL: Distilling LLM Judgment of Corporate Disclosure into Persistent Equity Characteristics",
 "2026-12-08"
+],
+[
+"RitOnchain/awesome-claude-trading: Curated list of awesome Claude trading resources.",
+"2026-12-09"
+],
+[
+"xikhar/pixelcore: An Agent Skill for making pixel art games and animations",
+"2026-12-09"
+],
+[
+"OSCP: Ordered State-Change Prediction for Reinforcement Learning of Agents",
+"2026-12-09"
+],
+[
+"AmphionLive: An Open-Source Full-Duplex Voice Interaction Agent",
+"2026-12-09"
+],
+[
+"RSI-Exam 1.0: Benchmarking Recursive Self-Improvement through Executable Research",
+"2026-12-09"
+],
+[
+"RiboLoop: A parameter-efficient and interpretable RNA foundation Model",
+"2026-12-09"
+],
+[
+"On Donald Knuth\u2019s lecture \u201cClaude and The Art of Computer Programming\u201d",
+"2026-12-09"
+],
+[
+"Un cri de C\u0153ur chiffr\u00e9: restricting LLM usage for cryptography research is bad",
+"2026-12-09"
+],
+[
+"Local LLM development is here?",
+"2026-12-09"
+],
+[
+"[AINews] Nano Banana 3: Editability is All You Need",
+"2026-12-09"
+],
+[
+"\u26a1\ufe0f The State of Agentic Commerce \u2014 Jan \u010curn, CEO of Apify",
+"2026-12-09"
+],
+[
+"How Web Time Travel Helps Post-Train Models in Forecasting",
+"2026-12-09"
+],
+[
+"Ask HN: I'm burned out",
+"2026-12-09"
+],
+[
+"Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue",
+"2026-12-09"
+],
+[
+"Safe Deployment-Time Learning from Untrusted Users",
+"2026-12-09"
 ]
 ]
 }
