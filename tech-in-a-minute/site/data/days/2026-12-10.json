@@ -1,0 +1,479 @@
+{
+ "date": "2026-12-10",
+ "generated_at": "2026-12-10T17:23:08+00:00",
+ "cards": [
+  {
+   "id": "53b203098e03",
+   "title": "Camroll-agent for personal visual data",
+   "hook": "Agents can now search through years of personal photos to answer complex user questions.",
+   "what": "A trainable agent that reasons over long personal photo histories by searching a hierarchy of text summaries, captions, and source images.",
+   "how": [
+    "Searches a hierarchy of text summaries, image captions, and source images",
+    "Uses a modality-aware GRPO objective to learn evidence-acquisition policies",
+    "Built using Qwen3.8-27B to perform on par with proprietary models"
+   ],
+   "why": "Relevant if your GenAI apps need to reason over long-horizon multimodal user data like photos and videos. Act now.",
+   "label": "act now",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "multimodal",
+    "reasoning"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6758,
+   "published": "2026-12-08T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.15482"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.15482"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "707a85863df8",
+   "title": "Genie Code CLI generally available",
+   "hook": "A local coding agent for data and AI that works across local projects and Databricks.",
+   "what": "A local coding agent that edits local files, builds resources, and runs queries and commands in your Databricks workspace.",
+   "how": [
+    "Accesses Databricks CLI and Genie Ontology to build resources and answer questions about your data",
+    "Uses your free monthly Genie quota and existing Genie cost controls with zero setup",
+    "Runs all operations under your identity and permissions through Unity Catalog"
+   ],
+   "why": "Replaces third-party agents that require separate subscriptions and manual context setup. Act now if you build data and AI apps on Databricks.",
+   "label": "act now",
+   "type": "Release",
+   "tags": [
+    "databricks",
+    "agents",
+    "cli"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6592,
+   "published": "2026-12-10T16:50:00+00:00",
+   "sources": [
+    {
+     "name": "Databricks",
+     "url": "https://www.databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "88bb3f2e1967",
+   "title": "Datasette-llama-server plugin",
+   "hook": "Run local models like Qwen inside Datasette to explore data and build apps completely offline.",
+   "what": "A new plugin uses a llama-server subprocess from llama.cpp to serve local models that you can prompt through Datasette Agent.",
+   "how": [
+    "Run Datasette with the llama-server and agent plugins installed",
+    "Use local models like Qwen to explore data and answer questions",
+    "Build a custom dashboard offline using Datasette Apps"
+   ],
+   "why": "Useful if you need to analyze sensitive pharma data offline using local LLMs inside a database tool. Act now.",
+   "label": "act now",
+   "type": "Tool",
+   "tags": [
+    "local-llms",
+    "datasette",
+    "ai"
+   ],
+   "topic": "AI models",
+   "score": 0.6398,
+   "published": "2026-12-09T23:56:27+00:00",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/9/running-local-llms/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "40826bd3b191",
+   "title": "Zero-SDK WebGL2 Live2D Studio",
+   "hook": "A browser-native studio renders 47-layer Live2D avatars using WebGL2 without closed-source SDK dependencies.",
+   "what": "An open-source tool for running character rigs with local privacy face tracking, custom physics, and a reusable agent skill.",
+   "how": [
+    "Decomposes single character sheets into 47 pixel-aligned RGBA layers",
+    "Uses WebGL2 hardware stencil masking and Cubic Bézier FFD for rendering",
+    "Runs 100% local MediaPipe ARKit 52 face tracking for privacy"
+   ],
+   "why": "Relevant if you build interactive virtual avatars or agent interfaces requiring local tracking. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "webgl2",
+    "live2d",
+    "face-tracking"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7904,
+   "published": "2026-12-10T17:12:00+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/Misakago/langcore-live2d-studio"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "de77bd85fcee",
+   "title": "OpticsLab benchmark",
+   "hook": "Can large language model agents run real physical experiments instead of just reasoning on text?",
+   "what": "OpticsLab is an interactive benchmark that tests whether large language model agents can operate physical lab equipment.",
+   "how": [
+    "Simulates tabletop optics with a four-layer forward-physics engine and six real-world imperfections",
+    "Spans twenty laboratory topics with procedurally generated tasks and verifiable ground truth",
+    "Uses deterministic grading without relying on a language model judge"
+   ],
+   "why": "Shows that even top models struggle with real-world physical constraints and complex setups, scoring zero on the hardest topics. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "benchmarks",
+    "agents",
+    "physics"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7602,
+   "published": "2026-12-08T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.13082"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.13082"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "1c3b9b32b25c",
+   "title": "Robot Daily Exam benchmark",
+   "hook": "A new benchmark tests robot agents over ten straight days across six workplaces with human interaction.",
+   "what": "Robot Daily Exam (RDE) evaluates how multimodal language models controlling physical robots learn and self-improve over consecutive workdays.",
+   "how": [
+    "Agents work ten consecutive days in simulated workplaces like hospitals or supermarkets",
+    "A stateful user simulator models daily routines and human collaboration",
+    "Agents distill feedback into reusable workspace notes and control code"
+   ],
+   "why": "Relevant if you build persistent AI agents that must learn from human feedback over time. Watch for now as physical robotics applications mature.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "benchmarks",
+    "agents",
+    "robotics"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7489,
+   "published": "2026-12-08T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.15352"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.15352"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.15352v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "b76d69e18fb3",
+   "title": "Spec2Repo benchmark",
+   "hook": "Evaluates coding agents on generating entire repositories from natural language behavioral specifications and empty workspaces.",
+   "what": "A benchmark testing language models across 150 tasks in five languages using 16,597 test cases grouped into 1,962 capabilities.",
+   "how": [
+    "Starts coding agents with an empty workspace and behavioral specs",
+    "Verifies code correctness through the public interface using unit tests",
+    "Measures functional completion rate of capabilities passed"
+   ],
+   "why": "Relevant if you build software generation agents for analytics pipelines. Highlights that models stop at unit tests rather than true correctness. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "benchmarking",
+    "coding-agents",
+    "evaluation"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7484,
+   "published": "2026-12-08T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.13254"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.13254"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "ca703b2957d0",
+   "title": "Theta: Foundation model for network weights",
+   "hook": "Theta reads and optimizes neural network weights directly as a data modality using a smooth latent space.",
+   "what": "A 3B-parameter foundation model trained on 50,000 open-weight neural networks from Hugging Face to encode, compress, and refine network weights.",
+   "how": [
+    "Encodes any neural network into a compact latent embedding and decodes it back to functional weights",
+    "Allows latent-space optimization to train or refine models using gradients on one GPU in seconds",
+    "Embeds models so related networks fall together in the latent space by domain"
+   ],
+   "why": "Changes how models are stored, retrieved, and trained by bypassing traditional weight updates. Watch, as this research is not yet standard in production pipelines.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "weights",
+    "foundation-models",
+    "training"
+   ],
+   "topic": "AI models",
+   "score": 0.7128,
+   "published": "2026-12-09T14:59:58+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://weightspacelabs.ai/theta/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50823377"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "ea44eb69e4ac",
+   "title": "Kimi K3.1 Pro open weights cyber test",
+   "hook": "An open weight model matches a closed frontier model on simulated cyber attack tasks.",
+   "what": "Moonshot AI's Kimi K3.1 Pro model performs comparably to Anthropic's Claude Mythos 5 on new hardened cyber ranges built by AISI.",
+   "how": [
+    "Tested on three simulated corporate networks with baseline security controls and antivirus",
+    "Used standard ReAct agents with Kali Linux tools and large token budgets",
+    "Kimi K3.1 Pro required no jailbreaks and refused no cyber tasks"
+   ],
+   "why": "Highlights rapid progress in open weight model capabilities for autonomous tasks. Relevant if tracking open model maturity. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "open-weights",
+    "security",
+    "agents"
+   ],
+   "topic": "AI models",
+   "score": 0.7085,
+   "published": "2026-12-09T18:24:12+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50826435"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "46b36d30aa79",
+   "title": "Anthropic updates cyber safety rules",
+   "hook": "Anthropic expanded security safeguards to block Claude from breaking core cryptography.",
+   "what": "New safety measures and usage policy updates aim to stop Claude models from being used against digital security systems.",
+   "how": [
+    "Expanded cyber-security safeguards for Claude Fable 5.2, Opus 5.5, and Mythos 5.2",
+    "Updated the firm usage policy to prevent breaking digital infrastructure cryptography",
+    "Working with governments on responsible disclosure regarding sensitive discoveries"
+   ],
+   "why": "Relevant if your GenAI apps touch security workflows or sensitive data. Watch for how these policy changes affect API safety filters.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "security",
+    "safety",
+    "anthropic"
+   ],
+   "topic": "AI models",
+   "score": 0.6877,
+   "published": "2026-12-09T17:06:21+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.bbc.com/news/articles/cmg46px4gee7o"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50825328"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "6426c15cebff",
+   "title": "Decision models for agent security",
+   "hook": "Decision models can act as guardrails to verify that tool calls are genuinely requested by users.",
+   "what": "A study testing three decision models—Gemini, Jev, and Clef—on their ability to stop hijacked tool calls without blocking legitimate requests.",
+   "how": [
+    "Gemini performed best overall but tends to over-block legitimate requests when attack text is hidden",
+    "Jev is fast and cheap, but let nearly half of attacks through and showed inconsistent repeat calls",
+    "Clef matched Gemini on hard tests but at double the cost and lagged on public benchmarks"
+   ],
+   "why": "Helps you choose a security guard for agent loops balancing accuracy, latency, and cost. Watch if you deploy agentic workflows.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "security",
+    "guardrails"
+   ],
+   "topic": "AI models",
+   "score": 0.6535,
+   "published": "2026-12-10T14:00:00+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/decision-models-security/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "eb05ed311a74",
+   "title": "datasette-llama-server-mac 1.1.1a0",
+   "hook": "A single command starts Datasette, Datasette Agent, and a bundled llama-server on Apple Silicon.",
+   "what": "A plugin that packages the latest compiled macOS binary of llama-server from llama.cpp for Datasette.",
+   "how": [
+    "Uses a single uvx one-liner command to start the entire stack",
+    "Runs the bundled llama-server binary on a Mac",
+    "Provides a user interface for installing and running local models"
+   ],
+   "why": "Relevant if you run local models on Mac hardware for your analytics work or demos. Watch if you use Datasette.",
+   "label": "watch",
+   "type": "Release",
+   "tags": [
+    "datasette",
+    "llama.cpp",
+    "macos"
+   ],
+   "topic": "AI models",
+   "score": 0.6384,
+   "published": "2026-12-09T22:58:54+00:00",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "c75683e9a058",
+   "title": "Multimodal generation using unified SVG code",
+   "hook": "Qwen-SVG represents images, animations, text, and audio inside a single SVG file using executable code.",
+   "what": "Qwen-SVG is a multimodal framework that generates vision, text, and sound with a unified code format. Browsers render the graphics and execute embedded JavaScript to reconstruct the audio waveform.",
+   "how": [
+    "CodeImage and CodeVideo use SVG shapes, gradients, and CSS keyframes for visual motion",
+    "CodeLanguage encodes text layouts using font elements or vector paths for character strokes",
+    "CodeAudio stores quantized cosine coefficients and noise envelopes decoded by browser JavaScript"
+   ],
+   "why": "This format does not integrate into standard pharma analytics pipelines, ML workflows, or agent backends today. Skip.",
+   "label": "skip",
+   "type": "Technique",
+   "tags": [
+    "multimodal",
+    "svg",
+    "code generation"
+   ],
+   "topic": "AI models",
+   "score": 0.7973,
+   "published": "2026-12-10T12:50:21+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/QwenLM/Qwen-SVG"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50837516"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "e427db6d3950",
+   "title": "Unbricking Google WiFi pucks for $7",
+   "hook": "Pulling one internal screw let Claude and a $7 cable bypass a firmware wall on old Wi-Fi pucks.",
+   "what": "A hobbyist unbricked discontinued Google WiFi pucks (model AC-1304) to install OpenWrt by bypassing a firmware update restriction.",
+   "how": [
+    "Use a special debug cable to access the device console from a computer",
+    "Open the case and remove the write-protect screw on the mainboard",
+    "Run a command over the debug shell to enable USB boot for flashing"
+   ],
+   "why": "Interesting hardware hack using an AI assistant to troubleshoot, but offers no direct utility for data science or pharma machine learning workflows. Skip.",
+   "label": "skip",
+   "type": "News",
+   "tags": [
+    "hardware",
+    "iot"
+   ],
+   "topic": "AI models",
+   "score": 0.697,
+   "published": "2026-12-10T08:34:00+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50835309"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "317dc701243a",
+   "title": "AHa-3D",
+   "hook": "Bringing 3D vision tools into the agent loop fixes errors when coding agents build 3D rooms.",
+   "what": "A harness that adds 3D vision tools to coding agents doing real-to-sim reconstruction from photos or videos.",
+   "how": [
+    "Use 3D priority queues and X-Ray overlays to show agents exactly where to inspect errors",
+    "Use numerical solvers to fit object poses and light powers instead of trial and error"
+   ],
+   "why": "Relevant if your team builds simulation pipelines or agents for spatial tasks. Not standard pharma analytics work. Skip.",
+   "label": "skip",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "3d-vision",
+    "simulation"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5829,
+   "published": "2026-12-09T18:58:34+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.15487v1"
+    }
+   ],
+   "model": "gemini"
+  }
+ ]
+}

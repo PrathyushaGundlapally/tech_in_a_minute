@@ -170,7 +170,22 @@
 "https://latent.space/p/time-travel": "2026-12-09",
 "https://news.ycombinator.com/item?id=50808749": "2026-12-09",
 "https://arxiv.org/abs/2612.13673": "2026-12-09",
-"https://arxiv.org/abs/2612.13633": "2026-12-09"
+"https://arxiv.org/abs/2612.13633": "2026-12-09",
+"https://github.com/QwenLM/Qwen-SVG": "2026-12-10",
+"https://github.com/Misakago/langcore-live2d-studio": "2026-12-10",
+"https://arxiv.org/abs/2612.13082": "2026-12-10",
+"https://arxiv.org/abs/2612.15352": "2026-12-10",
+"https://arxiv.org/abs/2612.13254": "2026-12-10",
+"https://weightspacelabs.ai/theta": "2026-12-10",
+"https://aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges": "2026-12-10",
+"https://ollyconn.com/2026/05/27/unbricking-six-google-wifi-pucks": "2026-12-10",
+"https://bbc.com/news/articles/cmg46px4gee7o": "2026-12-10",
+"https://arxiv.org/abs/2612.15482": "2026-12-10",
+"https://databricks.com/blog/genie-code-cli-generally-available-local-coding-agent-data-and-ai": "2026-12-10",
+"https://latent.space/p/decision-models-security": "2026-12-10",
+"https://simonwillison.net/2026/Dec/9/running-local-llms": "2026-12-10",
+"https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac": "2026-12-10",
+"https://arxiv.org/abs/2612.15487": "2026-12-10"
 },
 "titles": [
 [
@@ -856,6 +871,66 @@
 [
 "Safe Deployment-Time Learning from Untrusted Users",
 "2026-12-09"
+],
+[
+"QwenLM/Qwen-SVG",
+"2026-12-10"
+],
+[
+"Misakago/langcore-live2d-studio: Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+"2026-12-10"
+],
+[
+"OpticsLab: Can LLM Agents Run Laboratory Experiments?",
+"2026-12-10"
+],
+[
+"Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+"2026-12-10"
+],
+[
+"Spec2Repo: Benchmarking Coding Agents on Software Generation from Behavioral Specifications",
+"2026-12-10"
+],
+[
+"Theta \u2013 A foundation model trained on neural network weights directly",
+"2026-12-10"
+],
+[
+"Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+"2026-12-10"
+],
+[
+"Unbricking six Google WiFi pucks for $7, by rubberducking Claude past every wall",
+"2026-12-10"
+],
+[
+"Anthropic tries to block Claude from being used to crack security systems",
+"2026-12-10"
+],
+[
+"Learning to Reason over Long-Horizon Personal Visual Data",
+"2026-12-10"
+],
+[
+"Genie Code CLI is Generally Available: A local coding agent for data and AI",
+"2026-12-10"
+],
+[
+"Decision Models for Security: Gemini Leads, Jev Is Leaky and Clef Costs Double",
+"2026-12-10"
+],
+[
+"Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+"2026-12-10"
+],
+[
+"datasette-llama-server-mac 1.1.1a0",
+"2026-12-10"
+],
+[
+"AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
+"2026-12-10"
 ]
 ]
 }
