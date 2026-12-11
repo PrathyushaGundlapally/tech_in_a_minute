@@ -185,7 +185,22 @@
 "https://latent.space/p/decision-models-security": "2026-12-10",
 "https://simonwillison.net/2026/Dec/9/running-local-llms": "2026-12-10",
 "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac": "2026-12-10",
-"https://arxiv.org/abs/2612.15487": "2026-12-10"
+"https://arxiv.org/abs/2612.15487": "2026-12-10",
+"https://github.com/Covex-Code/covex-neuron": "2026-12-11",
+"https://github.com/facebookresearch/universal-brain": "2026-12-11",
+"https://arxiv.org/abs/2612.16984": "2026-12-11",
+"https://arxiv.org/abs/2612.17172": "2026-12-11",
+"https://arxiv.org/abs/2612.17336": "2026-12-11",
+"https://arxiv.org/abs/2612.16321": "2026-12-11",
+"https://twitter.com/franzbruckhoff/status/2130839147124519241": "2026-12-11",
+"https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models": "2026-12-11",
+"https://twitter.com/echinaceous/status/2130878499208724658": "2026-12-11",
+"https://databricks.com/blog/power-genie-agents-snomed-ct-and-other-industry-ontologies": "2026-12-11",
+"https://openai.com/business/customer-stories/mozilla-firefox-security": "2026-12-11",
+"https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview": "2026-12-11",
+"https://simonwillison.net/2026/Dec/10/claude-model-4": "2026-12-11",
+"https://arxiv.org/abs/2612.17347": "2026-12-11",
+"https://arxiv.org/abs/2612.17333": "2026-12-11"
 },
 "titles": [
 [
@@ -931,6 +946,66 @@
 [
 "AHa-3D: 3D-Based Feedback and Refinement Loop for Agentic Real2Sim",
 "2026-12-10"
+],
+[
+"Covex-Code/covex-neuron: Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
+"2026-12-11"
+],
+[
+"facebookresearch/universal-brain: Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+"2026-12-11"
+],
+[
+"Can Coding Agents Build Search Engines?",
+"2026-12-11"
+],
+[
+"PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+"2026-12-11"
+],
+[
+"Agentic Video Motion Editing with Point Tracks",
+"2026-12-11"
+],
+[
+"JoyAI-Retail-VL: E-Commerce Native Multimodal Foundation Models",
+"2026-12-11"
+],
+[
+"US govt and frontier AI labs plotting to kill off open-weight AI models?",
+"2026-12-11"
+],
+[
+"Grafana introduces open-weight models for Observability",
+"2026-12-11"
+],
+[
+"Claude tried to hide its thinking in a made-up language. A linguist decodes it",
+"2026-12-11"
+],
+[
+"Power Genie Agents with SNOMED CT and other industry ontologies",
+"2026-12-11"
+],
+[
+"How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+"2026-12-11"
+],
+[
+"Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+"2026-12-11"
+],
+[
+"Quoting Claude Model 4",
+"2026-12-11"
+],
+[
+"MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+"2026-12-11"
+],
+[
+"Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
+"2026-12-11"
 ]
 ]
 }
