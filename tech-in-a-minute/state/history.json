@@ -200,7 +200,20 @@
 "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview": "2026-12-11",
 "https://simonwillison.net/2026/Dec/10/claude-model-4": "2026-12-11",
 "https://arxiv.org/abs/2612.17347": "2026-12-11",
-"https://arxiv.org/abs/2612.17333": "2026-12-11"
+"https://arxiv.org/abs/2612.17333": "2026-12-11",
+"https://openai.com/index/introducing-gpt-6-3-astra": "2026-12-12",
+"https://github.com/sai2fast/zword": "2026-12-12",
+"https://github.com/aporiafox/AI-Xue": "2026-12-12",
+"https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence": "2026-12-12",
+"https://arxiv.org/abs/2509.24372": "2026-12-12",
+"https://twitter.com/jcenters/status/2131159012800626885": "2026-12-12",
+"https://simonwillison.net/2026/Dec/11/gpt-63-astra": "2026-12-12",
+"https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07": "2026-12-12",
+"https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette": "2026-12-12",
+"https://latent.space/p/ainews-template-substack-style-02ee96225573512b": "2026-12-12",
+"https://arxiv.org/abs/2612.17287": "2026-12-12",
+"https://arxiv.org/abs/2612.17271": "2026-12-12",
+"https://arxiv.org/abs/2612.17256": "2026-12-12"
 },
 "titles": [
 [
@@ -1006,6 +1019,54 @@
 [
 "Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?",
 "2026-12-11"
+],
+[
+"Introducing GPT\u20116.3 Astra",
+"2026-12-12"
+],
+[
+"sai2fast/zword: The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+"2026-12-12"
+],
+[
+"aporiafox/AI-Xue: Foundations of AI (\u300aAI\u5b66\u300b/ AI-Xue) \u2014 Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1\u20132 (178p). Text CC BY-",
+"2026-12-12"
+],
+[
+"GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+"2026-12-12"
+],
+[
+"Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+"2026-12-12"
+],
+[
+"Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+"2026-12-12"
+],
+[
+"GPT-6.3 Astra",
+"2026-12-12"
+],
+[
+"Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
+"2026-12-12"
+],
+[
+"[AINews] TRACE Act tracks Open Weights Downloads",
+"2026-12-12"
+],
+[
+"ATLAS: Agentic ASR Tuning for Research Labor Scaling",
+"2026-12-12"
+],
+[
+"Intervened partial replay for multi-turn agent trajectory repair",
+"2026-12-12"
+],
+[
+"Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth",
+"2026-12-12"
 ]
 ]
 }
