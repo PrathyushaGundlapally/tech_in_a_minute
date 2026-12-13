@@ -1,0 +1,125 @@
+{
+ "date": "2026-12-13",
+ "generated_at": "2026-12-13T16:37:27+00:00",
+ "cards": [
+  {
+   "id": "4a6c7a25843e",
+   "title": "fastsh for Windows AI agents",
+   "hook": "Run AI coding agents on Windows at Linux speed using a single standalone Rust executable.",
+   "what": "A native Windows command runner, web distiller, and Model Context Protocol server that eliminates shell startup delay and pipe hangs.",
+   "how": [
+    "Keeps a running process to remove per-command shell startup overhead and background pipe hangs",
+    "Provides 59 built-in developer tools running directly with a 64 MB RAM cache",
+    "Allows parallel batch execution of independent commands and compact web distil payloads"
+   ],
+   "why": "Speeds up local Windows-based agent tasks and reduces API token costs significantly. Act now if your engineering team builds agents on Windows.",
+   "label": "act now",
+   "type": "Tool",
+   "tags": [
+    "windows",
+    "agents",
+    "mcp"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7758,
+   "published": "2026-12-13T16:34:16+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/QwinkleTee/fastsh"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "a82f5bdb68e9",
+   "title": "No Slop UI",
+   "hook": "A coding agent skill that stops repeated UI layout nagging by applying strict design rules.",
+   "what": "A skill for Claude Code, Codex, and other skills.sh agents that enforces layout instructions like keeping filters and mobile responsiveness.",
+   "how": [
+    "Install the skill into your project directory using Node.js",
+    "Run the prompt to guide your coding agent on screen layout requirements",
+    "Review the generated desktop and phone versions with the same data"
+   ],
+   "why": "Saves time if you frequently correct agent-generated UIs for pharma internal apps or dashboards. Act now if you use coding agents.",
+   "label": "act now",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "ui",
+    "claude"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5449,
+   "published": "2026-12-12T12:34:40+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://no-slop-ui.dev/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50865101"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "c67584a4b24b",
+   "title": "Awesome ChatGPT Trading",
+   "hook": "A free open-source toolkit to learn quantitative trading from zero or run AI trading agents.",
+   "what": "A GitHub repository providing a course with 44 strategies and a multi-agent desk using GPT-6.3 Astra as the brain for paper and live trading.",
+   "how": [
+    "Choose path A to learn quant trading using built-in guides, backtests, and ChatGPT prompts",
+    "Choose path B to run AI trading agents that generate ideas and execute paper orders on Alpaca"
+   ],
+   "why": "Demonstrates multi-agent workflows and LLM integration for systematic trading pipelines. Watch if you explore agentic systems.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "trading",
+    "python"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7814,
+   "published": "2026-12-13T16:34:16+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "1b68820ebdf5",
+   "title": "Placer.ai real-time Databricks lakehouse",
+   "hook": "Placer.ai consolidated multiple serving systems onto Databricks to make online analytics five times faster.",
+   "what": "A data platform migration that uses Databricks to serve online analytics directly from governed Unity Catalog tables.",
+   "how": [
+    "Replaced multiple serving tools and precomputed data copies with single SQL statements",
+    "Moved natural-language data agents and dashboards onto one serving platform",
+    "Served data directly from governed Unity Catalog tables using the Reyden engine"
+   ],
+   "why": "Shows how lakehouse architectures can simplify infrastructure and speed up AI agents. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "databricks",
+    "lakehouse",
+    "analytics"
+   ],
+   "topic": "",
+   "score": 0.2991,
+   "published": "2026-12-13T05:19:24+00:00",
+   "sources": [
+    {
+     "name": "Databricks",
+     "url": "https://www.databricks.com/blog/placerai-goes-real-time-databricks"
+    }
+   ],
+   "model": "gemini"
+  }
+ ]
+}

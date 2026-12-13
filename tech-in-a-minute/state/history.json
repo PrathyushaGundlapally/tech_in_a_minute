@@ -213,7 +213,11 @@
 "https://latent.space/p/ainews-template-substack-style-02ee96225573512b": "2026-12-12",
 "https://arxiv.org/abs/2612.17287": "2026-12-12",
 "https://arxiv.org/abs/2612.17271": "2026-12-12",
-"https://arxiv.org/abs/2612.17256": "2026-12-12"
+"https://arxiv.org/abs/2612.17256": "2026-12-12",
+"https://github.com/51bodila/awesome-chatgpt-trading": "2026-12-13",
+"https://github.com/QwinkleTee/fastsh": "2026-12-13",
+"https://no-slop-ui.dev": "2026-12-13",
+"https://databricks.com/blog/placerai-goes-real-time-databricks": "2026-12-13"
 },
 "titles": [
 [
@@ -1067,6 +1071,22 @@
 [
 "Anytime-Valid LLM Evaluation with Cost-Aware Adaptive Generation Depth",
 "2026-12-12"
+],
+[
+"51bodila/awesome-chatgpt-trading: Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra",
+"2026-12-13"
+],
+[
+"QwinkleTee/fastsh: Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+"2026-12-13"
+],
+[
+"Show HN: No Slop UI",
+"2026-12-13"
+],
+[
+"Placer.ai goes real-time with Databricks",
+"2026-12-13"
 ]
 ]
 }
