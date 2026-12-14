@@ -217,7 +217,16 @@
 "https://github.com/51bodila/awesome-chatgpt-trading": "2026-12-13",
 "https://github.com/QwinkleTee/fastsh": "2026-12-13",
 "https://no-slop-ui.dev": "2026-12-13",
-"https://databricks.com/blog/placerai-goes-real-time-databricks": "2026-12-13"
+"https://databricks.com/blog/placerai-goes-real-time-databricks": "2026-12-13",
+"https://github.com/papapitufo/atlas": "2026-12-14",
+"https://api-docs.deepseek.com/zh-cn/updates": "2026-12-14",
+"https://github.com/bunnymarcus/nano-banana-3-api": "2026-12-14",
+"https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md": "2026-12-14",
+"https://air.security/blog-posts/ai-hulud": "2026-12-14",
+"https://microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists": "2026-12-14",
+"https://simonwillison.net/2026/Dec/13/shot-scraper-video": "2026-12-14",
+"https://simonwillison.net/2026/Dec/13/astra-is-a-beast": "2026-12-14",
+"https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin": "2026-12-14"
 },
 "titles": [
 [
@@ -1087,6 +1096,42 @@
 [
 "Placer.ai goes real-time with Databricks",
 "2026-12-13"
+],
+[
+"papapitufo/atlas: Claude Code plugin: see a codebase as nested boxes, and what changed",
+"2026-12-14"
+],
+[
+"DeepSeek-v4.1-Flash-1214",
+"2026-12-14"
+],
+[
+"bunnymarcus/nano-banana-3-api: \ud83c\udf4c\ud83d\udc49 Nano Banana 3 API \u2014 Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
+"2026-12-14"
+],
+[
+"Deterministic BitTorrent Infohashes for Open-Weight Models",
+"2026-12-14"
+],
+[
+"AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+"2026-12-14"
+],
+[
+"Small model edits can remove AI refusal behavior, but a training-based defense persists",
+"2026-12-14"
+],
+[
+"shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+"2026-12-14"
+],
+[
+"GPT-6.3 Astra is a beast at video creation and 3D modeling",
+"2026-12-14"
+],
+[
+"NVIDIA TensorRT LLM Delivers Fastest MLPerf v6.1 RL Training on NVIDIA Vera Rubin",
+"2026-12-14"
 ]
 ]
 }

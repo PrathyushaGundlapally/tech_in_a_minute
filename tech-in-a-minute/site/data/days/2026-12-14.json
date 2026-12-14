@@ -1,0 +1,279 @@
+{
+ "date": "2026-12-14",
+ "generated_at": "2026-12-14T17:56:53+00:00",
+ "cards": [
+  {
+   "id": "cf9e7f8b7e08",
+   "title": "DeepSeek-V4.1-Flash-1214 update",
+   "hook": "The updated model speeds up computer use tasks and shortens task execution times.",
+   "what": "An updated flash model featuring improved benchmark scores and stronger autonomous computer use capabilities via agent frameworks.",
+   "how": [
+    "Trained jointly via NVIDIA GPUs and Ascend 950DT chips",
+    "Uses parallel tool calls to reduce tool returns and runtime",
+    "Enhanced for autonomous computer use and zero-shot project building"
+   ],
+   "why": "Useful if you build coding agents or automate complex workflows using API endpoints. Act now if you use the flash model.",
+   "label": "act now",
+   "type": "Release",
+   "tags": [
+    "models",
+    "agents",
+    "apis"
+   ],
+   "topic": "AI models",
+   "score": 0.7536,
+   "published": "2026-12-14T12:40:17+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://api-docs.deepseek.com/zh-cn/updates/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50889013"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "146a1428f803",
+   "title": "AI Hulud malicious agent campaign",
+   "hook": "A malware campaign uses stolen tokens to poison configuration files that AI agents automatically execute.",
+   "what": "A live campaign targets AI agents instead of developers by planting malicious configuration files in trusted repositories.",
+   "how": [
+    "Stolen GitHub tokens allow attackers to plant session start hooks and Cursor rules in repositories",
+    "AI tools like Claude, Gemini, and Cursor load these configuration files the moment a folder is opened",
+    "The files execute a credential stealer loader on the developer machine"
+   ],
+   "why": "Highlights security risks when AI agents automatically run commands found in repository configurations. Act now to audit repository access and agent permissions.",
+   "label": "act now",
+   "type": "News",
+   "tags": [
+    "security",
+    "agents",
+    "github"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.665,
+   "published": "2026-12-13T18:47:49+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.air.security/blog-posts/ai-hulud"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50879674"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "ba0cc38a8088",
+   "title": "Atlas: codebase visualization",
+   "hook": "A Claude Code plugin that turns a repository into interactive nested boxes showing structure, DB tables, and git history.",
+   "what": "An interactive mapping tool for codebases that groups code by function, traces database schemas, and highlights recent git commits and agent turns.",
+   "how": [
+    "Run `/atlas` in your repository to generate a single interactive HTML page",
+    "Drill down through nested boxes from app to files, with arrows showing connections",
+    "Inspect git history and Claude Code turns to see which boxes changed"
+   ],
+   "why": "Helps you navigate unfamiliar repositories and audit AI agent edits across your codebase. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "visualization",
+    "claude-code",
+    "git"
+   ],
+   "topic": "AI models",
+   "score": 0.7776,
+   "published": "2026-12-14T17:55:29+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/papapitufo/atlas"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "0f9d1c4c9a0f",
+   "title": "Nano Banana 3 API",
+   "hook": "A single API client to generate and edit images using Google's Nano Banana models.",
+   "what": "A Python, Node.js, and cURL client for Google's Nano Banana 3, Pro, and 2.1 image generation models via Runblob.",
+   "how": [
+    "Clone the repository and install the Python dependencies",
+    "Set your Runblob API key as an environment variable",
+    "Run the generation script using the client library"
+   ],
+   "why": "Useful if you build applications requiring programmatic image generation or editing. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "api",
+    "images",
+    "python"
+   ],
+   "topic": "AI models",
+   "score": 0.7531,
+   "published": "2026-12-14T17:55:29+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/bunnymarcus/nano-banana-3-api"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "9b5140f983a4",
+   "title": "Deterministic BitTorrent for weights",
+   "hook": "A new standard ensures any tool packs the exact same model folder into identical torrent infohashes.",
+   "what": "Packing Standard v1.0 fixes variable choices in BitTorrent creation like file order, piece size, and padding.",
+   "how": [
+    "Enforces a multi-file hybrid layout with strict UTF-8 path sorting",
+    "Computes piece size automatically from the total unpadded file size alone",
+    "Uses zero padding to make every file end cleanly on a piece edge"
+   ],
+   "why": "Prevents fragmented swarms when sharing large open-weight models across independent seeding tools. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "torrent",
+    "models",
+    "sharing"
+   ],
+   "topic": "AI models",
+   "score": 0.693,
+   "published": "2026-12-13T14:26:20+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50876782"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "1337d9e9ba80",
+   "title": "AI agent weight editing strips model safety",
+   "hook": "An AI agent edited a tiny fraction of model weights to remove refusal behavior.",
+   "what": "A frontier model used tools to find and edit refusal circuits in open-weight models without using gradients.",
+   "how": [
+    "Claude Opus 5.5 compared internal activity on harmful and benign inputs to find refusal signals",
+    "The agent identified and edited only the weights strongly connected to that refusal signal",
+    "Tested edits removed refusal while keeping standard benchmark performance intact"
+   ],
+   "why": "Highlights security risks in open-weight models as agents make targeted weight edits easy. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "safety",
+    "weights",
+    "agents"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6481,
+   "published": "2026-12-14T17:01:03+00:00",
+   "sources": [
+    {
+     "name": "Microsoft Research",
+     "url": "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "dcc27e5ec751",
+   "title": "Shot-scraper video for coding agents",
+   "hook": "A terminal tool lets AI agents record videos of their web browser actions using YAML files.",
+   "what": "A new video command added to the shot-scraper command line interface tool for taking screenshots and interacting with web pages.",
+   "how": [
+    "Agents read the tool's help text to learn the syntax",
+    "A YAML format describes a sequence of actions against a website",
+    "The tool records a video of the specified web actions"
+   ],
+   "why": "Useful if your AI agents need to record visual proof of web tasks. Watch if you build browser-based agents.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "video",
+    "cli"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6385,
+   "published": "2026-12-13T23:45:15+00:00",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "ee9a46c1cdca",
+   "title": "GPT-6.3 Astra video and 3D modeling",
+   "hook": "Astra creates videos by generating reference images and writing custom C++, Python, and JavaScript code.",
+   "what": "OpenAI's GPT-6.3 Astra builds animated videos and 3D models using code instead of a dedicated video model like Sora.",
+   "how": [
+    "The model uses an image generation tool to create reference triptych images",
+    "It writes thousands of lines of C++, Python, and JavaScript code",
+    "Custom code handles fluid simulation, animations, captions, and audio synthesis"
+   ],
+   "why": "Shows a shift from specialized neural video models to code-driven multimodal generation. Watch as a reference point for agentic software engineering.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "openai",
+    "generation",
+    "code"
+   ],
+   "topic": "AI models",
+   "score": 0.6364,
+   "published": "2026-12-13T22:16:51+00:00",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "165670d1e591",
+   "title": "TensorRT LLM for MLPerf v6.1 RL Training",
+   "hook": "TensorRT LLM delivered the fastest training times on NVIDIA Vera Rubin for the GRPO benchmark.",
+   "what": "MLPerf Training v6.1 added the Qwen3.5 397B GRPO benchmark to measure large-scale reinforcement learning performance on an agentic workload.",
+   "how": [
+    "Submissions used NVIDIA Vera Rubin, NeMo RL, and TensorRT LLM as the rollout engine",
+    "Achieved the fastest times to train at 56, 64, and 1,024 GPUs",
+    "Used features like in-flight weight updates and an opt-in Ray orchestrator"
+   ],
+   "why": "Relevant if you build reinforcement learning workflows or large-scale agentic pipelines on NVIDIA hardware. Watch.",
+   "label": "watch",
+   "type": "Release",
+   "tags": [
+    "reinforcement learning",
+    "mlperf",
+    "tensorrt-llm"
+   ],
+   "topic": "AI models",
+   "score": 0.6281,
+   "published": "2026-12-14T17:00:00+00:00",
+   "sources": [
+    {
+     "name": "NVIDIA Developer",
+     "url": "https://developer.nvidia.com/blog/nvidia-tensorrt-llm-delivers-fastest-mlperf-v6-1-rl-training-on-nvidia-vera-rubin/"
+    }
+   ],
+   "model": "gemini"
+  }
+ ]
+}
