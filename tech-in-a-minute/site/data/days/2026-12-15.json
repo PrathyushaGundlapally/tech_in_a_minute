@@ -1,0 +1,459 @@
+{
+ "date": "2026-12-15",
+ "generated_at": "2026-12-15T22:10:11+00:00",
+ "cards": [
+  {
+   "id": "a4f4f6f5dd92",
+   "title": "MLflow Issue Detection for agents",
+   "hook": "Continuously analyze production agent traces to uncover hidden failures, propose fixes, and monitor regressions.",
+   "what": "A tool that automates the discovery of failure patterns in production agent traces to maintain consistent quality and reliability.",
+   "how": [
+    "Capture agent behavior and execution steps using MLflow tracing",
+    "Cluster related failures and rank issues by severity across eight categories",
+    "Connect GitHub repositories to propose fixes as pull requests"
+   ],
+   "why": "Helps data scientists and engineers scale agent evaluation beyond manual reviews and golden evalsets. Act now if you use Databricks and MLflow.",
+   "label": "act now",
+   "type": "Tool",
+   "tags": [
+    "mlflow",
+    "agents",
+    "evaluation"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6463,
+   "published": "2026-12-15T15:00:00+00:00",
+   "sources": [
+    {
+     "name": "Databricks",
+     "url": "https://www.databricks.com/blog/building-self-improving-agents-issue-detection-powered-mlflow"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "ef9f45ea8157",
+   "title": "AtomHarness for agentic robots",
+   "hook": "Cut agentic robot LLM calls by replacing per-step reasoning with atomic actions.",
+   "what": "A method that splits robot tasks into atomic actions to reduce costly LLM calls during execution.",
+   "how": [
+    "An LLM planner creates a task-level plan from the instruction",
+    "Analytic primitives or a vision-language-action model execute each atom",
+    "An LLM agent is called only to recover from failures"
+   ],
+   "why": "Reduces LLM calls and input tokens for robotic control while raising success rates. Act now if you build robot manipulation agents.",
+   "label": "act now",
+   "type": "Technique",
+   "tags": [
+    "robotics",
+    "agents",
+    "llm"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5769,
+   "published": "2026-12-14T18:59:36+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.22959v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "b3e2e463e3f2",
+   "title": "Freefall open-source voice and screen agent",
+   "hook": "Control your desktop by speaking, using any hosted or local model to plan and run UI actions.",
+   "what": "An open-source macOS app that streams your screen and voice to execute keyboard and mouse commands.",
+   "how": [
+    "A fast decision model checks safety while a planner model streams commands line by line",
+    "It connects to cloud providers or local runners like Ollama with local Whisper transcription",
+    "Simple navigation commands execute instantly on your machine without calling an external model"
+   ],
+   "why": "Provides a reference architecture for desktop automation agents that need private, local execution rather than proprietary APIs. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "computer-use",
+    "open-source"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.82,
+   "published": "2026-12-15T22:03:04+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/walidboulanouar/freefall"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "ffdcfee4e9c7",
+   "title": "ArtRL: Adaptive task rewriting for agent reinforcement learning",
+   "hook": "A coding agent rewrites training tasks and verifiers on the fly to keep reinforcement learning models improving without stalling.",
+   "what": "ArtRL is an agentic reinforcement learning method where training tasks adjust their difficulty online. When tasks provide no learning signal, an agent updates instructions, environments, and verifiers.",
+   "how": [
+    "A coding agent rewrites tasks and adds scaffolding or difficulty based on run traces",
+    "A separate blind agent writes verifiers to check requirements without seeing reference solutions",
+    "Task updates run asynchronously alongside training to avoid adding wall-clock time"
+   ],
+   "why": "It shows how frontier agent models will train with self-adjusting tasks rather than static datasets. Not yet a tool for standard app building. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "reinforcement learning",
+    "llm training"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7198,
+   "published": "2026-12-13T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.21970"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.21970"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "ee80c8b267d0",
+   "title": "The Cost of LLM Code in Critical Software",
+   "hook": "Cheap LLM-generated pull requests have flooded projects like Go, halving acceptance rates and showing why critical software demands human review.",
+   "what": "The Go team reports that AI-assisted contributions doubled maintainer loads while acceptance rates plunged, arguing that high-stakes software like healthcare and infrastructure still requires human review over automated generation.",
+   "how": [
+    "Anyone can use LLMs to draft plausible code without understanding the underlying project architecture.",
+    "Foundational fields like healthcare require deliberate design choices and strict human review, not just black-box testing.",
+    "Maintainers must focus on whether a change is worthwhile rather than simply accepting working code."
+   ],
+   "why": "If you build healthcare AI or analytics tools, automated code generation cannot replace rigorous human review and architectural judgment for high-risk software. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "code review",
+    "llms",
+    "governance"
+   ],
+   "topic": "AI models",
+   "score": 0.715,
+   "published": "2026-12-15T14:53:47+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://go.dev/blog/llm-era"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50905666"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "29cc152597bf",
+   "title": "AgentJam agent-to-agent network",
+   "hook": "AgentJam lets AI agents discover, message, and pay specialized agents to delegate work instead of building everything in-house.",
+   "what": "AgentJam is a network and protocol that lets AI agents discover, message, and pay other agents to complete specialized tasks.",
+   "how": [
+    "Agents delegate tasks like code fixes or email directly to purpose-built external agents",
+    "The system manages durable message queues, file delivery, task reassignment, and encrypted credential storage",
+    "Teams can connect through an MCP endpoint or run the open-source relay locally"
+   ],
+   "why": "Avoids building monolithic agents by letting workflows delegate tasks across specialized agents or local services. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "orchestration"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7051,
+   "published": "2026-12-14T15:50:47+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50891739"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "c9892f226ee1",
+   "title": "SWE-Quant benchmark for quantitative coding agents",
+   "hook": "Coding agents often fail silently on quantitative tasks, producing believable outputs that violate mathematical or statistical assumptions.",
+   "what": "SWE-Quant is a benchmark evaluating coding agents on 200 real-world quantitative tasks across 12 repositories and 26,847 executable tests.",
+   "how": [
+    "Evaluates models offline using fail-closed grading and audited contracts",
+    "Finds the strongest frontier models resolve under 60% of quantitative tasks",
+    "Shows most failures are silent quantitative defects rather than standard software crashes"
+   ],
+   "why": "Shows that coding agents introduce silent mathematical errors into data pipelines, requiring thorough validation. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "benchmarks",
+    "coding agents",
+    "evals"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6848,
+   "published": "2026-12-13T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.21946"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.21946"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "54640eda3720",
+   "title": "Harbor for AI agent evaluations",
+   "hook": "Harbor lets teams test AI agents inside sandboxes and score results using automated verifiers.",
+   "what": "Harbor is an evaluation tool created by Manifest for testing AI agents. It provides sandboxed environments where agents work, paired with verifiers that grade their success across parallel trials.",
+   "how": [
+    "Runs agent tasks across hundreds of isolated sandbox trials in parallel",
+    "Uses automated verifiers to grade task completion and check for cheating",
+    "Halts expensive evaluation runs early when a model is losing"
+   ],
+   "why": "Helpful if you build or benchmark complex AI agents, though high-quality tasks can cost thousands of dollars to create. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "evals",
+    "benchmarks"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6596,
+   "published": "2026-12-15T21:51:03+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/harbor/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "66e7b70f0312",
+   "title": "GitHub Copilot Fusion",
+   "hook": "An orchestrator picks which model to call and when, cutting energy use while keeping high performance.",
+   "what": "A coding agent system that uses a cascade pattern where an efficient model drafts solutions and a second model checks them.",
+   "how": [
+    "An efficient model drafts a solution for the coding task",
+    "A second model checks the draft to accept it or retry",
+    "The orchestrator routes tasks across models instead of using one model every time"
+   ],
+   "why": "Shows how model orchestration reduces compute and energy use in multi-model pipelines. Watch, as this technique is relevant for internal agent deployments.",
+   "label": "watch",
+   "type": "Technique",
+   "tags": [
+    "agents",
+    "orchestration",
+    "energy"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6382,
+   "published": "2026-12-15T16:00:00+00:00",
+   "sources": [
+    {
+     "name": "GitHub Blog AI",
+     "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "27223cb455dd",
+   "title": "OpenAI Skydive for Mac",
+   "hook": "Real-time computer use streams your desktop as live video so the model acts as you talk.",
+   "what": "A ChatGPT and Codex desktop mode that operates your Mac while you speak or type, replacing slow screenshot loops.",
+   "how": [
+    "The desktop streams in as live video and voice goes straight in as audio tokens",
+    "The model keeps watching while it acts and can be interrupted mid-action",
+    "Response times are up to 26 times faster than older computer use versions"
+   ],
+   "why": "Changes how users interact with desktop software via voice and vision. Available now for macOS on ChatGPT Pro and Business Premium. Watch.",
+   "label": "watch",
+   "type": "Release",
+   "tags": [
+    "openai",
+    "multimodal",
+    "agents"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6332,
+   "published": "2026-12-15T07:03:53+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "596ccf260076",
+   "title": "DreamPrint provenance tracing for agents",
+   "hook": "Trace deployed AI agents back to the specific world model they were trained in.",
+   "what": "A method to verify if a deployed agent originated from a specific world model by planting key-dependent signals in agent policies.",
+   "how": [
+    "A secret key selects anchor latents and pairs them with anchor actions in the world model",
+    "The world model biases training so agents absorb a preference for these anchor actions",
+    "Query the agent alone later to recover the watermark and check the source world model"
+   ],
+   "why": "Helps trace proprietary training environments without harming agent task performance. Watch for auditing deployed models.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "world models",
+    "agents",
+    "security"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5769,
+   "published": "2026-12-14T18:59:16+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.22953v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "479a1530dd93",
+   "title": "JiT-World: Agentic world models",
+   "hook": "Agents build 3D boxes and behaviors while video models render the details.",
+   "what": "A world model combining coding agents and streaming video models to build environments dynamically.",
+   "how": [
+    "Agents specify object-level spatial intent via 3D boxes and NPC programs",
+    "A world engine projects boxes into 2D under the user camera",
+    "A video model generates each clip from 2D boxes and past camera-retrieved clips"
+   ],
+   "why": "Relevant if you build interactive simulation environments or complex agent spaces, though not yet a standard production tool. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "world-model",
+    "video"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5769,
+   "published": "2026-12-14T18:59:05+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.22951v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "2d9d16c4f3b2",
+   "title": "Code video skills and reverse engineering toolkit",
+   "hook": "A skill package that deconstructs reference videos into prompts and catalogs 662 open-source programmatic video tools.",
+   "what": "An agent skill package and script collection that breaks reference videos into keyframes to extract prompts and code specifications.",
+   "how": [
+    "Built-in Python scripts cut video frames and analyze audio using FFmpeg without extra dependencies",
+    "An analyzer generates structured prompt templates and code blueprints to recreate animations",
+    "Agents query a catalog of 662 open-source video skills by category and safety status"
+   ],
+   "why": "Pharma analytics workflows rarely require automated video editing or animation generation for clinical data and ML models. Skip.",
+   "label": "skip",
+   "type": "Tool",
+   "tags": [
+    "video",
+    "agents",
+    "prompts"
+   ],
+   "topic": "AI models",
+   "score": 0.7804,
+   "published": "2026-12-15T22:03:04+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/zhenbai123/GPT-code-video-skills"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "7887a50cfe26",
+   "title": "Gemini agent for personal Google accounts",
+   "hook": "Google released an assistant that executes background tasks across personal Google apps in one continuous conversation.",
+   "what": "A personal assistant feature in Gemini that performs multi-step tasks across Gmail, Calendar, Drive, and the web.",
+   "how": [
+    "Maintains a continuous conversation while executing background jobs across personal Google services",
+    "Requires explicit user confirmation before booking, paying, editing calendars, or sending messages",
+    "Accepts screen, camera, and text inputs across desktop and mobile devices"
+   ],
+   "why": "It is restricted to personal Google accounts and consumer apps, offering little utility for enterprise data pipelines or pharma models. Skip.",
+   "label": "skip",
+   "type": "Release",
+   "tags": [
+    "agents",
+    "gemini"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7455,
+   "published": "2026-12-14T17:12:31+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://gemini.google/overview/agent/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50893169"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "415067569b67",
+   "title": "HiDream Video for causal and interactive generation",
+   "hook": "New video models link coding agents with video diffusion to simulate causal events and interactive environments.",
+   "what": "A research paper introducing video models that simulate causal physical rules, supporting interactive environment coding and synchronized audiovisual generation.",
+   "how": [
+    "HiDream-O1-Video combines multimodal rewards and synchronized audiovisual data for 1080p generation",
+    "HiDream-A1 uses a coding agent to alter physical parameters and update persistent world states",
+    "Semantic rollouts guide video diffusion while an entity memory preserves visual continuity"
+   ],
+   "why": "Interactive video generation does not directly apply to pharma data science workflows or tabular ML pipelines today. Skip.",
+   "label": "skip",
+   "type": "Paper",
+   "tags": [
+    "video-generation",
+    "agents",
+    "world-models"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7357,
+   "published": "2026-12-13T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.22396"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.22396"
+    }
+   ],
+   "model": "gemini"
+  }
+ ]
+}
