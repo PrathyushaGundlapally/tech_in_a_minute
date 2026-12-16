@@ -241,7 +241,25 @@
 "https://latent.space/p/ainews-template-substack-style-6ccd999f58f86e89": "2026-12-15",
 "https://arxiv.org/abs/2612.22959": "2026-12-15",
 "https://arxiv.org/abs/2612.22953": "2026-12-15",
-"https://arxiv.org/abs/2612.22951": "2026-12-15"
+"https://arxiv.org/abs/2612.22951": "2026-12-15",
+"https://github.com/future-agi/omega": "2026-12-16",
+"https://github.com/Jaksenc/icon-design": "2026-12-16",
+"https://arxiv.org/abs/2612.25075": "2026-12-16",
+"https://github.com/weightspacelabs/theta": "2026-12-16",
+"https://arxiv.org/abs/2612.24800": "2026-12-16",
+"https://twitter.com/ArtificialAnlys/status/2133008110524805444": "2026-12-16",
+"https://openintelligence.foundation/protect-open-models": "2026-12-16",
+"https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2": "2026-12-16",
+"https://arxiv.org/abs/2612.24780": "2026-12-16",
+"https://arxiv.org/abs/2612.24625": "2026-12-16",
+"https://arxiv.org/abs/2612.24280": "2026-12-16",
+"https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123": "2026-12-16",
+"https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent": "2026-12-16",
+"https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites": "2026-12-16",
+"https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox": "2026-12-16",
+"https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents": "2026-12-16",
+"https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research": "2026-12-16",
+"https://arxiv.org/abs/2612.25148": "2026-12-16"
 },
 "titles": [
 [
@@ -1207,6 +1225,66 @@
 [
 "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
 "2026-12-15"
+],
+[
+"future-agi/omega: Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)",
+"2026-12-16"
+],
+[
+"Jaksenc/icon-design: One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
+"2026-12-16"
+],
+[
+"Theta: A Foundation Model of Neural Networks",
+"2026-12-16"
+],
+[
+"Sage Evolve: A Self-Evolving Framework Driven by Blackbox Dynamic Observation",
+"2026-12-16"
+],
+[
+"New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+"2026-12-16"
+],
+[
+"We call upon Congress to protect open source and open-weight A.I.",
+"2026-12-16"
+],
+[
+"Gemini Decision 2",
+"2026-12-16"
+],
+[
+"Unlimited SVG Works: Trace On - Projection of Visual Worlds into SVG-Anything",
+"2026-12-16"
+],
+[
+"CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
+"2026-12-16"
+],
+[
+"More Agents, More Echo: Why LLM Multi-Agent Systems Overlook What Only One Agent Knows",
+"2026-12-16"
+],
+[
+"[AINews] GPT-6.3 Unshreds Paper and Shreds Minds",
+"2026-12-16"
+],
+[
+"Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+"2026-12-16"
+],
+[
+"NVIDIA Nemotron 3.5 Decision Brings Fast, Accurate Decisions to AI Agents",
+"2026-12-16"
+],
+[
+"How Gemini 4 is helping scientists accelerate their research",
+"2026-12-16"
+],
+[
+"ReSight: Agentic Tracking for Referring Video Object Segmentation",
+"2026-12-16"
 ]
 ]
 }

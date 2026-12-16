@@ -1,0 +1,492 @@
+{
+ "date": "2026-12-16",
+ "generated_at": "2026-12-16T14:07:32+00:00",
+ "cards": [
+  {
+   "id": "bd7de6220064",
+   "title": "Icon Design agent skill",
+   "hook": "One skill for Claude Code, Codex, and Cursor to match, fix, or draw app icons.",
+   "what": "An open skill that lets coding agents interact with vector icons, matching existing sets or drawing clean custom SVGs.",
+   "how": [
+    "Inspects your app's icon package and neighbor SVGs before drawing",
+    "Applies clean geometric stroke defaults when starting fresh",
+    "Verifies SVGs visually on light and dark backgrounds"
+   ],
+   "why": "Speeds up UI adjustments in your apps if you use AI coding assistants. Act now if you use Claude Code, Codex, or Cursor.",
+   "label": "act now",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "design-systems",
+    "svg"
+   ],
+   "topic": "AI models",
+   "score": 0.7795,
+   "published": "2026-12-16T13:42:12+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/Jaksenc/icon-design"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "8bdfbfb95bdb",
+   "title": "DeepSeek V4.1 Flash 1214",
+   "hook": "This open weights model hits top coding agent performance at a much lower cost.",
+   "what": "A new open weights model that gains 12 points on the Artificial Analysis Coding Agent Index, tying the top open weights spot.",
+   "how": [
+    "Scores 49 on the Coding Agent Index, matching Kimi K3.1 Pro",
+    "Costs $0.43 per task with high token usage mostly from cache",
+    "Reaches 54 percent on Terminal-Bench 4.1"
+   ],
+   "why": "Offers top-tier coding agent performance at a fraction of the cost of competitors like Kimi K3.1 Pro. Act now if evaluating open weights models for coding agents.",
+   "label": "act now",
+   "type": "Release",
+   "tags": [
+    "models",
+    "agents",
+    "open-weights"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7434,
+   "published": "2026-12-16T09:15:56+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://twitter.com/ArtificialAnlys/status/2133008110524805444"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50916885"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "e04ac360ed23",
+   "title": "Gemini Decision 2",
+   "hook": "Gemini Decision 2 scores multimodal inputs against questions in one step, returning probabilities without generating text or charging output fees.",
+   "what": "Gemini Decision 2 is a decision model supporting text, images, audio, video, and PDFs up to 256K context. It has 120 to 170 millisecond latency at ten cents per million input tokens.",
+   "how": [
+    "Takes raw inputs and fixed questions to output probability scores for options in one pass",
+    "Evaluates hundreds of yes-no, multiple-choice, or rubric questions in parallel without writing text",
+    "Routes queries, reranks documents, and scores audio or video directly without extra speech-to-text steps"
+   ],
+   "why": "Use it for fast, cheap compliance checks, document reranking, and agent tool routing across long PDFs and media without generation overhead. Act now if you build agents.",
+   "label": "act now",
+   "type": "Release",
+   "tags": [
+    "agents",
+    "multimodal",
+    "models"
+   ],
+   "topic": "AI models",
+   "score": 0.7215,
+   "published": "2026-12-15T22:07:20+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50911482"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "5bd7598fafbd",
+   "title": "NVIDIA Nemotron 3.5 Decision",
+   "hook": "A specialized 8B model that makes fast, accurate choices for AI agents instead of generating text.",
+   "what": "An open model designed to handle bounded choices like security checks, tool routing, or relevance scoring by returning probabilities for defined options.",
+   "how": [
+    "Provide a state, a question, and a list of options",
+    "The model returns probabilities for each option without generating text",
+    "Use fast mode for multiple questions or accurate mode for complex inputs"
+   ],
+   "why": "Reduces latency and cost for agentic workflows by replacing large language models for routine judgment calls. Act now if building agents.",
+   "label": "act now",
+   "type": "Release",
+   "tags": [
+    "agents",
+    "inference",
+    "efficiency"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5936,
+   "published": "2026-12-15T16:00:00+00:00",
+   "sources": [
+    {
+     "name": "NVIDIA Developer",
+     "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "d8ce408c4034",
+   "title": "Omega agent framework",
+   "hook": "An open-source TypeScript framework for long-running, self-improving autonomous agent teams that survive crashes.",
+   "what": "A tool for building ever-running AI agent teams that plan, handle live events, use shared memory, and run across hours or days.",
+   "how": [
+    "Define agents, tools, and teams using TypeScript",
+    "Connect to a unified stack with native memory stores and virtual MCP routing",
+    "Call served agents from Python using an optional client library"
+   ],
+   "why": "Relevant if your team builds persistent multi-agent workflows instead of single request-response calls. Watch if your stack is strictly Python.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "typescript",
+    "python"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7853,
+   "published": "2026-12-16T13:42:12+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/future-agi/omega"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "39bc0dac01cb",
+   "title": "Theta: A foundation model of neural networks",
+   "hook": "Theta is a foundation model that learns directly from neural network weights instead of text or images.",
+   "what": "A family of transformer autoencoders that encode and decode neural network weights to map them into a smooth, differentiable latent space.",
+   "how": [
+    "Pretrained without labels on 170 billion weight tokens from open-weight models",
+    "Compresses arbitrary network weights two times into a latent space",
+    "Decodes latents back into functional weights with out-of-the-box embedding and optimization"
+   ],
+   "why": "Offers new ways to analyze or optimize machine learning models directly via their weights, but it remains a research paper for now. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "weights",
+    "transformers",
+    "autoencoders"
+   ],
+   "topic": "AI models",
+   "score": 0.7772,
+   "published": "2026-12-15T18:37:40+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.25075v1"
+    },
+    {
+     "name": "GitHub",
+     "url": "https://github.com/weightspacelabs/theta"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "d9c8ba3a97e1",
+   "title": "Sage Evolve 1.0",
+   "hook": "An open-source framework pairs model optimization with dynamic evaluation to prevent overfitting and benchmark saturation.",
+   "what": "A dual-loop framework for self-evolving post-training that uses blackbox dynamic observation instead of static tests to steer training priorities.",
+   "how": [
+    "Sage Atlas evaluation evolves independently using dynamic item banks and black-box isolation",
+    "Execution turns diagnostics into updates via experiment-tree memory and cross-round skill distillation",
+    "Tested on a 35B mixture-of-experts model which achieved 97.8 on RULER 128K"
+   ],
+   "why": "Relevant if you train or post-train custom large language models and struggle with static benchmark saturation. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "post-training",
+    "evaluation",
+    "open-source"
+   ],
+   "topic": "LLM evaluation",
+   "score": 0.7619,
+   "published": "2026-12-14T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.24800"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.24800"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.24800v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "99279744a8b4",
+   "title": "Petition to protect open-weight AI models",
+   "hook": "An open letter to Congress urges rejecting the TRACE Act and protecting access to open-weight AI models.",
+   "what": "A public petition asks US Congress to protect open-source AI and reject legislation requiring personal identity tracking to download foreign AI models.",
+   "how": [
+    "The proposed TRACE Act requires platforms to log user identities when downloading foreign AI models",
+    "Signatories contend AI parameters encode knowledge protected under First Amendment free speech precedents",
+    "The letter urges Congress to preserve the freedom to study, modify, and run open models"
+   ],
+   "why": "If passed, bills like the TRACE Act could require identity registration before downloading foreign open-weight models for your agents or workflows. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "policy",
+    "open source"
+   ],
+   "topic": "AI models",
+   "score": 0.7401,
+   "published": "2026-12-16T00:36:57+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://openintelligence.foundation/protect-open-models/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50913048"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "62cf09eef4ed",
+   "title": "Unlimited SVG converts images into structured vector graphics",
+   "hook": "Unlimited SVG is a 3B parameter model that turns complex visual scenes into structured, layered SVG vector graphics.",
+   "what": "Unlimited SVG is a 3B Mixture-of-Experts model with 0.5B active parameters that translates images into structured SVG representations using visual perception and logic.",
+   "how": [
+    "Uses fine-grained visual perception to capture shapes, colors, text, and lines in scenes",
+    "Organizes elements into interpretable graphical primitives and compositional layers",
+    "Employs rendering verification, positive-negative feedback learning, and reinforcement learning"
+   ],
+   "why": "Demonstrates strong visual-to-SVG generation in a compact model with 0.5B active parameters, outperforming Claude Opus 5.5 on visual benchmarks. Watch if your vision pipelines need structured vector outputs.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "svg",
+    "moe",
+    "vision"
+   ],
+   "topic": "AI models",
+   "score": 0.7187,
+   "published": "2026-12-14T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.24780"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.24780"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.24780v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "615756968605",
+   "title": "CertMem reliable long-term memory for LLM agents",
+   "hook": "CertMem stops LLM agents from giving confident, incorrect answers when remembered facts conflict or depend on outdated information.",
+   "what": "CertMem is a long-term agent memory system using database theory to return answers only if they remain true across every valid resolution of conflicting or changed facts.",
+   "how": [
+    "It stores extracted session facts under key constraints, dependency rules, and partial priority orderings",
+    "It outputs a value only if it holds in every preferred repair of the memory",
+    "It reports that an answer is undetermined and explains why when conflicts remain unresolved"
+   ],
+   "why": "If you build long-term agents, this method cuts wrong answers from conflicting data and reads fewer tokens per question. Code is public. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "memory",
+    "llms"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7187,
+   "published": "2026-12-14T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.24625"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.24625"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.24625v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "b3831b7b9a8d",
+   "title": "Fixing the echo trap in multi-agent LLM systems",
+   "hook": "Adding LLM agents can lower accuracy because shared facts get repeated while unique facts get ignored.",
+   "what": "A paper identifying why multi-agent systems favor repeated facts over unique ones, and a back-channel method that prevents redundant messages.",
+   "how": [
+    "Agents broadcast 8-byte fingerprints of their facts so holdings are visible",
+    "Agents relay only the facts that some recipient currently lacks",
+    "The approach needs no training and plugs into textual or latent protocols"
+   ],
+   "why": "If you build agents or orchestrator-worker pipelines, unhandled redundancy degrades scaling. This method boosts accuracy using fewer tokens. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "multi-agent",
+    "llm"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6787,
+   "published": "2026-12-14T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.24280"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.24280"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "532c9cd43711",
+   "title": "Google Gemini Decision 2",
+   "hook": "A single-pass decision model that routes, grades, and ranks inputs without text generation.",
+   "what": "Google's second-generation model supports native text, image, audio, video, and PDF inputs across a 256K context window for fast routing.",
+   "how": [
+    "Input tokens cost $0.10 per million with zero cost for output tokens",
+    "Achieves 123 ms latency, making it roughly 2.8x faster than comparable models",
+    "Scores 79 on the Artificial Analysis Decision Index v2.1, tying for first place"
+   ],
+   "why": "Provides a fast, low-cost option for routing and grading tasks in your data pipelines without generating text. Watch.",
+   "label": "watch",
+   "type": "Release",
+   "tags": [
+    "decision",
+    "models",
+    "routing"
+   ],
+   "topic": "AI models",
+   "score": 0.6437,
+   "published": "2026-12-16T05:10:37+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/ainews-template-substack-style-bd107cc9b44bc123/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "4ff0dc14799f",
+   "title": "Fly Sprites for agent sandboxing",
+   "hook": "Run untrusted code safely in your AI agents using Fly Sprites 2.0 sandboxing.",
+   "what": "A new plugin, datasette-agent-sandbox-sprites, provides a secure environment for agents to execute code that goes beyond standard SQL queries.",
+   "how": [
+    "Install the datasette-agent-sandbox-sprites plugin for Datasette Agent",
+    "Use the underlying datasette-agent-sandbox abstraction to execute code",
+    "Run data imports and cleanup tasks inside the isolated sandbox"
+   ],
+   "why": "This allows agents to perform complex data manipulation safely. If you build agents that need to run arbitrary code on your data, watch this development. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "sandboxing",
+    "agents",
+    "datasette"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6434,
+   "published": "2026-12-15T22:50:58+00:00",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/"
+    },
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/"
+    },
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "175c6ba53705",
+   "title": "Gemini 4 and Google Antigravity",
+   "hook": "New agentic workflows in Google Antigravity use Gemini 4 to automate complex scientific research tasks.",
+   "what": "Google Antigravity is an AI agent platform that uses Gemini 4 to assist with quantum physics proofs, protein structure prediction, and scientific software simulation.",
+   "how": [
+    "Agents write analysis scripts and run simulations to automate coding tasks",
+    "Gemini 4 orchestrates AlphaFold 3 to improve protein structure prediction accuracy",
+    "The system supports formal verification of mathematical proofs using Lean 4"
+   ],
+   "why": "These agents can reduce simulation times from weeks to days. If you work in drug discovery or protein engineering, watch this platform for potential workflow integration. Watch.",
+   "label": "watch",
+   "type": "Release",
+   "tags": [
+    "agents",
+    "genai",
+    "science"
+   ],
+   "topic": "AI models",
+   "score": 0.5902,
+   "published": "2026-12-15T17:53:30+00:00",
+   "sources": [
+    {
+     "name": "Google DeepMind",
+     "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "982a80a3a6d7",
+   "title": "ReSight: Agentic video object tracking",
+   "hook": "An agentic framework that allows a model to reconsider its target tracking decisions as a video unfolds.",
+   "what": "A training-free framework for referring video object segmentation that uses a multimodal large language model to look, track, and reconsider object identity.",
+   "how": [
+    "The agent uses visual inspection and point-based mask editing to follow targets",
+    "It maintains an editable written memory of observations, uncertainty, and future plans",
+    "The agent can review masks and reconsider target choices during inference"
+   ],
+   "why": "This approach improves tracking accuracy by allowing mid-video corrections rather than relying on initial selections. Useful for complex video analysis tasks. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "computer-vision",
+    "agents",
+    "video-segmentation"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5877,
+   "published": "2026-12-15T18:59:39+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.25148v1"
+    }
+   ],
+   "model": "gemini"
+  }
+ ]
+}
