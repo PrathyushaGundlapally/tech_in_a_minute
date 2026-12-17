@@ -1,0 +1,477 @@
+{
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T08:50:47+00:00",
+ "cards": [
+  {
+   "id": "057414f2b5dc",
+   "title": "Gemini Live 1 and Duplex 1",
+   "hook": "Real-time audio and video conversation models that can see, listen, and talk at once.",
+   "what": "Two new models from Google DeepMind for real-time audio-visual dialogue, featuring full-duplex support and low latency.",
+   "how": [
+    "Gemini Live 1 powers production-grade voice agents at global scale across 70 plus languages",
+    "Gemini Live Duplex 1 enables full-duplex conversations where you can talk, listen, and show video simultaneously",
+    "Both models support implicit context caching with a 95 percent discount on cached input tokens"
+   ],
+   "why": "Low-cost token caching and multi-step tool calls help build efficient voice agents. Act now if you are developing interactive voice applications.",
+   "label": "act now",
+   "type": "Release",
+   "tags": [
+    "audio",
+    "multimodal",
+    "agents"
+   ],
+   "topic": "AI models",
+   "score": 0.8607,
+   "published": "2026-12-16T20:03:38+00:00",
+   "sources": [
+    {
+     "name": "Google DeepMind",
+     "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/"
+    },
+    {
+     "name": "Hacker News",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50925298"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "ae943c8f3d36",
+   "title": "AI output fatigue",
+   "hook": "Receiving walls of unread LLM text is burying colleagues and creating review work.",
+   "what": "A common workplace frustration where team members flood communications with unedited large language model outputs.",
+   "how": [
+    "People prompt an AI to generate multiple pages of text",
+    "They forward the output to colleagues for verification or action",
+    "Recipients are left to review unvetted text and handle assigned work"
+   ],
+   "why": "Reminds us that dumping raw GenAI output onto teammates creates friction instead of value. Act now to keep your team communications concise.",
+   "label": "act now",
+   "type": "News",
+   "tags": [
+    "llm",
+    "communication",
+    "productivity"
+   ],
+   "topic": "AI models",
+   "score": 0.8024,
+   "published": "2026-12-16T23:28:40+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50927814"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "161021f55146",
+   "title": "DeepSeek V4.1 Flash 1214",
+   "hook": "A new coding model ties for fourth place on a benchmark while costing far less per task.",
+   "what": "DeepSeek V4.1 Flash 1214 solved 87.6 percent of tasks on the Requesty Coding Benchmark, matching models like Claude Sonnet 5.5 and GPT-6 Astra.",
+   "how": [
+    "Solved 113 of 129 tasks at a cost of $0.13 per solved task",
+    "Gained the most on difficult multi-file tasks by needing fewer turns",
+    "Wrote faster outputs and ran more commands per task than previous versions"
+   ],
+   "why": "Offers top-tier coding performance at a fraction of the cost of competing models, which changes the economics of running coding agents. Act now.",
+   "label": "act now",
+   "type": "Release",
+   "tags": [
+    "coding",
+    "benchmarks",
+    "models"
+   ],
+   "topic": "AI models",
+   "score": 0.7534,
+   "published": "2026-12-16T16:53:55+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50922254"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "43c0f01b1d2e",
+   "title": "GitHub Copilot Evals",
+   "hook": "Use evals to test if your Copilot skills actually get every part of the job right.",
+   "what": "A way to create, run, and review evaluations for recurring tasks handled by GitHub Copilot skills.",
+   "how": [
+    "Define your task and success criteria by chatting with Copilot or using the Evals Canvas",
+    "Run the eval to test your skill against different inputs and models",
+    "Review results and use Copilot to help fix what needs improving"
+   ],
+   "why": "Helps you ensure your custom skills and agents produce reliable results before using them in workflows. Act now if you use Copilot skills.",
+   "label": "act now",
+   "type": "Tool",
+   "tags": [
+    "evals",
+    "copilot",
+    "testing"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6228,
+   "published": "2026-12-16T17:31:44+00:00",
+   "sources": [
+    {
+     "name": "GitHub Blog AI",
+     "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "4cbfc2232364",
+   "title": "Secure OCI-packaged agent skills",
+   "hook": "Deploy signed agent skills using standard container registries instead of direct public downloads.",
+   "what": "A method to distribute verified AI agent skills and plugins as signed Open Container Initiative packages.",
+   "how": [
+    "Skills are bundled with signatures, plugin cards, and benchmark reports",
+    "Artifacts are stored as versioned OCI packages in the NGC Catalog",
+    "Enterprises pull approved packages into internal registries for coding agents"
+   ],
+   "why": "Brings traditional container security and provenance tracking to GenAI agent components. Act now if you manage agent infrastructure in regulated settings.",
+   "label": "act now",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "security",
+    "deployment"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.602,
+   "published": "2026-12-16T17:00:00+00:00",
+   "sources": [
+    {
+     "name": "NVIDIA Developer",
+     "url": "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "915efc087e47",
+   "title": "Baku headless Blender for agents",
+   "hook": "An agent-first headless Blender uses a warm daemon, CLI, and MCP with JavaScript instead of Python.",
+   "what": "A tool that lets AI agents write Psychoscript (JavaScript for Blender) inside a confined, headless Blender environment with rollback and snapshots.",
+   "how": [
+    "Install Baku via the provided shell or PowerShell script",
+    "Add the Baku skill and connect it via CLI or MCP",
+    "Run sessions to edit scenes, execute scripts, and render frames"
+   ],
+   "why": "Relevant if your GenAI apps need to generate 3D graphics or animations via agents. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "mcp",
+    "blender"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7811,
+   "published": "2026-12-17T08:47:36+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/anomalyco/baku"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "4939c6a75753",
+   "title": "AuraWorld agent harness",
+   "hook": "An agent builds a code world and continually retrains a renderer to match its design.",
+   "what": "AuraWorld is an agent harness for self-evolving code world models that improves video diffusion models rendering code-defined worlds.",
+   "how": [
+    "Agents build an executable world from a single reference image with validated proxies",
+    "The renderer generates proxy-video pairs that agents review and repair iteratively",
+    "A lightweight world-specific adapter is trained over rounds to improve realism"
+   ],
+   "why": "Relevant if you build code-driven world models or generative video agents needing improved control fidelity. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "diffusion",
+    "world-models"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7532,
+   "published": "2026-12-15T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.26709"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.26709"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.26709v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "2b8c32762ad3",
+   "title": "VideoFoundry video data engine",
+   "hook": "An automated engine that collects and annotates videos to train video large language models.",
+   "what": "VideoFoundry is a self-evolving agentic data engine that automates video collection and annotation with minimal human intervention to build domain-relevant training data.",
+   "how": [
+    "A video collector retrieves YouTube videos using benchmark descriptions and verifier feedback",
+    "A video annotator generates annotations and refines policies using model performance assessments",
+    "It optimizes data for diverse domains including medical applications"
+   ],
+   "why": "Relevant if you build multimodal models for medical video analysis or robotics, cutting annotation costs and time. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "videollm",
+    "data-engine",
+    "agents"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7331,
+   "published": "2026-12-15T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.26190"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.26190"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "6d1aade10c4e",
+   "title": "Gemini Titanium",
+   "hook": "A frontier cybersecurity model built for automated defense, vulnerability discovery, and security testing workflows.",
+   "what": "A specialized cybersecurity model designed to handle complex security testing, find hidden bugs, and accelerate threat investigations.",
+   "how": [
+    "Discovered numerous previously unknown vulnerabilities in large codebases",
+    "Powered AI penetration testers to find complex multi-step cloud bypasses",
+    "Achieved high accuracy on simulated root-cause analysis and customer alert benchmarks"
+   ],
+   "why": "Relevant if you work on enterprise security or automated vulnerability patching. Access requires strict vetting through the Fairwind Beacon tier. Watch.",
+   "label": "watch",
+   "type": "Release",
+   "tags": [
+    "cybersecurity",
+    "models",
+    "vulnerabilities"
+   ],
+   "topic": "AI models",
+   "score": 0.7306,
+   "published": "2026-12-16T16:03:28+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50921547"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "a2a1fb96aed9",
+   "title": "Toy Challenge: visual agents struggle with basic actions",
+   "hook": "Frontier AI agents easily handle math and coding, yet fail at simple physical actions from early childhood play.",
+   "what": "A new benchmark evaluates visual agents on basic physical interactions using 107 interactive tasks based on children's toys.",
+   "how": [
+    "Separates perception and control from active exploration and rule induction",
+    "Tests 10 frontier models under pure visual feedback with zero text hints",
+    "Shows model performance collapses when active discovery is required"
+   ],
+   "why": "Highlights that closing the perception-action loop remains a central bottleneck for your visual agents and embodied apps. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "vision",
+    "evaluation"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7199,
+   "published": "2026-12-15T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.26079"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.26079"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "4473b5ef98e6",
+   "title": "StreamDuo for streaming video",
+   "hook": "A new framework fixes the conflict between remembering past video history and perceiving the present.",
+   "what": "StreamDuo is an on-policy self-distillation framework for streaming video understanding in multimodal large language models.",
+   "how": [
+    "A History teacher uses compact semantic captions for explicit past recall",
+    "A Realtime teacher uses recent frames for focused present perception",
+    "Evidence-based routing distills their specialized guidance into a unified student"
+   ],
+   "why": "Improves video understanding under a fixed memory budget by harmonizing past and present. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "video",
+    "multimodal",
+    "mllm"
+   ],
+   "topic": "Data engineering",
+   "score": 0.7196,
+   "published": "2026-12-15T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.26075"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.26075"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "dc5b507735c8",
+   "title": "Gemini Titanium",
+   "hook": "Google launched a dedicated cybersecurity model developed with Wiz to find software vulnerabilities and test defenses.",
+   "what": "A specialized frontier cybersecurity model trained to analyze malware, investigate incidents, find vulnerabilities, and propose patches.",
+   "how": [
+    "Finds unknown software bugs and assesses whether they are exploitable",
+    "Performs authorized penetration tests and proposes working code patches",
+    "Analyzes compiled programs through reverse engineering without source code"
+   ],
+   "why": "Relevant if you build secure AI systems or do security testing. Access is restricted to vetted operators via a strict tier. Watch.",
+   "label": "watch",
+   "type": "Release",
+   "tags": [
+    "security",
+    "cybersecurity",
+    "models"
+   ],
+   "topic": "AI models",
+   "score": 0.6599,
+   "published": "2026-12-17T08:45:17+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/ainews-gemini-titanium-frontier-blue-red-team-cybersecurity/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "be067985b050",
+   "title": "PathMark watermarking",
+   "hook": "A new multi-bit watermarking method for LLMs that survives text editing and paraphrasing.",
+   "what": "PathMark uses structured encoding and two-stage list decoding to trace the source of large language model outputs without ruining text quality.",
+   "how": [
+    "Maps overlapping message bits to paths for cross-bit signal sharing",
+    "Shortlists candidate messages without exhaustive search",
+    "Reranks candidates using a pair-level objective to limit editing noise"
+   ],
+   "why": "Improves complete message recovery after paraphrasing by 37.20 percentage points over baselines while preserving the model sequence distribution. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "watermarking",
+    "llm",
+    "security"
+   ],
+   "topic": "AI models",
+   "score": 0.594,
+   "published": "2026-12-16T18:20:58+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.27116v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "f231beb380ed",
+   "title": "ThinkMorph-MiHa model",
+   "hook": "A single multimodal model that combines generating its own images with calling external programs for visual reasoning.",
+   "what": "A model that learns visual imagination and visual tool use, alongside text reasoning and direct answering, using the same questions for every route.",
+   "how": [
+    "Every route is demonstrated on the same questions so choice is not tied to datasets",
+    "A small share of training trajectories switch to the other visual route when the first fails",
+    "Reinforcement learning shifts route use and strengthens favored routes"
+   ],
+   "why": "Demonstrates how combining image generation and tool use improves visual reasoning tasks like navigation. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "multimodal",
+    "reasoning",
+    "tools"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.594,
+   "published": "2026-12-16T18:20:35+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.27115v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "c6b99b7f34b2",
+   "title": "Nano Banana 3 Pixel Character Craft V2",
+   "hook": "An open-source agent skill generates clean pixel art character sprites and auto-mirrors them into game-ready sheets.",
+   "what": "A Python toolkit for creating true-pixel 2D game character sprites using Nano Banana 3. It features studio style starters, camera perspectives, and auto-mirroring.",
+   "how": [
+    "Pick a bundled studio style starter and restyle it into your character in Nano Banana 3",
+    "Stamp the design onto CC0 bone mannequins for action cycles",
+    "Extract and auto-mirror into a sprite sheet for game engines like Godot or Unity"
+   ],
+   "why": "Irrelevant for pharma data science or AI engineering pipelines unless you build indie games on the side. Skip.",
+   "label": "skip",
+   "type": "Tool",
+   "tags": [
+    "gamedev",
+    "pixel-art",
+    "python"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7822,
+   "published": "2026-12-17T08:47:36+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/cayden970207/nb3-pixel-character-craft"
+    }
+   ],
+   "model": "gemini"
+  }
+ ]
+}
