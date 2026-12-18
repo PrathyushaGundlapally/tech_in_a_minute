@@ -275,7 +275,24 @@
 "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective": "2026-12-17",
 "https://developer.nvidia.com/blog/making-agentic-artifact-distribution-more-secure-with-verifiable-oci-packaged-skills": "2026-12-17",
 "https://arxiv.org/abs/2612.27116": "2026-12-17",
-"https://arxiv.org/abs/2612.27115": "2026-12-17"
+"https://arxiv.org/abs/2612.27115": "2026-12-17",
+"https://mistral.ai/news/mistral-5": "2026-12-18",
+"https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7": "2026-12-18",
+"https://docs.mistral.ai/models/mistral-5-flash": "2026-12-18",
+"https://github.com/nexu-io/opentv": "2026-12-18",
+"https://github.com/O2eg/prompt-and-agent-engineering": "2026-12-18",
+"https://arxiv.org/abs/2612.29005": "2026-12-18",
+"https://arxiv.org/abs/2612.29238": "2026-12-18",
+"https://anthropic.com/conjectures": "2026-12-18",
+"https://arxiv.org/abs/2612.27404": "2026-12-18",
+"https://canarics.com/blog/google-suspended-our-gcp-project": "2026-12-18",
+"https://arxiv.org/abs/2612.29142": "2026-12-18",
+"https://simonwillison.net/2026/Dec/18/llm-openai-via-codex": "2026-12-18",
+"https://latent.space/p/ainews-claude-conjectures": "2026-12-18",
+"https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day": "2026-12-18",
+"https://latent.space/p/top-5-ai-dev-trends-2026": "2026-12-18",
+"https://arxiv.org/abs/2612.29424": "2026-12-18",
+"https://arxiv.org/abs/2612.29395": "2026-12-18"
 },
 "titles": [
 [
@@ -1361,6 +1378,66 @@
 [
 "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
 "2026-12-17"
+],
+[
+"Mistral 5 Nano and Flash",
+"2026-12-18"
+],
+[
+"nexu-io/opentv: \ud83c\udfac Open-source Higgsfield & LibTV alternative \u2014 200+ viral short drama & motion comic templates with 1-click remixable workflows. \ud83e\udd16 Built for 20+ coding agents (Claude Code, Codex, Deep",
+"2026-12-18"
+],
+[
+"O2eg/prompt-and-agent-engineering: A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructio",
+"2026-12-18"
+],
+[
+"Agentic Behavioral Perception with SubtleLens: Evolving Harnesses for Nonverbal Shifts in Dyadic Interaction",
+"2026-12-18"
+],
+[
+"WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+"2026-12-18"
+],
+[
+"Claude Conjectures",
+"2026-12-18"
+],
+[
+"COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+"2026-12-18"
+],
+[
+"Google suspended our whole GCP project on a suspected Gemini terms violation",
+"2026-12-18"
+],
+[
+"EMCoP: Efficient Multi-Task Cooperative Perception",
+"2026-12-18"
+],
+[
+"llm-openai-via-codex 0.1a1",
+"2026-12-18"
+],
+[
+"[AINews] Claude Conjectures \u2014 up to $100M to test hypotheses from 2.3 million AI-generated leads",
+"2026-12-18"
+],
+[
+"How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+"2026-12-18"
+],
+[
+"Top 5 AI Software Development Trends of 2026",
+"2026-12-18"
+],
+[
+"FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+"2026-12-18"
+],
+[
+"Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
+"2026-12-18"
 ]
 ]
 }

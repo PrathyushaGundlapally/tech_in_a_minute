@@ -1,0 +1,484 @@
+{
+ "date": "2026-12-18",
+ "generated_at": "2026-12-18T08:44:43+00:00",
+ "cards": [
+  {
+   "id": "2dbbe39fefdc",
+   "title": "Prompt and agent engineering guide",
+   "hook": "A practical textbook shows how engineering teams can build apps with coding agents and evaluate prompts.",
+   "what": "A guide and reference covering prompt engineering, agentic development, specs, code reviews, and evaluation techniques in Python.",
+   "how": [
+    "Use a library of sixteen reusable agent skills like test audits and project onboarding",
+    "Write single-page specs connecting requirements to observable outcomes",
+    "Run independent agent reviews to catch architectural issues and missing tests"
+   ],
+   "why": "Provides structured patterns for building and reviewing agentic applications. Act now if you write code with AI assistants.",
+   "label": "act now",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "prompt-engineering",
+    "llm-evaluation"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7815,
+   "published": "2026-12-18T08:41:39+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/O2eg/prompt-and-agent-engineering"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "329aa057841b",
+   "title": "Mistral 5 Nano and Flash",
+   "hook": "Mistral released two efficient open-weight models that cut inference costs while matching frontier benchmark performance.",
+   "what": "Mistral 5 Nano and Flash are preview open-weight models built with NVIDIA, using sparse active parameters to lower compute costs.",
+   "how": [
+    "Nano uses 7B active parameters from 95B total, fitting onto a single NVIDIA Hopper GPU",
+    "Flash uses 24B active parameters from 422B total for complex coding and knowledge tasks",
+    "Available through APIs or downloadable weights under a license that restricts high-revenue commercial use"
+   ],
+   "why": "Gives teams cheaper model options for agents and code automation, but enterprise licensing terms require review before production use. Watch.",
+   "label": "watch",
+   "type": "Release",
+   "tags": [
+    "llm",
+    "open-weight",
+    "inference"
+   ],
+   "topic": "AI models",
+   "score": 0.7907,
+   "published": "2026-12-17T16:05:10+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50940325"
+    },
+    {
+     "name": "Hacker News",
+     "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50937919"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "f9c73ec02e7c",
+   "title": "Agentic Behavioral Perception",
+   "hook": "An active investigation approach captures fleeting nonverbal shifts in dyadic video better than fixed-label classification.",
+   "what": "Agentic Behavioral Perception frames behavioral observation as context-grounded investigation over full dyadic streams using DyadKit and SubtleLens.",
+   "how": [
+    "An editor co-evolves concise guidelines and Python tools for discovery and attribution",
+    "Frozen harnesses transfer zero-shot across held-out model families",
+    "Evolved workflows unify detector use and visual batching"
+   ],
+   "why": "Relevant if you build multimodal analytics for human-to-human video interactions. Skip for standard tabular data or text-only pharma apps. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "multimodal",
+    "video"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7681,
+   "published": "2026-12-17T10:58:28+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.29005"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.29005"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.29005v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "24ad0c2004e3",
+   "title": "WorldAtlas benchmark",
+   "hook": "A single benchmark standardizes evaluation for video synthesis, 3D/4D generation, and interactive world models.",
+   "what": "WorldAtlas unifies tests for persistent worlds across paradigms, measuring quality, consistency, physics, and controllability.",
+   "how": [
+    "Uses 5,000 core specifications, memory inputs, and reference videos",
+    "Maps specifications to native model interfaces using a shared protocol",
+    "Evaluates generative quality, physical plausibility, and controllability"
+   ],
+   "why": "Helps you evaluate complex spatial or video models on Databricks instead of relying on fragmented metrics. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "benchmark",
+    "video",
+    "evaluation"
+   ],
+   "topic": "LLM evaluation",
+   "score": 0.7312,
+   "published": "2026-12-17T12:43:42+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.29238"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.29238"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "50a40c75ee0d",
+   "title": "Claude Conjectures",
+   "hook": "Teams of Claude agents analyzed public genomics data to produce tens of thousands of candidate biological discoveries.",
+   "what": "An open catalog of hundreds of AI-generated biological claims, backed by up to $100 million in grants for experimental research.",
+   "how": [
+    "Thousands of Claude agents analyzed public genomes and protein structures using high-level guidance",
+    "Agents ran custom analyses, fold-prediction models, and 'genome gazing' on raw DNA",
+    "Human scientists curated the strongest supported statements into an open catalog"
+   ],
+   "why": "Demonstrates autonomous AI agents generating high-quality biological hypotheses at scale from public data. Watch if you build life sciences AI.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "biology",
+    "agents",
+    "genomics"
+   ],
+   "topic": "AI models",
+   "score": 0.7265,
+   "published": "2026-12-17T17:05:34+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.anthropic.com/conjectures"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50938868"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "b53bed4f0644",
+   "title": "COOK-E benchmark",
+   "hook": "Human-robot kitchen teams perform worse than humans alone due to compounding errors.",
+   "what": "A new benchmark evaluating embodied policies and vision-language-action models for human-robot collaboration in long-horizon kitchen tasks.",
+   "how": [
+    "Combines five long-horizon kitchen tasks testing manipulation, planning, and communication",
+    "Uses an adaptive human partner driven by a vision-language model and state engine",
+    "Measures team efficiency, episode completion, and human burden alongside latency"
+   ],
+   "why": "Highlights that current generalist agents and VLAs struggle with real-world collaboration tasks due to high latency and poor planning. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "robotics",
+    "benchmarks",
+    "vla"
+   ],
+   "topic": "AI models",
+   "score": 0.7182,
+   "published": "2026-12-16T14:04:53+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.27404"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.27404"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "773bfe3304b7",
+   "title": "Sudden GCP project suspension on Gemini terms",
+   "hook": "An automated Google Cloud suspension locked a small team's entire project over suspected AI rules.",
+   "what": "A developer duo building voice agents had their entire GCP project suspended without specifics due to suspected violations of AI service use restrictions.",
+   "how": [
+    "Automated filters flagged the project under AI service use restrictions and suspended all project APIs",
+    "The team rerouted live traffic to Azure and ran a production database emulator from a container",
+    "Human review restored the project hours later after a post on Hacker News"
+   ],
+   "why": "Shows the operational risk of hosting core production apps on a single cloud provider's managed AI stack. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "cloud",
+    "gemini",
+    "reliability"
+   ],
+   "topic": "AI models",
+   "score": 0.7176,
+   "published": "2026-12-17T16:45:43+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://canarics.com/blog/google-suspended-our-gcp-project"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50938539"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "54d3a5cbbb0e",
+   "title": "EMCoP: Efficient Multi-Task Cooperative Perception",
+   "hook": "Agents learn to share only necessary sensor data across tasks, cutting bandwidth use by up to 73%.",
+   "what": "A framework for connected agents to share information across multiple perception tasks without overloading shared network bandwidth.",
+   "how": [
+    "A reinforcement learning policy evaluates all tasks together to decide how much data to share",
+    "The policy checks the effect on the planned path to keep collisions and errors low",
+    "It reuses recently received information in recurring situations to reduce communication further"
+   ],
+   "why": "Relevant if your work involves multi-agent systems or bandwidth-constrained sensor sharing. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "perception",
+    "reinforcement learning",
+    "bandwidth"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7166,
+   "published": "2026-12-16T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.29142"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.29142"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.29142v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "1222a7e2b195",
+   "title": "Claude Conjectures",
+   "hook": "Anthropic launched a 100-million-dollar grant program to test AI-generated biological hypotheses from genomic and protein data.",
+   "what": "An 11-week research campaign where Claude agents analyzed genomic and protein data, generating 2.3 million leads narrowed to 270 curated biological conjectures.",
+   "how": [
+    "Agents investigated public genomic and protein data to generate research leads",
+    "Humans and agents filtered and ranked leads based on novelty and impact",
+    "Grants provide cash and Claude credits for labs to experimentally test conjectures"
+   ],
+   "why": "Relevant if you work in pharma analytics or computational biology looking at AI-driven hypothesis generation. Watch how independent labs validate these hypotheses.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "biology",
+    "genomics",
+    "agents"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.65,
+   "published": "2026-12-18T03:39:31+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/ainews-claude-conjectures/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "91706a6749a5",
+   "title": "GitHub Copilot Fusion model routing",
+   "hook": "GitHub Copilot Fusion automatically picks the best model or combination of models for each task.",
+   "what": "A system that chooses models across providers based on task needs, real-time health, and your chosen effort level.",
+   "how": [
+    "Single model execution handles most requests directly",
+    "Cascade uses an efficient model to draft and a judge to escalate",
+    "Critique has one model draft while others review in parallel"
+   ],
+   "why": "Changes how multi-model orchestration is handled in development workflows. Watch if your team evaluates developer tooling architecture.",
+   "label": "watch",
+   "type": "Release",
+   "tags": [
+    "models",
+    "routing",
+    "copilot"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6327,
+   "published": "2026-12-17T23:34:10+00:00",
+   "sources": [
+    {
+     "name": "GitHub Blog AI",
+     "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "606349267fad",
+   "title": "Background coding agents",
+   "hook": "Offload full workloads to background agents running on cloud computers instead of your local laptop.",
+   "what": "Coding agents like Claude Code and Codex now run workloads on isolated cloud computers, handling background coding tasks.",
+   "how": [
+    "Agents run on isolated cloud computers without needing your laptop open",
+    "Leading organizations report agents handling over seventy percent of merged pull requests",
+    "Human input focuses on auditing, risk management, and code review"
+   ],
+   "why": "Shifts engineering work toward planning and code reviews as agents write the bulk of code. Watch how your team adopts background agents.",
+   "label": "watch",
+   "type": "Technique",
+   "tags": [
+    "agents",
+    "coding",
+    "cloud"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6292,
+   "published": "2026-12-17T15:00:00+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/top-5-ai-dev-trends-2026/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "1afeb1c40911",
+   "title": "FrontierCutBench",
+   "hook": "An end-to-end benchmark tests AI video agents across 225 real-world tasks, showing current limits in long video editing.",
+   "what": "A benchmark measuring how AI agents handle full video production, from understanding raw footage to programmatic code-to-video creation.",
+   "how": [
+    "Uses 225 tasks split into deterministic, reference-guided, and open-ended tiers",
+    "Tests 13 agents including Manus 2.0, GPT-6.3-astra, and Gemini 4 Neon",
+    "Evaluates programmatic creation, real-footage post-production, and code-based synthesis"
+   ],
+   "why": "Highlights that video agents struggle with sustained narrative control and spatiotemporal precision. Watch if you build multimodal agents for complex media workflows.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "benchmarks",
+    "agents",
+    "multimodal"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5951,
+   "published": "2026-12-17T18:58:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.29424v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "c01043c6e7f6",
+   "title": "Causal verification of agentic AI",
+   "hook": "Just observing an autonomous agent is not enough to prove it is loyal or careful.",
+   "what": "A research paper studying when an external auditor can verify loyalty and care in agentic AI systems.",
+   "how": [
+    "Models the system, user, and environment as a structural causal model",
+    "Defines loyalty and care as properties of interventional distributions",
+    "Proves observations of a deployed system and a user's own data are insufficient"
+   ],
+   "why": "Relevant if you build autonomous agents that require external audits for legal or safety compliance. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "causality",
+    "governance"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5949,
+   "published": "2026-12-17T18:51:12+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.29395v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "fd14e5b0bd5f",
+   "title": "OpenTV open-source AI video studio",
+   "hook": "OpenTV lets coding agents generate short dramas and motion comics using Model Context Protocol tools and templates.",
+   "what": "It is an open-source, local-first desktop application and web studio for generating short vertical videos and motion comics through coding agents.",
+   "how": [
+    "Connects coding agents to forty-nine Model Context Protocol tools for script breakdown, keyframes, and video editing",
+    "Uses local desktop workflows, built-in director skills, and FFmpeg to assemble and subtitle final video files"
+   ],
+   "why": "This tool focuses on consumer entertainment and social media video rather than enterprise data science, clinical workflows, or predictive models. Skip.",
+   "label": "skip",
+   "type": "Tool",
+   "tags": [
+    "video-generation",
+    "mcp",
+    "agents"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7876,
+   "published": "2026-12-18T08:41:39+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/nexu-io/opentv"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "e73420fba4ba",
+   "title": "llm-openai-via-codex 0.1a1",
+   "hook": "Access OpenAI models through your existing Codex subscription with a fixed compatibility plugin.",
+   "what": "A plugin that uses your current OpenAI Codex or ChatGPT session to provide model access billed to your existing subscription.",
+   "how": [
+    "Install or update the llm-openai-via-codex plugin",
+    "Use your existing OpenAI Codex or ChatGPT session for access",
+    "Billing applies directly to your current subscription"
+   ],
+   "why": "Relevant if you manage local CLI workflows or prototyping pipelines using LLM tools and need alternative billing routes. Skip if you rely on enterprise APIs.",
+   "label": "skip",
+   "type": "Release",
+   "tags": [
+    "openai",
+    "llm",
+    "plugin"
+   ],
+   "topic": "AI models",
+   "score": 0.6669,
+   "published": "2026-12-18T07:10:13+00:00",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/"
+    }
+   ],
+   "model": "gemini"
+  }
+ ]
+}
