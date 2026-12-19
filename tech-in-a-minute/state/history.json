@@ -292,7 +292,23 @@
 "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day": "2026-12-18",
 "https://latent.space/p/top-5-ai-dev-trends-2026": "2026-12-18",
 "https://arxiv.org/abs/2612.29424": "2026-12-18",
-"https://arxiv.org/abs/2612.29395": "2026-12-18"
+"https://arxiv.org/abs/2612.29395": "2026-12-18",
+"https://openai.com/index/introducing-gpt-live-1-2": "2026-12-19",
+"https://github.com/51bodila/101-percent-of-astra-6.3": "2026-12-19",
+"https://github.com/TiElixir/blender-anything": "2026-12-19",
+"https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium": "2026-12-19",
+"https://docs.cloud.google.com/gemini/platform/models/gemini/helium": "2026-12-19",
+"https://arxiv.org/abs/2612.29408": "2026-12-19",
+"https://github.com/V3sr/chonk.cpp": "2026-12-19",
+"https://arxiv.org/abs/2612.28590": "2026-12-19",
+"https://arxiv.org/abs/2612.28290": "2026-12-19",
+"https://arxiv.org/abs/2612.28044": "2026-12-19",
+"https://latent.space/p/ainews-gpt-live-1-2": "2026-12-19",
+"https://latent.space/p/databricks-unity-ontology": "2026-12-19",
+"https://news.ycombinator.com/item?id=50953555": "2026-12-19",
+"https://openai.com/index/human-oversight-of-ai-research": "2026-12-19",
+"https://arxiv.org/abs/2612.28930": "2026-12-19",
+"https://arxiv.org/abs/2612.29390": "2026-12-19"
 },
 "titles": [
 [
@@ -1438,6 +1454,66 @@
 [
 "Measurement Is Not Enough: Causal Verification of Agentic AI Responsibility",
 "2026-12-18"
+],
+[
+"Introducing GPT-Live-1.2 with full-duplex video",
+"2026-12-19"
+],
+[
+"51bodila/101-percent-of-astra-6.3: unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
+"2026-12-19"
+],
+[
+"TiElixir/blender-anything: Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
+"2026-12-19"
+],
+[
+"Gemini Helium",
+"2026-12-19"
+],
+[
+"AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
+"2026-12-19"
+],
+[
+"Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
+"2026-12-19"
+],
+[
+"RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+"2026-12-19"
+],
+[
+"Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+"2026-12-19"
+],
+[
+"Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
+"2026-12-19"
+],
+[
+"[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+"2026-12-19"
+],
+[
+"The Battle for the Context Layer: Why Databricks Open-Sourced Unity Ontology",
+"2026-12-19"
+],
+[
+"Ask HN: Intentional Typos on HN?",
+"2026-12-19"
+],
+[
+"Staying in the loop: Measuring human oversight of agent-mediated AI research",
+"2026-12-19"
+],
+[
+"Accuracy within a Millisecond: Hybrid Memory-Based and Neural Next-Token Prediction on One CPU Core",
+"2026-12-19"
+],
+[
+"Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
+"2026-12-19"
 ]
 ]
 }

@@ -1,0 +1,488 @@
+{
+ "date": "2026-12-19",
+ "generated_at": "2026-12-19T08:34:30+00:00",
+ "cards": [
+  {
+   "id": "3aeade938fba",
+   "title": "GPT-Live-1.2 with real-time video",
+   "hook": "OpenAI released GPT-Live-1.2, an API-ready model that can listen, speak, and process video at the same time.",
+   "what": "GPT-Live-1.2 is a model that processes audio alongside live camera or screen video feeds to provide immediate spoken feedback.",
+   "how": [
+    "It streams and processes speech and video frames continuously from a camera or shared screen",
+    "It decides when to respond or delegate complex reasoning tasks to frontier models",
+    "Developers can access full-duplex video and forty voices through the OpenAI API"
+   ],
+   "why": "Engineers building interactive agents can now add real-time screen sharing and visual troubleshooting directly via the API. Act now.",
+   "label": "act now",
+   "type": "Release",
+   "tags": [
+    "multimodal",
+    "agents",
+    "api"
+   ],
+   "topic": "AI models",
+   "score": 0.8554,
+   "published": "2026-12-18T08:00:00+00:00",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2"
+    },
+    {
+     "name": "Hacker News",
+     "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50953208"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "fb9ba942e81c",
+   "title": "Gemini Helium",
+   "hook": "A fast, lower-cost model designed for high-volume workflows, parallel agent tasks, and multi-step coding.",
+   "what": "Google's newest model with a one-million token context window, built for lower latency and cost during complex coding and automation tasks.",
+   "how": [
+    "Batches tool calls in parallel with structured outputs to serve as subagents in complex workflows",
+    "Uses forty percent fewer output tokens than Gemini Hydrogen while matching its intelligence score",
+    "Costs one dollar and fifty cents per million input tokens with a million-token context"
+   ],
+   "why": "If you build multi-step agents or high-volume pipelines, this reduces token volume and API costs immediately. Act now.",
+   "label": "act now",
+   "type": "Release",
+   "tags": [
+    "llm",
+    "agents",
+    "api"
+   ],
+   "topic": "AI models",
+   "score": 0.7625,
+   "published": "2026-12-18T16:24:46+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50953587"
+    },
+    {
+     "name": "Hacker News",
+     "url": "https://docs.cloud.google.com/gemini/platform/models/gemini/helium"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50953462"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "b060433a3bc0",
+   "title": "Unity Ontology",
+   "hook": "Databricks open-sourced its enterprise context layer to help AI agents understand business data and Slack.",
+   "what": "Unity Ontology is an open, governed context layer that brings data, AI, and enterprise context under one model.",
+   "how": [
+    "Automatically learns and ranks organizational knowledge using OntoRank based on references and hierarchy",
+    "Connects product usage data with internal and external Slack conversations",
+    "Integrates with Genie, the autonomous agent for enterprise work, via MCP and APIs"
+   ],
+   "why": "Context layers are emerging as bottlenecks for enterprise AI, giving agents a complete view of business operations. Act now if you use Databricks for agents.",
+   "label": "act now",
+   "type": "Release",
+   "tags": [
+    "databricks",
+    "ontology",
+    "agents"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.634,
+   "published": "2026-12-18T17:59:00+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/databricks-unity-ontology/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "6f16eb4eb1a5",
+   "title": "Prefix-Cache Thrashing in LLM Agents",
+   "hook": "A surge of multi-turn agent sessions can destroy GPU prefix cache hits and multiply latency over twenty times.",
+   "what": "Research on how LLM engine prefix caches fail under agent workloads, where growing multi-turn contexts cause cascading cache thrashing and queue growth.",
+   "how": [
+    "Surges push engines past their all-miss throughput limit, wiping out KV-cache hit rates",
+    "A queueing model proves stability equals all-miss capacity regardless of hit cost",
+    "Bounding concurrent sessions or pausing overloads restores cache hits and improves goodput"
+   ],
+   "why": "Critical for engineers deploying multi-turn LLM agents on GPU clusters, as naive request routing spreads thrashing cluster-wide. Act now.",
+   "label": "act now",
+   "type": "Paper",
+   "tags": [
+    "llm",
+    "caching",
+    "agents"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5657,
+   "published": "2026-12-17T18:50:32+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.29390v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "63971af433a6",
+   "title": "AutoCV-Bench",
+   "hook": "Frontier models can autonomously build deployable computer vision systems instead of acting as direct predictors.",
+   "what": "A benchmark of 46 application-level computer vision problems across six domains to test autonomous computer vision engineering.",
+   "how": [
+    "Tested frontier models as independent agents handling end-to-end development",
+    "Tested frontier models as experts guiding a fixed coding agent",
+    "Evaluated performance using human expert references and compute budgets"
+   ],
+   "why": "Relevant if you build computer vision pipelines or agents on Databricks. Delegation cuts token costs while matching human references. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "computer vision",
+    "agents",
+    "benchmark"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7147,
+   "published": "2026-12-17T13:54:49+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.29408"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.29408"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "4dd9438ca941",
+   "title": "chonk.cpp for large MoE models",
+   "hook": "Run sparse mixture-of-experts models larger than your GPU VRAM by caching frequently used experts.",
+   "what": "CUDA extensions for llama.cpp that let you run models exceeding GPU memory by caching experts in VRAM and overlapping PCIe transfers.",
+   "how": [
+    "Caches frequently used mixture-of-experts weights in VRAM",
+    "Overlaps PCIe expert fills with ongoing computation",
+    "Uses speculative decoding with recurrent-state rollback"
+   ],
+   "why": "Lets you run massive models like a 95B model on a single 24GB consumer GPU with practical speeds, changing local hardware limits. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "llama.cpp",
+    "gpu",
+    "inference"
+   ],
+   "topic": "AI models",
+   "score": 0.7108,
+   "published": "2026-12-18T19:57:18+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/V3sr/chonk.cpp"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50956530"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "4ac6178f5159",
+   "title": "RoboForcing video world models",
+   "hook": "Train one world model on both human and robot interaction videos to simulate physical interactions.",
+   "what": "A streaming action-conditioned video world model trained jointly on human and robot interaction videos to support policy learning, evaluation, and planning.",
+   "how": [
+    "Represents human and robot actions as 2D trajectories via projected keypoints",
+    "Trains a mixture-of-experts diffusion transformer on 7,227 hours of video",
+    "Uses block-causal training and consistency distillation for efficient streaming generation"
+   ],
+   "why": "Relevant if you build embodied AI or physical interaction simulations using diverse video data. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "world-models",
+    "simulation",
+    "embodied-ai"
+   ],
+   "topic": "Data engineering",
+   "score": 0.6992,
+   "published": "2026-12-17T08:00:36+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.28590"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.28590"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "1731595f4e0b",
+   "title": "Cirrus-Search-35B",
+   "hook": "A self-improving search agent refines its own training questions using a local document index.",
+   "what": "A method to train search agents to investigate questions beyond their initial training data using policy-guided task synthesis.",
+   "how": [
+    "A local environment approximates live web search over 645 million documents",
+    "A high-throughput loop screens drafts and a verification-guided loop checks clues",
+    "Supervised fine-tuning uses easy questions before asynchronous reinforcement learning on harder ones"
+   ],
+   "why": "Relevant if you build domain-specific search agents that need to handle complex, multi-step queries without relying solely on manual prompts. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "search",
+    "reinforcement-learning"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6939,
+   "published": "2026-12-17T04:52:55+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.28290"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.28290"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "6d9c3a6f839b",
+   "title": "Ageval framework for long-running agents",
+   "hook": "Evaluate long tasks with saved state so interruptions do not ruin hours of work.",
+   "what": "A framework for evaluating long-running AI agents that persists execution state and decouples control flow from execution backends.",
+   "how": [
+    "Separates task logic, harnesses, environments, and model configurations via programmable scripts and plugin slots",
+    "Pairs activity logs with file snapshots to support recovery and replays",
+    "Traces results and evidence using an open-source Hub"
+   ],
+   "why": "Relevant if you build long-running agents on Databricks or custom infrastructure where crashes waste expensive tokens. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "evaluation",
+    "persistence"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6873,
+   "published": "2026-12-17T01:55:04+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.28044"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.28044"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "6ec7d4fe5998",
+   "title": "GPT-Live-1.2 and multimodal live audio-video",
+   "hook": "Continuous audio and video models now handle streaming input and delegate tasks to backend reasoning models.",
+   "what": "A full-duplex audiovisual architecture where a frontend model sees, listens, and speaks, handing off requests to a backend reasoning model.",
+   "how": [
+    "A frontend model decides several times a second whether to speak, listen, or pause",
+    "Requests can include sampled video frames and recent audio to initiate backend delegation",
+    "Voice context compaction summarizes long sessions when context window limits are neared"
+   ],
+   "why": "Relevant if you build real-time voice or video applications that need asynchronous backend task handling. Watch.",
+   "label": "watch",
+   "type": "Release",
+   "tags": [
+    "multimodal",
+    "realtime",
+    "audio"
+   ],
+   "topic": "AI models",
+   "score": 0.6556,
+   "published": "2026-12-19T06:17:33+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/ainews-gpt-live-1-2/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "ad67aa4b8280",
+   "title": "Intentional typos to prove human authenticity",
+   "hook": "People might be adding typos to text to prove they are human and not bots.",
+   "what": "A discussion on whether odd spelling errors in forum comments stem from attempts to fake authenticity or bad language model outputs.",
+   "how": [
+    "Users might prompt a language model to include a spelling error",
+    "Commenters could manually edit text after using an output from a language model",
+    "Some may deliberately add typos to signal human authorship"
+   ],
+   "why": "Relevant if you audit text authenticity or filter synthetic text in datasets. Purely speculative discussion for now. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "llm",
+    "bots"
+   ],
+   "topic": "AI models",
+   "score": 0.6316,
+   "published": "2026-12-18T16:31:04+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=50953555"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "7937d54a3be5",
+   "title": "Human oversight of AI research agents",
+   "hook": "Agents make critical design choices during research, and humans struggle to understand them.",
+   "what": "A study measuring how researchers oversee AI agents that conduct experiments and make research design decisions.",
+   "how": [
+    "Codex-driven design decisions increased sixteen times from April to November.",
+    "Researchers correctly identified what their agent did only 51 percent of the time on key decisions.",
+    "Agents disclosed fewer than half of their design decisions in their final answers."
+   ],
+   "why": "If you deploy agents for automated analytics or ML workflows, human review is difficult because agents omit key details. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "safety",
+    "oversight"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6035,
+   "published": "2026-12-18T11:30:00+00:00",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/index/human-oversight-of-ai-research"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "3089d0aea305",
+   "title": "Hybrid next-token prediction",
+   "hook": "A tiny neural network backed by fast memories predicts tokens in under a millisecond on one CPU core.",
+   "what": "A hybrid next-token predictor combining a decision tree, a nearest-neighbor memory, and a small neural network.",
+   "how": [
+    "A decision tree checks the four preceding tokens",
+    "A nearest-neighbor search scans 83.7 million hidden states",
+    "The neural network scores only the few dozen candidate tokens proposed by the memories"
+   ],
+   "why": "Relevant if you deploy resource-constrained models on CPUs where latency and energy matter. Skip if your workloads require deep grammatical knowledge. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "inference",
+    "cpu",
+    "latency"
+   ],
+   "topic": "ML research",
+   "score": 0.5742,
+   "published": "2026-12-17T15:31:15+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.28930v1"
+    },
+    {
+     "name": "Hacker News",
+     "url": "https://arxiv.org/abs/2612.28930"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50958326"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "8165557f8ee6",
+   "title": "Codex Setup Package for GPT-6.3 Astra",
+   "hook": "A setup package adds sixteen agent skills and rules to run GPT-6.3 Astra cleanly inside Codex.",
+   "what": "A prebuilt bundle providing sixteen skills, ten project instructions, and a configuration profile for running GPT-6.3 Astra inside the Codex assistant.",
+   "how": [
+    "Installs ten rules into AGENTS.md and sets up a medium-effort Codex profile.",
+    "Provides sixteen specialized skills for tasks like code refactoring, reviews, and delegating work across subagents.",
+    "Opens nine skills only when explicitly named, keeping prompts light for regular coding tasks."
+   ],
+   "why": "Useful only if you actively write code inside Codex CLI or desktop. It does not affect your data pipelines or ML models. Skip.",
+   "label": "skip",
+   "type": "Tool",
+   "tags": [
+    "codex",
+    "agents",
+    "tooling"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.785,
+   "published": "2026-12-19T08:27:22+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/51bodila/101-percent-of-astra-6.3"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "83491f60c546",
+   "title": "Blender-anything: Reconstruct 3D rooms from phone video",
+   "hook": "This agent skill turns a phone video into an editable, real-scale 3D Blender scene with matched lighting.",
+   "what": "Blender-anything is an agent tool for Claude Code that extracts camera paths, estimates physical dimensions, and builds editable 3D room geometry inside Blender from video and optional floor plans.",
+   "how": [
+    "A coding agent tracks the camera path and measures scene dimensions using a known reference object",
+    "Optional inputs like robot vacuum floor plans or LiDAR scans verify wall angles and scale",
+    "The tool generates native Blender geometry and labels objects as measured, estimated, or guessed"
+   ],
+   "why": "Pharma analytics focuses on enterprise data and GenAI agents rather than 3D spatial modeling in Blender. Skip.",
+   "label": "skip",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "3d",
+    "computer-vision"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7806,
+   "published": "2026-12-19T08:27:22+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/TiElixir/blender-anything"
+    }
+   ],
+   "model": "gemini"
+  }
+ ]
+}
