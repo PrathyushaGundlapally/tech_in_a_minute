@@ -1,0 +1,253 @@
+{
+ "date": "2026-12-20",
+ "generated_at": "2026-12-20T08:44:28+00:00",
+ "cards": [
+  {
+   "id": "7bbd39d1de25",
+   "title": "Claude API costs per task",
+   "hook": "Claude models often use more tokens per task, making them much costier than competitors for the same work.",
+   "what": "An analysis of the cost-intelligence frontier showing that Anthropic's API pricing and token efficiency trail competitors on a per-task basis.",
+   "how": [
+    "Compare models using cost per task rather than raw token prices or logarithmic charts",
+    "Check Artificial Analysis Intelligence Index plots linearized to show real price gaps",
+    "Evaluate alternative models like OpenAI options that offer higher intelligence per dollar"
+   ],
+   "why": "If your GenAI apps call Claude via API, you may be overpaying compared to alternatives. Review your app's task costs. Act now.",
+   "label": "act now",
+   "type": "News",
+   "tags": [
+    "api",
+    "cost",
+    "benchmarks"
+   ],
+   "topic": "AI models",
+   "score": 0.7427,
+   "published": "2026-12-19T22:47:07+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50971112"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "51792dbb7157",
+   "title": "Spanner code graph",
+   "hook": "An open-source code-graph indexer helps coding agents use fewer tokens by replacing file scans with graph queries.",
+   "what": "Spanner code graph indexes repository syntax, call paths, and dependencies into Spanner, connecting via Model Context Protocol to AI coding agents.",
+   "how": [
+    "Platform teams index repositories in CI/CD using the open-source CLI and Spanner",
+    "Coding agents connect natively via Model Context Protocol to query precise code slices",
+    "Agents run deterministic graph traversals instead of multi-turn file scanning"
+   ],
+   "why": "Reduces token consumption and tool calls for enterprise coding agents. Act now if you deploy coding agents on large codebases.",
+   "label": "act now",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "mcp",
+    "tokens"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6994,
+   "published": "2026-12-19T16:58:16+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50967147"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "d608a5b0482f",
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+   "hook": "An MIT-style software license that grants permissions to everyone except Anthropic, PBC.",
+   "what": "A permissive source-available license that explicitly excludes Anthropic, its affiliates, crawlers, and models from using, copying, or training on your work.",
+   "how": [
+    "Add the license file to your repository and update your copyright line",
+    "Update your package metadata using the custom SPDX identifier LicenseRef-MITNC-1.0",
+    "Optionally block Anthropic crawlers on your self-hosted websites using robots.txt"
+   ],
+   "why": "Changes how you license your public code or research if you want to block one specific AI lab. Skip if you require OSI-certified open source. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "licensing",
+    "open-source"
+   ],
+   "topic": "AI models",
+   "score": 0.8243,
+   "published": "2026-12-19T16:14:51+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/the-shop/mitnc"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50966598"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "4b60ae4dfcc3",
+   "title": "Bob 3D engine for AI agents",
+   "hook": "An AI agent writes code for 3D modeling and rendering, checks its own geometry errors, and fixes them.",
+   "what": "A small, dependency-free 3D modeling, lighting, and path tracing engine designed for AI agents to build models, pictures, and videos.",
+   "how": [
+    "The agent writes a short script and Bob builds the parts in milliseconds",
+    "Bob returns compact checks like volume, size, and gaps so the agent can fix mistakes",
+    "Supports Model Context Protocol so agents can run it directly"
+   ],
+   "why": "Relevant if your workflow involves building automated agents that need to generate 3D assets or mechanical parts. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "ai-agents",
+    "3d",
+    "mcp"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.795,
+   "published": "2026-12-20T08:40:49+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/Bndrwe/bob"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "63cf05c9cb3f",
+   "title": "DeepSeek V4.1 Flash Uncensored",
+   "hook": "An abliterated DeepSeek V4.1 Flash model hits 812 tokens per second with a one million context window.",
+   "what": "A newly released version of the DeepSeek V4.1 Flash model that accepts text and image inputs and runs without built-in content guardrails.",
+   "how": [
+    "Input costs are zero point zero nine three eight dollars per million tokens",
+    "Cached input drops to zero point zero zero three dollars per million tokens",
+    "Output tokens cost zero point three seven five dollars per million tokens"
+   ],
+   "why": "Low blended costs due to heavy caching make high-throughput ingestion cheaper for large pipelines. Watch if testing fast public inference.",
+   "label": "watch",
+   "type": "Release",
+   "tags": [
+    "llm",
+    "inference",
+    "pricing"
+   ],
+   "topic": "AI models",
+   "score": 0.727,
+   "published": "2026-12-20T02:44:21+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://compute.cheap/models/deepseek-v4-1-flash"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50972876"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "e9d17ccd3e18",
+   "title": "Cancel Claude campaign",
+   "hook": "A live tracker lets users upload subscription cancellations to protest AI lab policies.",
+   "what": "An independent public ledger tracks self-reported subscription cancellations and estimated dollars reclaimed per year from an AI lab.",
+   "how": [
+    "Users upload proof of their subscription cancellation",
+    "The system computes estimated reclaimed dollars per year",
+    "A live ledger displays the aggregate totals"
+   ],
+   "why": "Relevant context if your team monitors public sentiment around AI labs and vendor choices. Skip for daily model building work.",
+   "label": "skip",
+   "type": "News",
+   "tags": [
+    "ethics",
+    "industry"
+   ],
+   "topic": "AI models",
+   "score": 0.709,
+   "published": "2026-12-19T21:29:21+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://dumpclaude.com/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50970379"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "b34e890b7dde",
+   "title": "How datasette.io runs on Datasette",
+   "hook": "A look at how datasette.io and its video transcript pages are built using MacWhisper and Claude Code.",
+   "what": "A behind-the-scenes architectural look at how the datasette.io website and the Datasette advent calendar are constructed on top of Datasette.",
+   "how": [
+    "Video transcript pages are built using MacWhisper and Claude Code",
+    "The site relies on the Baked Data architectural pattern"
+   ],
+   "why": "Relevant if you architecture static data apps or use Datasette for internal tooling. Skip if you do not use Datasette.",
+   "label": "skip",
+   "type": "Technique",
+   "tags": [
+    "datasette",
+    "sqlite"
+   ],
+   "topic": "AI models",
+   "score": 0.4802,
+   "published": "2026-12-19T23:56:01+00:00",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/19/datasette-io/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "4f6bc478807e",
+   "title": "The AI divide in technical work",
+   "hook": "People who use AI to write code view it differently than those who interact with it only in text.",
+   "what": "A divide exists between participants using AI coding assistants and those in the humanities and social sciences who dismiss it.",
+   "how": [
+    "Participants writing code or massaging data are persuaded by the technology",
+    "Participants in humanities and social sciences dismiss it as an overhyped engine for copyright violations",
+    "It is hard to argue across this divide without sounding condescending"
+   ],
+   "why": "Highlights differing views on AI utility across disciplines within your organization. Skip.",
+   "label": "skip",
+   "type": "News",
+   "tags": [
+    "ai",
+    "llms"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.4619,
+   "published": "2026-12-19T21:53:24+00:00",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/"
+    }
+   ],
+   "model": "gemini"
+  }
+ ]
+}

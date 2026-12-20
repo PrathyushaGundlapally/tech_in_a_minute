@@ -308,7 +308,15 @@
 "https://news.ycombinator.com/item?id=50953555": "2026-12-19",
 "https://openai.com/index/human-oversight-of-ai-research": "2026-12-19",
 "https://arxiv.org/abs/2612.28930": "2026-12-19",
-"https://arxiv.org/abs/2612.29390": "2026-12-19"
+"https://arxiv.org/abs/2612.29390": "2026-12-19",
+"https://github.com/the-shop/mitnc": "2026-12-20",
+"https://github.com/Bndrwe/bob": "2026-12-20",
+"https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html": "2026-12-20",
+"https://compute.cheap/models/deepseek-v4-1-flash": "2026-12-20",
+"https://dumpclaude.com": "2026-12-20",
+"https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner": "2026-12-20",
+"https://simonwillison.net/2026/Dec/19/datasette-io": "2026-12-20",
+"https://simonwillison.net/2026/Dec/19/maciej-ceglowski": "2026-12-20"
 },
 "titles": [
 [
@@ -1514,6 +1522,38 @@
 [
 "Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving",
 "2026-12-19"
+],
+[
+"the-shop/mitnc: MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+"2026-12-20"
+],
+[
+"Bndrwe/bob: 3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.",
+"2026-12-20"
+],
+[
+"Don't pay Claude API rates",
+"2026-12-20"
+],
+[
+"Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash \u2013 812 token/s",
+"2026-12-20"
+],
+[
+"Cancel Claude and Keep AI Research Open",
+"2026-12-20"
+],
+[
+"Google releases an open-source tool that reduces coding agent token usage",
+"2026-12-20"
+],
+[
+"How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+"2026-12-20"
+],
+[
+"Quoting Maciej Ceg\u0142owski",
+"2026-12-20"
 ]
 ]
 }
