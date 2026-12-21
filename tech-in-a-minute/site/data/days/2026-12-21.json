@@ -1,0 +1,163 @@
+{
+ "date": "2026-12-21",
+ "generated_at": "2026-12-21T09:34:58+00:00",
+ "cards": [
+  {
+   "id": "ad5490fa8dbc",
+   "title": "Pretrain-index knowledge base",
+   "hook": "A markdown-first pre-training knowledge base and lite-graph with an integrated Model Context Protocol server.",
+   "what": "An agent-optimized reference tracking foundation model pre-training techniques, hardware fleets, recipes, and verified primary sources via REST and Model Context Protocol APIs.",
+   "how": [
+    "Queries structured specs, edges, and lab dossiers via REST or Model Context Protocol",
+    "Tracks verifiable literature across multiple modalities including bio and scientific domains",
+    "Uses schema-enforced provenance to categorize claims by epistemic tiers"
+   ],
+   "why": "Useful if you build custom retrieval-augmented agents or need structured pre-training and architecture data for scientific models. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "knowledge-base",
+    "mcp",
+    "pretraining"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7894,
+   "published": "2026-12-21T09:31:39+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/Sudhendra/pretrain-index"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "62dcfc0a4361",
+   "title": "PaperDraw",
+   "hook": "An agent harness that draws LaTeX research paper figures and tables using independent model calls.",
+   "what": "A Python tool operated by agents like Claude Code and Codex to generate, proofread, and install research paper figures and tables.",
+   "how": [
+    "Multiple models draw initial figure versions independently in parallel",
+    "A human compares the versions side by side and picks one to keep",
+    "Models and scripts proofread the picked figure and install it into LaTeX"
+   ],
+   "why": "Relevant if you frequently generate publication-ready visual assets from experimental data for scientific manuscripts. Skip if you do not write LaTeX papers. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "latex",
+    "visualization"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7829,
+   "published": "2026-12-21T09:31:39+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/xzx34/PaperDraw"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "583964678885",
+   "title": "Anthropic blocks pretraining help",
+   "hook": "Anthropic's next Opus model will block work on pretraining data, architectures, and scaling.",
+   "what": "A policy change by Anthropic to prevent its Claude models from helping researchers build new foundation models.",
+   "how": [
+    "The next Opus model blocks tasks like LLM pretraining data, tokenizers, and optimizers",
+    "Financial models, recommendation systems, and fraud tools remain allowed",
+    "The company aims to prevent algorithmic compute multipliers and uncontrollable AI"
+   ],
+   "why": "Relevant if your pipelines rely on Claude for model architecture or tokenizer design. Skip if you only use models for inference or data extraction. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "safety",
+    "models",
+    "governance"
+   ],
+   "topic": "AI models",
+   "score": 0.7372,
+   "published": "2026-12-21T01:30:52+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50984048"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "eac6358bcb59",
+   "title": "FlashProve cryptographic AI verification",
+   "hook": "Use zero-knowledge proofs to prove safety checks ran without exposing model weights.",
+   "what": "A cryptographic method allowing AI labs to prove to regulators that specific safety checks ran and the correct model is running, without revealing proprietary secrets.",
+   "how": [
+    "Uses zero-knowledge proofs to verify model execution and safety checks remotely",
+    "Hides the model architecture and weights while validating compliance",
+    "Recent speed updates reach 3,680 tokens per second for verification"
+   ],
+   "why": "Connects technical verification to emerging legal compliance frameworks for frontier AI models. Watch.",
+   "label": "watch",
+   "type": "Technique",
+   "tags": [
+    "cryptography",
+    "safety",
+    "regulation"
+   ],
+   "topic": "LLM evaluation",
+   "score": 0.702,
+   "published": "2026-12-21T00:41:17+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50983657"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "a0e914825c36",
+   "title": "Gemini chat titles exposed via stream",
+   "hook": "A bug let anyone stream live Gemini chat titles and IDs without logging in.",
+   "what": "A security flaw in a Google notification service allowed unauthenticated users to watch live task updates containing private chat titles.",
+   "how": [
+    "A researcher connected to Google's Punctual streaming service without signing in",
+    "The watch subscription filter was left broad, returning events marked as public",
+    "Chat titles were exposed directly inside the event object path while tasks ran"
+   ],
+   "why": "Highlights security risks when streaming live user data or GenAI app telemetry. Skip, unless you audit Google web services.",
+   "label": "skip",
+   "type": "News",
+   "tags": [
+    "security",
+    "api",
+    "privacy"
+   ],
+   "topic": "AI models",
+   "score": 0.7379,
+   "published": "2026-12-20T19:52:05+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://paul.koeck.dev/writeups/gemini-chat-titles"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50980867"
+    }
+   ],
+   "model": "gemini"
+  }
+ ]
+}

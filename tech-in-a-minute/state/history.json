@@ -316,7 +316,12 @@
 "https://dumpclaude.com": "2026-12-20",
 "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner": "2026-12-20",
 "https://simonwillison.net/2026/Dec/19/datasette-io": "2026-12-20",
-"https://simonwillison.net/2026/Dec/19/maciej-ceglowski": "2026-12-20"
+"https://simonwillison.net/2026/Dec/19/maciej-ceglowski": "2026-12-20",
+"https://github.com/Sudhendra/pretrain-index": "2026-12-21",
+"https://github.com/xzx34/PaperDraw": "2026-12-21",
+"https://paul.koeck.dev/writeups/gemini-chat-titles": "2026-12-21",
+"https://cnbc.com/2026/12/20/anthropic-ai-claude.html": "2026-12-21",
+"https://danclark.org/blog/anthropic-verified-ai-guardrails": "2026-12-21"
 },
 "titles": [
 [
@@ -1554,6 +1559,26 @@
 [
 "Quoting Maciej Ceg\u0142owski",
 "2026-12-20"
+],
+[
+"Sudhendra/pretrain-index: Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
+"2026-12-21"
+],
+[
+"xzx34/PaperDraw: PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
+"2026-12-21"
+],
+[
+"I got a live feed of everyone's Gemini chat titles",
+"2026-12-21"
+],
+[
+"Anthropic to block Claude from being used to pretrain new AI models",
+"2026-12-21"
+],
+[
+"Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+"2026-12-21"
 ]
 ]
 }
