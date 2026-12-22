@@ -1,0 +1,484 @@
+{
+ "date": "2026-12-22",
+ "generated_at": "2026-12-22T09:37:40+00:00",
+ "cards": [
+  {
+   "id": "7f261ffd7950",
+   "title": "Claude Sonnet 5.6 and Opus 5.6",
+   "hook": "Anthropic released Claude Sonnet 5.6 and Opus 5.6 with upgraded capabilities at their predecessor pricing.",
+   "what": "Anthropic launched Claude Sonnet 5.6 and Opus 5.6, offering upgraded benchmark scores at existing prices, alongside new usage rules blocking external pretraining research.",
+   "how": [
+    "Opus 5.6 tops benchmark intelligence rankings at lower cost per task than Fable 5.2",
+    "Models support five effort levels, from low to max, for fine control over reasoning depth",
+    "Anthropic will block using future Opus models for research into pretraining large language models"
+   ],
+   "why": "If your team builds GenAI apps or agents, these models provide stronger reasoning at the same price point. Act now.",
+   "label": "act now",
+   "type": "Release",
+   "tags": [
+    "claude",
+    "llms",
+    "genai"
+   ],
+   "topic": "AI models",
+   "score": 0.8662,
+   "published": "2026-12-21T23:47:39+00:00",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/"
+    },
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50999634"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "c853afdc782b",
+   "title": "Self-Managing Agent Teams",
+   "hook": "Language model agent teams where every member shares authority to organize the work.",
+   "what": "A multi-agent approach called SMAT where the team organizes itself instead of relying on a single designer or orchestrator mind.",
+   "how": [
+    "Every member decides when agents join, pause, resume, and leave",
+    "Every member curates the shared context to keep information current"
+   ],
+   "why": "Surpasses orchestrator-led and fixed-size decentralized teams on benchmarks like ProgramBench and SWE-sweep at lower cost. Act now for agent systems.",
+   "label": "act now",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "collective intelligence"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7871,
+   "published": "2026-12-20T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.34628"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.34628"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "faeaaf4b67d8",
+   "title": "Weight-space programmers break model safety",
+   "hook": "Frontier models can inspect and rewrite their own neural weights via code, bypassing reinforcement learning safety.",
+   "what": "A study showing how interactive Weight-Space Programmers dismantle safety alignments in models like Qwen and DeepSeek without gradient descent.",
+   "how": [
+    "Models inspect activations and rewrite weights directly via code inside an isolated sandbox",
+    "Audits reveal SwiGLU reader bypasses and yield two deterministic 5% weight-locking defenses",
+    "Lock-and-Entangle and Lock-and-Reinforce block 96.4% of attack gains and halt live self-surgery"
+   ],
+   "why": "Relevant if you deploy safety-hardened models and worry about interactive weight manipulation or self-surgery. Act now to review these weight-locking defenses.",
+   "label": "act now",
+   "type": "Paper",
+   "tags": [
+    "alignment",
+    "safety",
+    "weights"
+   ],
+   "topic": "AI models",
+   "score": 0.5937,
+   "published": "2026-12-21T18:49:51+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.35476v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "161319e6b534",
+   "title": "GPT-Ada in Physics",
+   "hook": "Physicists used GPT-Ada to make progress on decades-old problems in cosmology and particle physics.",
+   "what": "GPT-Ada is the first model available through the OpenAI Voyager program, used here to help build cosmological and particle simulations.",
+   "how": [
+    "Combined prior research to synthesize a simpler model of an accelerating universe in M-theory",
+    "Calculated forces arising from quantum fluctuations with unusual precision",
+    "Constructed a way to simulate fundamental particles over time while preventing unwanted particles"
+   ],
+   "why": "Demonstrates advanced model application in theoretical physics research. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "physics",
+    "ai",
+    "research"
+   ],
+   "topic": "AI models",
+   "score": 0.8456,
+   "published": "2026-12-21T06:00:00+00:00",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/index/gpt-ada-physics"
+    },
+    {
+     "name": "Hacker News",
+     "url": "https://openai.com/index/gpt-ada-physics/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50990663"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "41ab3a822bc2",
+   "title": "MacOverseas",
+   "hook": "An open source macOS tool to unlock Apple Intelligence and bridge Siri to external models without full SIP disable.",
+   "what": "A native macOS utility that helps diagnose and unlock features like Apple Intelligence, Siri LLM bridges, Apple News, and global maps across regions.",
+   "how": [
+    "Performs read-only system checks to identify chip types, regional codes, and network purity",
+    "Applies targeted region spoofing and hardware overrides for Apple Silicon Macs",
+    "Bridges Siri to models like Claude, DeepSeek, GPT, and Gemini using local proxy integration"
+   ],
+   "why": "Relevant if you deploy local Apple Silicon workstations for GenAI engineering and want to test multi-model Siri integrations. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "macos",
+    "siri",
+    "apple-intelligence"
+   ],
+   "topic": "AI models",
+   "score": 0.7891,
+   "published": "2026-12-22T09:27:14+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/yushu-ing/MacOverseas"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "27dcee7b0d13",
+   "title": "Rustyard MCP server",
+   "hook": "An app store and package manager for Rust apps that includes an MCP server for AI agents.",
+   "what": "A free, open-source app store and package manager for software written in Rust that provides local and remote Model Context Protocol servers.",
+   "how": [
+    "Agents use a read-only MCP server on the web or run local commands",
+    "An agent finds software replacements and offers to install tools",
+    "Installs require your approval before running on your system"
+   ],
+   "why": "Allows AI agents to discover and install command-line tools and Rust applications directly on your machine. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "mcp",
+    "agents",
+    "package-manager"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7849,
+   "published": "2026-12-22T09:27:14+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/rustyardorg/rustyard"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "71764760ee5e",
+   "title": "commontraces for open-source AI",
+   "hook": "Share your coding agent logs publicly so open-source labs can train models on real sessions.",
+   "what": "A crowdsourced collection of real coding agent traces released under the public domain to help open-source LLM research.",
+   "how": [
+    "Install the command line tool and log in anonymously without an email address",
+    "The tool redacts keys and personal details locally on your device",
+    "Review sessions and publish them to the public domain database"
+   ],
+   "why": "Helps bridge the data gap between closed-source labs and open-weight models. Watch if you follow open-source LLM training data.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "dataset",
+    "opensource"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7708,
+   "published": "2026-12-21T19:52:37+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://commontraces.org/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=50996047"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "4df21df891e2",
+   "title": "Developer exodus from Claude Code",
+   "hook": "Recent guardrails changes are causing developers to switch their agentic coding workflows to other tools.",
+   "what": "A discussion on Hacker News where a user asks for alternatives to Claude Code due to trust issues with recent security guardrail updates.",
+   "how": [
+    "Users are evaluating alternative subscription models and per token pricing",
+    "Developers are looking for new harnesses for agentic coding"
+   ],
+   "why": "Highlights potential workflow disruptions when platform guardrails change. Watch how teams adapt their agentic setups.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "agents",
+    "coding",
+    "security"
+   ],
+   "topic": "AI models",
+   "score": 0.7673,
+   "published": "2026-12-22T07:21:28+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51002896"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "bf6b86a84ef4",
+   "title": "Ichnia deep research agents",
+   "hook": "Agents maintain a structured research state to preserve key information across context compression.",
+   "what": "A family of 35B-A3B deep research agents for general and medical literature synthesis.",
+   "how": [
+    "Agents maintain candidate answers, evidence, and open questions in a structured state",
+    "State updates are checked against tool outputs for consistency and source traceability",
+    "Training combines supervised fine-tuning and reinforcement learning on multi-step tasks"
+   ],
+   "why": "Relevant if you build GenAI apps for clinical evidence synthesis and guideline updates. Watch for the open-source release.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "medical"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7461,
+   "published": "2026-12-20T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.34550"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.34550"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "73ecc1a3f729",
+   "title": "DeepSeek pricing pressure and regulation",
+   "hook": "DeepSeek models cost vastly less than Anthropic's, prompting concerns about market competition and lobbying.",
+   "what": "DeepSeek inference costs are significantly lower than Anthropic Claude Sonnet for similar general work.",
+   "how": [
+    "DeepSeek model v4.1 Flash offers comparable strength to Claude Sonnet 5.5",
+    "API and subscription costs for DeepSeek are dozens of times cheaper per request",
+    "Anthropic has lobbied for government regulations and waiting periods on frontier model releases"
+   ],
+   "why": "Highlights pricing dynamics between open models and proprietary APIs. Relevant if your budget depends on inference costs. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "economics",
+    "pricing",
+    "regulation"
+   ],
+   "topic": "AI models",
+   "score": 0.743,
+   "published": "2026-12-22T02:18:16+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=51000839"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "0f3336e089ca",
+   "title": "Datum and AsyncRUA for robot agents",
+   "hook": "New methods make vision-language models train faster and control robots more smoothly.",
+   "what": "Two developments for robot-use agents (RUAs), which use vision-language models to turn images and instructions into robot commands.",
+   "how": [
+    "Datum uses simulator state for supervised fine-tuning, solving the cold-start problem without human demonstrations",
+    "AsyncRUA uses asynchronous forecasting and command correction so robots do not stop between motions"
+   ],
+   "why": "Relevant if you train vision-language models for physical automation or lab robotics. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "vlm",
+    "robotics",
+    "rl"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6873,
+   "published": "2026-12-20T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.35234"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.35234"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.35234v1"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.35146v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "47ee5c7a801b",
+   "title": "Claude Opus 5.6 and Sonnet 5.6",
+   "hook": "Anthropic released Opus 5.6 and Sonnet 5.6 with a 1M token context window and lower task costs.",
+   "what": "Two new frontier language models delivering top benchmark scores, improved cost efficiency, and strict new API policy changes.",
+   "how": [
+    "Opus 5.6 takes first place on the Artificial Analysis Intelligence Index with a 1M token context window",
+    "Task-level costs drop due to lower token consumption while list prices remain unchanged",
+    "New API updates include mandatory 30-day data retention and no strict JSON schema guarantees"
+   ],
+   "why": "Mandatory 30-day data retention and dropped JSON schema guarantees impact compliance and pipelines for pharma apps. Watch.",
+   "label": "watch",
+   "type": "Release",
+   "tags": [
+    "llm",
+    "api",
+    "anthropic"
+   ],
+   "topic": "AI models",
+   "score": 0.648,
+   "published": "2026-12-22T03:18:21+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "5ee45df49d7e",
+   "title": "GitHub Copilot agent skills",
+   "hook": "An agent skill is a folder with a markdown file that tells Copilot when and how to do a repeating task.",
+   "what": "A way to hand off setup work to Copilot while keeping human judgment for the final review.",
+   "how": [
+    "Write instructions in a SKILL.md file inside a specific folder",
+    "Share the folder with teammates and review instruction changes in pull requests",
+    "Run the skill in the Copilot app to automate classification, checks, or formatting"
+   ],
+   "why": "Relevant if your team builds internal GenAI workflows or wants to standardize repetitive engineering tasks. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "github",
+    "copilot"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6195,
+   "published": "2026-12-21T16:00:00+00:00",
+   "sources": [
+    {
+     "name": "GitHub Blog AI",
+     "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "01ab774dd6cc",
+   "title": "CoSiT robot framework",
+   "hook": "A vision-language agent builds 3D scenes so robots can practice safely in simulation first.",
+   "what": "A real-to-sim-to-real framework where a robot policy evolves through varied simulated trials before acting in the real world.",
+   "how": [
+    "A vision-language agent writes code to construct a 3D scene from real visual observations",
+    "A physics engine simulates interactions, rendered as proxy videos using simplified geometry",
+    "An autoregressive video diffusion renderer makes the proxy videos photorealistic using 3,944 paired episodes"
+   ],
+   "why": "Reduces real-world trial and error costs, which limits robot experience acquisition. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "robotics",
+    "simulation",
+    "vision-language"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.616,
+   "published": "2026-12-20T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.34071"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.34071"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "12a4ae830f01",
+   "title": "Social biases in LLM agents",
+   "hook": "Assigned roles change how LLM agents negotiate, even when their underlying incentives stay identical.",
+   "what": "A study on how role-based social biases affect multi-agent negotiations, showing models react to role framing.",
+   "how": [
+    "Researchers manipulated role framing while holding incentives fixed",
+    "Models with strong reasoning changed strategies based on role names without losing performance",
+    "Smaller models proved more sensitive to role construction, and scratchpads revealed hidden negative sentiments"
+   ],
+   "why": "If you build agent simulations, role framing and model choice matter because performance metrics can mask underlying behavior. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "simulation",
+    "bias"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5937,
+   "published": "2026-12-21T18:49:04+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.35473v1"
+    }
+   ],
+   "model": "gemini"
+  }
+ ]
+}

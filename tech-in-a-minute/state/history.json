@@ -321,7 +321,24 @@
 "https://github.com/xzx34/PaperDraw": "2026-12-21",
 "https://paul.koeck.dev/writeups/gemini-chat-titles": "2026-12-21",
 "https://cnbc.com/2026/12/20/anthropic-ai-claude.html": "2026-12-21",
-"https://danclark.org/blog/anthropic-verified-ai-guardrails": "2026-12-21"
+"https://danclark.org/blog/anthropic-verified-ai-guardrails": "2026-12-21",
+"https://simonwillison.net/2026/Dec/21/artificial-analysis": "2026-12-22",
+"https://simonwillison.net/2026/Dec/21/claude-5-6": "2026-12-22",
+"https://openai.com/index/gpt-ada-physics": "2026-12-22",
+"https://github.com/yushu-ing/MacOverseas": "2026-12-22",
+"https://arxiv.org/abs/2612.34628": "2026-12-22",
+"https://github.com/rustyardorg/rustyard": "2026-12-22",
+"https://commontraces.org": "2026-12-22",
+"https://news.ycombinator.com/item?id=51002896": "2026-12-22",
+"https://arxiv.org/abs/2612.34550": "2026-12-22",
+"https://mutable.cc/blog/deepseek-is-crushing-anthropic": "2026-12-22",
+"https://arxiv.org/abs/2612.35234": "2026-12-22",
+"https://arxiv.org/abs/2612.35146": "2026-12-22",
+"https://latent.space/p/ainews-claude-opus-sonnet-5-6": "2026-12-22",
+"https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day": "2026-12-22",
+"https://arxiv.org/abs/2612.34071": "2026-12-22",
+"https://arxiv.org/abs/2612.35476": "2026-12-22",
+"https://arxiv.org/abs/2612.35473": "2026-12-22"
 },
 "titles": [
 [
@@ -1579,6 +1596,66 @@
 [
 "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
 "2026-12-21"
+],
+[
+"Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+"2026-12-22"
+],
+[
+"GPT-Ada helps physicists make progress on decades-old problems",
+"2026-12-22"
+],
+[
+"yushu-ing/MacOverseas: \u3010Mac\u89e3\u9501\u52a9\u624b / MacOverseas\u3011\u5f00\u6e90\u539f\u751f macOS \u8de8\u533a\u89e3\u9501\u4e0e Siri \u5927\u6a21\u578b\u4f34\u4fa3\uff1a\u514d\u5173 SIP \u89e3\u9501 Siri \u63a5 Claude\u00b7DeepSeek\u00b7GPT\u00b7Gemini / Apple News / \u56fd\u9645\u5730\u56fe / \u79c1\u5bc6\u4ee3\u7406\uff0c\u53ca\u56fd\u884c Apple \u667a\u80fd\u3002Unlock Apple Intelligence, Siri LLM, Apple",
+"2026-12-22"
+],
+[
+"Self-Managing Agent Teams Achieve Collective Intelligence",
+"2026-12-22"
+],
+[
+"rustyardorg/rustyard: Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+"2026-12-22"
+],
+[
+"Upload your agent logs to accelerate open-source LLM research",
+"2026-12-22"
+],
+[
+"Ask HN: Where did you move to from Claude Code",
+"2026-12-22"
+],
+[
+"Ichnia: From General to Medical Deep Research",
+"2026-12-22"
+],
+[
+"DeepSeek prices may be causing Anthropic to influence government regulations",
+"2026-12-22"
+],
+[
+"Keep Moving, Robot",
+"2026-12-22"
+],
+[
+"[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+"2026-12-22"
+],
+[
+"These are the Copilot skills GitHub employees use every day",
+"2026-12-22"
+],
+[
+"CoSiT: Construct, Simulate, and Transfer for Real-to-Sim-to-Real Robot Manipulation",
+"2026-12-22"
+],
+[
+"When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
+"2026-12-22"
+],
+[
+"Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
+"2026-12-22"
 ]
 ]
 }
