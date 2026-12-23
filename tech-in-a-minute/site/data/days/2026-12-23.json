@@ -1,0 +1,480 @@
+{
+ "date": "2026-12-23",
+ "generated_at": "2026-12-23T09:07:16+00:00",
+ "cards": [
+  {
+   "id": "3db99e356c52",
+   "title": "Lowb CLI and AI Agent Price Radar",
+   "hook": "A single-file CLI lets your AI assistant check AI subscription prices and API relay statuses directly.",
+   "what": "An open-source frontend and zero-dependency CLI tool that aggregates pricing for ChatGPT, Claude, and API relay stations.",
+   "how": [
+    "Install the zero-dependency CLI using a single curl command",
+    "Run commands in your terminal or via an AI agent to compare prices and warranties",
+    "Check 90-day price histories and 30-day API relay uptime heartbeats"
+   ],
+   "why": "Helps you find stable API relays and avoid overpaying for AI tool subscriptions. Act now if you frequently buy model credits or subscriptions.",
+   "label": "act now",
+   "type": "Tool",
+   "tags": [
+    "cli",
+    "pricing",
+    "agents"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7833,
+   "published": "2026-12-23T09:01:02+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/xuliang2024/lowb"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "212ea9cad548",
+   "title": "Nested-MoE",
+   "hook": "Turn one pretrained mixture-of-experts model into a family of smaller sub-models across different memory budgets.",
+   "what": "A framework that adapts a pretrained mixture-of-experts model into a nested family of intact-expert sub-models without retraining from scratch.",
+   "how": [
+    "Recalibrated backward expert ordering removes intact experts across memory boundaries to preserve reasoning closure",
+    "Verifier-protected joint distillation trains pairs of sub-models using offline teacher responses",
+    "Weight gradients for the larger sub-model are blocked on overlapping routed experts when the smaller sub-model passes verification"
+   ],
+   "why": "Helps deploy large multimodal models like Qwen and DeepSeek on tighter hardware memory budgets without losing high accuracy. Act now if you deploy large MoE models.",
+   "label": "act now",
+   "type": "Paper",
+   "tags": [
+    "moe",
+    "memory",
+    "compression"
+   ],
+   "topic": "AI models",
+   "score": 0.7798,
+   "published": "2026-12-21T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.37744"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.37744"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.37744v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "817f3317d116",
+   "title": "Claude Opus 5.6 data retention",
+   "hook": "Claude Opus 5.6 requires data retention by default unless you use specific enterprise safeguards.",
+   "what": "A policy update for Claude Opus 5.6 regarding default data storage, retention periods, and zero data retention options for enterprise users.",
+   "how": [
+    "Self-serve Claude Platform customers store data for 30 days before deletion",
+    "Zero Data Retention is available for enterprise customers on the Claude Platform",
+    "Enterprise Frontier Safeguards let customers encrypt and store their own data while automated systems monitor it"
+   ],
+   "why": "Crucial for compliance when handling sensitive pharma data or patient information. Act now if your legal team restricts outside vendor data storage.",
+   "label": "act now",
+   "type": "News",
+   "tags": [
+    "security",
+    "compliance",
+    "llm"
+   ],
+   "topic": "AI models",
+   "score": 0.73,
+   "published": "2026-12-22T17:21:32+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://claude.com/changelog/claude-opus-5-6-data-retention"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=51009951"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "aeb6ccc70b9b",
+   "title": "GPT-6.3 Astra for finance",
+   "hook": "A new finance model brings stronger reasoning, lower costs, and better document search for banking tasks.",
+   "what": "An update to ChatGPT for Financial Services featuring GPT-6.3 Astra, a model trained with financial experts for better reasoning and judgment.",
+   "how": [
+    "Scores 50.9% on internal investment banking tasks at lower cost than prior models",
+    "Uses a new financial search index to find details in filings and footnotes",
+    "Adds company screeners, email comparison tools, and updated Office add-ins"
+   ],
+   "why": "Improves automated financial document analysis and data synthesis for banking workflows. Act now if your organization builds financial AI applications.",
+   "label": "act now",
+   "type": "Release",
+   "tags": [
+    "finance",
+    "reasoning",
+    "search"
+   ],
+   "topic": "AI models",
+   "score": 0.6307,
+   "published": "2026-12-22T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "OpenAI",
+     "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "dbd5e947011a",
+   "title": "Self-improving data analytics agents",
+   "hook": "Automated learning loops run between requests to help analytics agents learn from past queries and session logs.",
+   "what": "A method using nightly and weekly automations to update an agent's context layer based on query history and failed sessions.",
+   "how": [
+    "Nightly jobs filter and score successful queries to build a searchable library of reusable patterns",
+    "Weekly jobs analyze session logs to find recurring errors and propose focused fixes via pull requests",
+    "Artifacts must be actionable, generalizable, and non-obvious to avoid wasting tokens or misdirecting the agent"
+   ],
+   "why": "Improves hard question accuracy without slowing response times, showing how to scale agent memory beyond static catalogs. Act now.",
+   "label": "act now",
+   "type": "Technique",
+   "tags": [
+    "agents",
+    "llm",
+    "analytics"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6201,
+   "published": "2026-12-22T16:00:00+00:00",
+   "sources": [
+    {
+     "name": "GitHub Blog AI",
+     "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "48726dc5ac03",
+   "title": "FARM for compiler testing",
+   "hook": "Decoupled CPU co-allocation lets LLM coding agents find compiler bugs at lower cost.",
+   "what": "A compiler-testing framework that solves the throughput paradox where cheap CPU offloading causes agent validity to collapse.",
+   "how": [
+    "Uses soft-doubling Thompson Sampling and validity-gated scheduling",
+    "Applies event-triggered builder callbacks and four-level lazy online deduplication",
+    "Cuts per-run LLM cost by 42 to 47 percent compared to standalone Claude Code"
+   ],
+   "why": "Relevant if you build automated testing pipelines or use LLM agents for code validation in regulated environments. Act now.",
+   "label": "act now",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "testing",
+    "compilers"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5946,
+   "published": "2026-12-22T18:56:53+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.37731v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "af37927c0c7a",
+   "title": "WorkX hybrid desktop agent",
+   "hook": "WorkX combines local and cloud models to cut API costs while maintaining privacy on complex tasks.",
+   "what": "A desktop agent that routes tasks to on-device or cloud models based on reasoning complexity.",
+   "how": [
+    "Selects a model at each turn using reasoning complexity and anticipated tool use",
+    "Maintains model-specific contexts over a shared execution history",
+    "Uses mixed-precision quantization, speculative decoding, state caching, and thermal control for speed"
+   ],
+   "why": "Reduces cloud token consumption by 42.61% and API charges by 38.05%, with a minor drop in task performance. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "privacy",
+    "inference"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.8285,
+   "published": "2026-12-21T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.36899"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.36899"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.36899v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "4d6e97a403fd",
+   "title": "Looping improves LLM self-assessment",
+   "hook": "More recurrent compute in looped large language models improves accuracy and reduces confidence in wrong answers.",
+   "what": "A study investigates self-assessment in looped large language models by comparing recurrent depth against explicit reasoning effort across six benchmarks.",
+   "how": [
+    "More recurrent computation improves accuracy and lowers confidence mainly on incorrect responses",
+    "Extending explicit reasoning raises confidence on both correct and incorrect responses",
+    "Allocating extra compute to recurrence is generally more cost-effective than explicit reasoning"
+   ],
+   "why": "Relevant if you build trustworthy AI systems and need reliable model uncertainty estimates. Watch, as this is early benchmark research.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "llms",
+    "evaluation",
+    "reasoning"
+   ],
+   "topic": "AI models",
+   "score": 0.7815,
+   "published": "2026-12-21T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.36998"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.36998"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.36998v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "a3020c32e904",
+   "title": "Developer churn from Claude",
+   "hook": "Some developers are dropping personal Claude subscriptions over anti-developer behavior.",
+   "what": "A discussion on whether personal subscription cancellations will affect corporate usage or prompt developers to try other tools.",
+   "how": [
+    "Users cancel personal subscriptions due to perceived anti-developer behavior",
+    "Enterprise revenue relies heavily on API consumption",
+    "Developers consider switching to tools like Neon or Astra"
+   ],
+   "why": "Highlights potential shifts in developer preferences for AI tools at work. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "llm",
+    "developers"
+   ],
+   "topic": "AI models",
+   "score": 0.7798,
+   "published": "2026-12-22T18:13:58+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51010756"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "571c10a57c86",
+   "title": "AI-IAM for agents",
+   "hook": "Manage human logins and AI agent permissions in one self-hosted auth center.",
+   "what": "A self-hosted, multi-tenant identity and gateway governance platform built with Java 17 and Spring Boot 3.5 for humans and AI agents.",
+   "how": [
+    "Isolates audiences so portal tokens cannot access AI or MCP gateways",
+    "Treats AI agents as first-class principals with max scope caps",
+    "Exchanges tokens to intersect requested scopes with live RBAC"
+   ],
+   "why": "Brings strict least-privilege access control to internal agent apps. Watch if your team builds enterprise agents with custom IAM needs.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "iam",
+    "agents",
+    "security"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7777,
+   "published": "2026-12-23T09:01:02+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/huizhi-ai/AI-IAM"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "18e547b64e3d",
+   "title": "AlienLab benchmark for AI scientists",
+   "hook": "Agents run 3D lab experiments to discover counterfactual scientific laws hidden in the environment.",
+   "what": "A benchmark evaluating if AI agents can discover new laws by operating instruments and observing visual outcomes.",
+   "how": [
+    "Agents run experiments in 348 ray-traced 3D laboratories covering physics, chemistry, biology, and earth science",
+    "Instances replace real-world laws with alien laws new to the agent",
+    "Discovery requires hypotheses to predict held-out tests and match experimental results"
+   ],
+   "why": "Highlights current limits of open-weight models versus proprietary systems in visual and experimental reasoning for scientific agents. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "benchmark",
+    "agents",
+    "science"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7684,
+   "published": "2026-12-21T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.37602"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.37602"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.37602v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "89ef39eb0c8b",
+   "title": "Mistral Discovery launched for science",
+   "hook": "Mistral formed a research team to build open AI models and physics simulation tools for scientists.",
+   "what": "Mistral Discovery is a new research team focused on scientific workflows, physical simulations, and open-weight AI models.",
+   "how": [
+    "Combines domain scientists, AI researchers, and engineers to tackle fundamental problems",
+    "Builds simulation methods for physical systems from quantum matter to macroscopic molecules",
+    "Releases methodologies, datasets, and thinking traces so researchers can reproduce results"
+   ],
+   "why": "Relevant if you use open-weight models for drug discovery or molecular dynamics. Watch as these open tools and models become available.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "models",
+    "simulation",
+    "drug-discovery"
+   ],
+   "topic": "AI models",
+   "score": 0.7341,
+   "published": "2026-12-22T15:58:09+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://mistral.ai/news/mistral-discovery/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=51008586"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "435cfa37596f",
+   "title": "LLM uncertainty in strategic games",
+   "hook": "An LLM's self-consistency can predict strategic decisions and whether players reach a Nash equilibrium.",
+   "what": "Researchers evaluated uncertainty quantification methods using self-consistency, reflexive assessment, and token probabilities across nine game families and five open-weight models.",
+   "how": [
+    "Self-consistency in strategy space predicts best responses with a mean AUROC of 0.89",
+    "It predicts Nash equilibrium achievement with a mean AUROC of 0.81 in single-turn games",
+    "In common-value auctions, uninformed bidders exhibit higher self-consistency than informed bidders"
+   ],
+   "why": "Relevant if you build multi-agent systems where LLMs negotiate or compete. Shows uncertainty signals rationality, but high certainty does not mean better information. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "uncertainty",
+    "agents",
+    "evaluation"
+   ],
+   "topic": "AI models",
+   "score": 0.5938,
+   "published": "2026-12-22T18:24:47+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.37656v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "fd5f2c7ab38b",
+   "title": "PurpAgent for secure coding",
+   "hook": "Integrate security reasoning into coding agents to fix vulnerabilities while keeping code functional.",
+   "what": "A harness and model that translate repository evidence into explicit security obligations to guide verification and repair.",
+   "how": [
+    "Translate repository evidence into explicit security obligations for verification",
+    "Apply mutual supervised fine-tuning on synthesized coding and security trajectories",
+    "Guide the coding agent trajectory to repair security flaws"
+   ],
+   "why": "Relevant if you build internal coding assistants or agents that write software, ensuring they do not introduce vulnerabilities. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "security",
+    "llm"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5937,
+   "published": "2026-12-22T18:21:19+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.37651v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "12b229bd6784",
+   "title": "Micro1 acquires OpenHands for data",
+   "hook": "Micro1 bought OpenHands for over $100M, driven by the immense value of real agent run data.",
+   "what": "An acquisition of the open source coding agent OpenHands, highlighting the exploding market for whole-company workflow data to train AI models.",
+   "how": [
+    "Micro1 acquired OpenHands for over $100M including retention packages",
+    "Real agent runs are used to build training environments and evals",
+    "Startups license git history, PR reviews, and internal records to AI labs"
+   ],
+   "why": "Demonstrates that training data from real workflows is a major commercial asset. Skip if you build standard ML models; watch if you train agents on internal data.",
+   "label": "skip",
+   "type": "News",
+   "tags": [
+    "agents",
+    "data",
+    "acquisition"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6574,
+   "published": "2026-12-23T07:44:11+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/ainews-openhands-micro1/"
+    }
+   ],
+   "model": "gemini"
+  }
+ ]
+}

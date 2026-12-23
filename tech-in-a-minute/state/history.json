@@ -338,7 +338,22 @@
 "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day": "2026-12-22",
 "https://arxiv.org/abs/2612.34071": "2026-12-22",
 "https://arxiv.org/abs/2612.35476": "2026-12-22",
-"https://arxiv.org/abs/2612.35473": "2026-12-22"
+"https://arxiv.org/abs/2612.35473": "2026-12-22",
+"https://arxiv.org/abs/2612.36899": "2026-12-23",
+"https://github.com/xuliang2024/lowb": "2026-12-23",
+"https://arxiv.org/abs/2612.36998": "2026-12-23",
+"https://arxiv.org/abs/2612.37744": "2026-12-23",
+"https://news.ycombinator.com/item?id=51010756": "2026-12-23",
+"https://github.com/huizhi-ai/AI-IAM": "2026-12-23",
+"https://arxiv.org/abs/2612.37602": "2026-12-23",
+"https://mistral.ai/news/mistral-discovery": "2026-12-23",
+"https://claude.com/changelog/claude-opus-5-6-data-retention": "2026-12-23",
+"https://latent.space/p/ainews-openhands-micro1": "2026-12-23",
+"https://openai.com/index/chatgpt-financial-services-updates": "2026-12-23",
+"https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream": "2026-12-23",
+"https://arxiv.org/abs/2612.37731": "2026-12-23",
+"https://arxiv.org/abs/2612.37656": "2026-12-23",
+"https://arxiv.org/abs/2612.37651": "2026-12-23"
 },
 "titles": [
 [
@@ -1656,6 +1671,66 @@
 [
 "Multi-Agent Negotiation: Disentangling Role-Based Social Biases from Incentives in LLMs",
 "2026-12-22"
+],
+[
+"WorkX: A Privacy-first and Cost-efficient AI Assistant",
+"2026-12-23"
+],
+[
+"xuliang2024/lowb: AI \u8ba2\u9605\u5361\u7f51\u6bd4\u4ef7\u3001\u81ea\u52a9\u5c0f\u5e97\u884c\u60c5\u4e0e API \u4e2d\u8f6c\u7ad9\u76d1\u63a7\u96f7\u8fbe\uff08lowb.cc\uff09\uff1a\u805a\u5408 1,400+ \u5361\u7f51/\u53d1\u5361\u7ad9 39,500+ \u5546\u54c1\u62a5\u4ef7\uff0c\u5bf9\u6bd4 ChatGPT Plus/Pro\u3001Claude\u3001Gemini\u3001Grok\u3001Cursor \u6709\u8d27\u6700\u4f4e\u4ef7\u300190 \u5929\u4ef7\u683c\u5386\u53f2\u4e0e 170+ API \u4e2d\u8f6c\u7ad9\u53ef\u7528\u7387\uff0c\u5185\u7f6e AI Agent \u91c7\u8d2d CLI\u3002AI subscription ",
+"2026-12-23"
+],
+[
+"Looping Can Improve LLM Self-Assessment",
+"2026-12-23"
+],
+[
+"Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE",
+"2026-12-23"
+],
+[
+"Ask HN: Are you going to stop using Claude at work?",
+"2026-12-23"
+],
+[
+"huizhi-ai/AI-IAM: Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
+"2026-12-23"
+],
+[
+"AlienLab: Discovering Counterfactual Scientific Laws through Visually Grounded Experimentation",
+"2026-12-23"
+],
+[
+"Mistral Discovery: Frontier AI in the hands of scientists",
+"2026-12-23"
+],
+[
+"Claude Opus 5.6 requires data retention by default",
+"2026-12-23"
+],
+[
+"[AINews] The $100M market for your company's data",
+"2026-12-23"
+],
+[
+"The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+"2026-12-23"
+],
+[
+"What if your data analytics agent can learn in between requests?",
+"2026-12-23"
+],
+[
+"FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+"2026-12-23"
+],
+[
+"Certainly Rational? What LLM Uncertainty Quantification Can Reveal in Strategic Games",
+"2026-12-23"
+],
+[
+"PurpAgent: Integrating Security Reasoning into Coding Agents",
+"2026-12-23"
 ]
 ]
 }
