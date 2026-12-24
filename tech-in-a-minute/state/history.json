@@ -353,7 +353,22 @@
 "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream": "2026-12-23",
 "https://arxiv.org/abs/2612.37731": "2026-12-23",
 "https://arxiv.org/abs/2612.37656": "2026-12-23",
-"https://arxiv.org/abs/2612.37651": "2026-12-23"
+"https://arxiv.org/abs/2612.37651": "2026-12-23",
+"https://github.com/lymvista/DeskDive": "2026-12-24",
+"https://arxiv.org/abs/2612.39625": "2026-12-24",
+"https://github.com/Taichu-AI/ZDTaichu5.1-4B": "2026-12-24",
+"https://news.ycombinator.com/item?id=51019938": "2026-12-24",
+"https://arxiv.org/abs/2612.39200": "2026-12-24",
+"https://github.com/erfanzar/inferrex": "2026-12-24",
+"https://arxiv.org/abs/2612.39766": "2026-12-24",
+"https://arxiv.org/abs/2612.38306": "2026-12-24",
+"https://news.ycombinator.com/item?id=51020354": "2026-12-24",
+"https://notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html": "2026-12-24",
+"https://latent.space/p/ainews-agent-oversight": "2026-12-24",
+"https://openai.com/index/surprising-agent-behavior-in-eim1": "2026-12-24",
+"https://latent.space/p/openai-agentic-modes": "2026-12-24",
+"https://simonwillison.net/2026/Dec/22/llm-anthropic": "2026-12-24",
+"https://arxiv.org/abs/2612.39769": "2026-12-24"
 },
 "titles": [
 [
@@ -1731,6 +1746,66 @@
 [
 "PurpAgent: Integrating Security Reasoning into Coding Agents",
 "2026-12-23"
+],
+[
+"lymvista/DeskDive: Native Rust alternative to OpenAI Skydive (~14-17 MB) for Linux, macOS & Windows. <6 ms capture, instant takeover, zero telemetry, DeepSeek/Ollama/any model + MCP.",
+"2026-12-24"
+],
+[
+"Agent-Venus: Advancing the Capability-Safety Frontier in Efficient Agentic Intelligence",
+"2026-12-24"
+],
+[
+"Taichu-AI/ZDTaichu5.1-4B: ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+"2026-12-24"
+],
+[
+"Tell HN: Claude is stopping my everything",
+"2026-12-24"
+],
+[
+"See2Work: Benchmarking Working Agents in Realistic Visual Workspaces",
+"2026-12-24"
+],
+[
+"Show HN: Inferrax \u2013 Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+"2026-12-24"
+],
+[
+"WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+"2026-12-24"
+],
+[
+"WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+"2026-12-24"
+],
+[
+"Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+"2026-12-24"
+],
+[
+"Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+"2026-12-24"
+],
+[
+"[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+"2026-12-24"
+],
+[
+"A Sonnet for Another Machine",
+"2026-12-24"
+],
+[
+"OpenAI Best Practices for Persistent Mode, Skydive and Dots",
+"2026-12-24"
+],
+[
+"llm-anthropic 0.32",
+"2026-12-24"
+],
+[
+"Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
+"2026-12-24"
 ]
 ]
 }
