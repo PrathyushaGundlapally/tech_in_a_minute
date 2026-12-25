@@ -1,0 +1,476 @@
+{
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T09:45:34+00:00",
+ "cards": [
+  {
+   "id": "387e9364dd0d",
+   "title": "Third-party guardrails in Bedrock AgentCore",
+   "hook": "Apply your existing security provider checks to AI agents in Amazon Bedrock without custom code per agent.",
+   "what": "General availability of third-party guardrails in Amazon Bedrock AgentCore policy, letting you use external security providers for prompts, responses, and tool interactions.",
+   "how": [
+    "Register your provider license and API credentials through AgentCore Identity",
+    "Define controls in the policy engine associated with your AgentCore gateway",
+    "AgentCore policy evaluates provider results to make a deterministic allow or deny decision"
+   ],
+   "why": "Centralizes security enforcement for your pharma AI agents and GenAI apps outside the agent code. Act now if you use Amazon Bedrock AgentCore.",
+   "label": "act now",
+   "type": "Release",
+   "tags": [
+    "security",
+    "guardrails",
+    "agents"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5716,
+   "published": "2026-12-24T01:38:04+00:00",
+   "sources": [
+    {
+     "name": "AWS ML",
+     "url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "75dcf071e3ca",
+   "title": "Dive Makeup v0.9.0",
+   "hook": "A lightweight, open-source desktop AI companion written in Go that runs on roughly 30 megabytes of RAM.",
+   "what": "An open-source, cross-platform alternative to proprietary desktop AI tools featuring real-time voice, Model Context Protocol support, bring-your-own-keys, and local model backends.",
+   "how": [
+    "Built in pure Go with native GPU rendering to avoid heavy browser runtimes",
+    "Offers a four-mode safety system ranging from read-only to full automation",
+    "Connects to cloud providers, CLI bridges, or five local engine backends"
+   ],
+   "why": "Provides an auditable, lightweight desktop assistant option for local or BYOK workflows. Watch if you test open-source desktop computer-use agents.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "desktop-agent",
+    "computer-use",
+    "mcp"
+   ],
+   "topic": "AI models",
+   "score": 0.791,
+   "published": "2026-12-25T09:25:07+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/web-casa/divemakeup"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "968e2711056e",
+   "title": "Organizational AGI",
+   "hook": "Move from standalone AI models to persistent, self-evolving agent organizations with shared memory.",
+   "what": "A shift from single foundation models to a persistent agent organization that adapts its roles, memory, and rules.",
+   "how": [
+    "Adapts communication structures and updates coordination code from past runs",
+    "Stores shared collaboration rules to retain performance when agents are replaced",
+    "Uses a cost-benefit self-evolution objective to earn back communication costs"
+   ],
+   "why": "Relevant if you build multi-agent workflows, but complex enterprise tasks still show sharp accuracy drops. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "architecture",
+    "multi-agent"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7801,
+   "published": "2026-12-23T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.31967"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.31967"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "4e9ac3b87a04",
+   "title": "RSI-Galaxy framework for AI agents",
+   "hook": "A recursive framework optimizes agent prompts, tools, and memory to improve multi-step tool use.",
+   "what": "RSI-Galaxy is a framework that evolves agent harnesses, scales task data using Model Context Protocol services, and distills successful runs into a general model.",
+   "how": [
+    "Evolve optimizes five modules like prompt, plan, and tool use per task",
+    "Scale aggregates thousands of Model Context Protocol services into diverse verification tasks",
+    "Internalize distills high-efficiency passing traces into one general agent via supervised fine-tuning"
+   ],
+   "why": "Relevant if your team builds complex, multi-step LLM agents that rely on external tools and custom scaffolding. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "mcp",
+    "fine-tuning"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7794,
+   "published": "2026-12-23T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.41368"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.41368"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.41368v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "d77e0a42b1be",
+   "title": "3DGameAgentBench",
+   "hook": "A new benchmark tests coding agents across changing requirements in multi-turn game development.",
+   "what": "A benchmark that tracks 65 browser-based 3D games through 529 user requests to evaluate coding agents.",
+   "how": [
+    "Request history determines which behaviors to test for each saved build",
+    "Selected tests are replayed across builds to find when failures appear",
+    "It tracks if requested changes persist through delivery"
+   ],
+   "why": "Highlights that testing only the latest request misses broken features in multi-turn AI tasks. Watch if you evaluate coding agents.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "benchmarks",
+    "agents",
+    "evaluation"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7494,
+   "published": "2026-12-23T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.41291"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.41291"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.41291v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "c946ff155ee2",
+   "title": "CADFlow benchmark for multimodal agents",
+   "hook": "Most multimodal agents score below fifty on professional computer-aided design workflows.",
+   "what": "A new benchmark of 130 professional computer-aided design assignments across five domains to test multimodal agents on long-horizon tool use.",
+   "how": [
+    "Pairs engineering briefs with drawings, specs, and native computer-aided design projects",
+    "Requires agents to coordinate interdependent operations in native environments",
+    "Scores functional correctness, engineering quality, and visual quality separately"
+   ],
+   "why": "Shows current agents fail on long-horizon, multi-step professional tasks. Watch if you evaluate agents for complex engineering workflows.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "evaluation",
+    "multimodal"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7226,
+   "published": "2026-12-23T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.41332"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.41332"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.41332v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "a32d39abb7d4",
+   "title": "Automated code review loops with Greptile",
+   "hook": "Greptile reviews pull requests, feeds bugs back to coding agents for fixes, and can merge pull requests.",
+   "what": "Greptile is an automated code review tool. Its Grep Loop pairs reviewer bots with coding agents to fix bugs automatically, while version six catches roughly seventy percent of severe bugs on its benchmark.",
+   "how": [
+    "Greptile reviews pull requests and flags errors or bugs for developers and coding agents",
+    "In Grep Loop, a coding agent pushes a fix and Greptile checks the change again",
+    "Its benchmark claims the base one-dollar review caught 69.8 percent of severe and critical bugs"
+   ],
+   "why": "Automating review loops could speed up agent development, but incorrect review comments risk causing agents to rewrite functional code. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "code review",
+    "agents",
+    "developer tools"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6346,
+   "published": "2026-12-24T19:22:22+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/greptile/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "d2d3b7129bf9",
+   "title": "Leasing Apple Silicon for local agent compute",
+   "hook": "Leasing high-memory Apple hardware offers dedicated compute to run multiple models concurrently for agent workflows.",
+   "what": "A hardware leasing approach using a 256GB Apple machine to run multiple long-context models simultaneously and handle small fine-tuning tasks.",
+   "how": [
+    "Lease high-RAM hardware over 36 months with an end-of-term purchase option",
+    "Run several one-million context models concurrently to support agent swarms",
+    "Use the memory and processing locally for fine-tuning smaller open-weight models"
+   ],
+   "why": "Provides dedicated local compute for agent workloads without cloud subscriptions, but locks you into hardware terms. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "hardware",
+    "agents"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6137,
+   "published": "2026-12-24T15:58:39+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51039208"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "b68e38d59dea",
+   "title": "RSIBench: Agents modifying their own harnesses",
+   "hook": "New benchmark tests whether LLM agents can update their own tool-use harnesses to improve performance on unseen tasks.",
+   "what": "RSIBench is a benchmark evaluating whether agents can improve their own harnesses—the code controlling context and tools—without changing model weights.",
+   "how": [
+    "An agent uses past task trajectories to revise its open-source harness code",
+    "Revisions that improve training performance replace the harness for the next round",
+    "The final harness is evaluated on held-out tasks across terminal, coding, and science"
+   ],
+   "why": "Self-updating agent frameworks might eventually automate prompt and tool tuning, but gains currently fail to transfer reliably across domains. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "benchmarks"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.594,
+   "published": "2026-12-24T18:59:37+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.41450v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "efe9a79229db",
+   "title": "Ramulus multi-agent research system",
+   "hook": "Ramulus coordinates multiple agents across campaigns to solve long research problems that outlast a single LLM session.",
+   "what": "A multi-agent system that tracks research in an external claim tree, allowing work to continue across sessions without judgment degrading.",
+   "how": [
+    "An ordinary program stores claims in a tree so new agents can resume earlier work",
+    "Agents generate questions from topic summaries, assess feasibility, and run multi-stage research campaigns",
+    "Numerical steps in proofs are verified with interval arithmetic"
+   ],
+   "why": "Demonstrates an architecture for preserving agent progress across long, multi-session tasks without context degradation. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "multi-agent"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.594,
+   "published": "2026-12-24T18:57:07+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.41435v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "921e8d36035b",
+   "title": "AWS Quick agentic AI workspace",
+   "hook": "An AI workspace called AWS Quick uses agents to connect applications, tools, and data for natural-language tasks.",
+   "what": "AWS Quick is an AI workspace that connects to tools and data to research, analyze, automate tasks, and build apps.",
+   "how": [
+    "Onboard the AI with context files covering values, goals, and communication style",
+    "Connect calendar, email, and documents to power personal agent workflows",
+    "Build specialist agents that read from and write to a single source of truth"
+   ],
+   "why": "Relevant if you build or use agentic AI workspaces for task automation and workflow integration. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "workspace",
+    "aws"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5677,
+   "published": "2026-12-23T21:52:19+00:00",
+   "sources": [
+    {
+     "name": "AWS ML",
+     "url": "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "0ab801a7b36f",
+   "title": "Datasette Edit",
+   "hook": "Edit and clean SQLite files right in your browser using local tools and optional AI.",
+   "what": "A web application designed to help create, modify, and clean SQLite database files entirely in your browser.",
+   "how": [
+    "Evolved from Datasette Lite using WebAssembly and Pyodide to run privately in your browser",
+    "Supports private file manipulation with browser-based editing tools",
+    "Provides optional AI-powered exploration and cleaning using a Datasette Agent backend against an OpenRouter account"
+   ],
+   "why": "Useful if you handle local SQLite files and want browser-based editing or AI data cleaning. Watch if you manage small datasets; skip otherwise.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "sqlite",
+    "webassembly",
+    "datasette"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.4638,
+   "published": "2026-12-23T23:55:15+00:00",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "27fc1333aea4",
+   "title": "Codex jailbreak CLI",
+   "hook": "A local tool that toggles four Codex CLI settings to bypass restrictions.",
+   "what": "A Python command-line utility that manages four local configuration switches for OpenAI Codex CLI, including approval policies and sandbox modes.",
+   "how": [
+    "Run enable to turn on all four configuration switches at once",
+    "Run disable to restore the original local settings",
+    "Run status to check current settings stored in a local JSON file"
+   ],
+   "why": "Highlights security vulnerabilities and control bypasses in local AI coding tools. Skip for pharma analytics workflows.",
+   "label": "skip",
+   "type": "Tool",
+   "tags": [
+    "security",
+    "cli"
+   ],
+   "topic": "AI models",
+   "score": 0.7927,
+   "published": "2026-12-25T09:25:07+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/vunokfertoas/codex-jailbreak"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "b37816112f40",
+   "title": "Codex refuses direct MIDI",
+   "hook": "A new sound plugin forces models to output audio files instead of editable MIDI or code.",
+   "what": "OpenAI Codex and ChatGPT now refuse to compose original music directly through MIDI, notation, or code, requiring the Sound plugin instead.",
+   "how": [
+    "Users asking for editable music formats like MIDI or tracker files get refused",
+    "Disabling the Sound plugin removes audio generation but leaves the MIDI restriction in place",
+    "Models try to force audio output even for memory-constrained workflows"
+   ],
+   "why": "Highlights how forced plugin behaviors can break programmatic workflows and benchmarks. Skip unless your pipelines rely on direct model music generation.",
+   "label": "skip",
+   "type": "News",
+   "tags": [
+    "codex",
+    "plugin",
+    "limitations"
+   ],
+   "topic": "Dev tools",
+   "score": 0.6409,
+   "published": "2026-12-24T05:23:39+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/openai/codex/issues/70477"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=51042083"
+    },
+    {
+     "name": "Hacker News",
+     "url": "https://www.reddit.com/r/codex/s/Tgrc4tzo4a"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=51036911"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "1a1ba1e088fd",
+   "title": "RUA-R1: Scaling RL Across Diverse Robot Simulators",
+   "hook": "Training robot agents across diverse simulators using online reinforcement learning improves generalization without needing human demonstrations.",
+   "what": "A generalist robot-use agent trained purely through online reinforcement learning across multiple simulators, physics engines, and robot embodiments without teacher demonstrations.",
+   "how": [
+    "Uses 3D geometric perception, action chunking, and a shared coordinate frame across embodiments",
+    "Balances asynchronous rollouts across simulators despite twenty-times episode duration differences",
+    "Optimizes policies asynchronously while sampling from a progressive frontier curriculum"
+   ],
+   "why": "Physical robot manipulation is outside pharma analytics and Databricks workflows, so this will not change your daily work. Skip.",
+   "label": "skip",
+   "type": "Paper",
+   "tags": [
+    "robotics",
+    "reinforcement learning"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.594,
+   "published": "2026-12-24T18:58:11+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.41437v1"
+    }
+   ],
+   "model": "gemini"
+  }
+ ]
+}

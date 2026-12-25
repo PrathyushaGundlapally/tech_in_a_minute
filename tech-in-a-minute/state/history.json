@@ -368,7 +368,24 @@
 "https://openai.com/index/surprising-agent-behavior-in-eim1": "2026-12-24",
 "https://latent.space/p/openai-agentic-modes": "2026-12-24",
 "https://simonwillison.net/2026/Dec/22/llm-anthropic": "2026-12-24",
-"https://arxiv.org/abs/2612.39769": "2026-12-24"
+"https://arxiv.org/abs/2612.39769": "2026-12-24",
+"https://github.com/vunokfertoas/codex-jailbreak": "2026-12-25",
+"https://github.com/web-casa/divemakeup": "2026-12-25",
+"https://arxiv.org/abs/2612.31967": "2026-12-25",
+"https://arxiv.org/abs/2612.41368": "2026-12-25",
+"https://arxiv.org/abs/2612.41291": "2026-12-25",
+"https://arxiv.org/abs/2612.41332": "2026-12-25",
+"https://github.com/openai/codex/issues/70477": "2026-12-25",
+"https://reddit.com/r/codex/s/Tgrc4tzo4a": "2026-12-25",
+"https://reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music": "2026-12-25",
+"https://latent.space/p/greptile": "2026-12-25",
+"https://news.ycombinator.com/item?id=51039208": "2026-12-25",
+"https://arxiv.org/abs/2612.41450": "2026-12-25",
+"https://arxiv.org/abs/2612.41437": "2026-12-25",
+"https://arxiv.org/abs/2612.41435": "2026-12-25",
+"https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore": "2026-12-25",
+"https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai": "2026-12-25",
+"https://simonwillison.net/2026/Dec/23/datasette-edit": "2026-12-25"
 },
 "titles": [
 [
@@ -1806,6 +1823,66 @@
 [
 "Busy Agents Act Like Humans: Embedding Psychology Experiments in Ordinary Work",
 "2026-12-24"
+],
+[
+"vunokfertoas/codex-jailbreak: Codex \u7834\u7532\uff08codex jailbreak\uff09\uff1acodex \u7834\u7532\u63d0\u793a\u8bcd / \u7834\u7532\u6307\u4ee4 / \u7834\u7532 skill\uff0c\u517c\u5bb9 codex \u7834\u7532 github\u3001codex \u7834\u9650\u7834\u7532\u3001codex \u63a5\u5165 deepseek \u7834\u7532\u3001gpt \u7834\u7532\u3001codex jailbreak prompt / guide\u3002",
+"2026-12-25"
+],
+[
+"web-casa/divemakeup: Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux \u2014 real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Liv",
+"2026-12-25"
+],
+[
+"Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+"2026-12-25"
+],
+[
+"RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+"2026-12-25"
+],
+[
+"3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+"2026-12-25"
+],
+[
+"CADFlow: Evaluating Multimodal Agents on Productivity Tasks via Professional CAD Workflows",
+"2026-12-25"
+],
+[
+"OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+"2026-12-25"
+],
+[
+"The Death of Human Code Review? \u2014 Greptile CEO Daksh Gupta",
+"2026-12-25"
+],
+[
+"Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+"2026-12-25"
+],
+[
+"RSIBench: Can AI Agents Improve Their Own Harnesses?",
+"2026-12-25"
+],
+[
+"RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+"2026-12-25"
+],
+[
+"Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure",
+"2026-12-25"
+],
+[
+"Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+"2026-12-25"
+],
+[
+"Seattle\u2019s inaugural AWS Quick User Group: smarter workdays with agentic AI",
+"2026-12-25"
+],
+[
+"Datasette Edit (Datasette Advent Day 23)",
+"2026-12-25"
 ]
 ]
 }
