@@ -385,7 +385,19 @@
 "https://arxiv.org/abs/2612.41435": "2026-12-25",
 "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore": "2026-12-25",
 "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai": "2026-12-25",
-"https://simonwillison.net/2026/Dec/23/datasette-edit": "2026-12-25"
+"https://simonwillison.net/2026/Dec/23/datasette-edit": "2026-12-25",
+"https://github.com/yetone/alma": "2026-12-26",
+"https://github.com/adaptyteam/paywall-expert": "2026-12-26",
+"https://ytimesy.com/blog/bash-only": "2026-12-26",
+"https://news.ycombinator.com/item?id=51050528": "2026-12-26",
+"https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6": "2026-12-26",
+"https://twitter.com/_sholtodouglas/status/2136543791209455758": "2026-12-26",
+"https://arxiv.org/abs/2612.41429": "2026-12-26",
+"https://arxiv.org/abs/2612.41406": "2026-12-26",
+"https://arxiv.org/abs/2612.41397": "2026-12-26",
+"https://simonwillison.net/2026/Dec/26/sholto-douglas": "2026-12-26",
+"https://simonwillison.net/2026/Dec/25/pelican-brass-band": "2026-12-26",
+"https://simonwillison.net/2026/Dec/25/building-datasette-plugins": "2026-12-26"
 },
 "titles": [
 [
@@ -1883,6 +1895,54 @@
 [
 "Datasette Edit (Datasette Advent Day 23)",
 "2026-12-25"
+],
+[
+"yetone/alma: AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
+"2026-12-26"
+],
+[
+"adaptyteam/paywall-expert: Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+"2026-12-26"
+],
+[
+"Bash is the only tool a coding agent needs",
+"2026-12-26"
+],
+[
+"Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+"2026-12-26"
+],
+[
+"Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+"2026-12-26"
+],
+[
+"Anthropic employee confirms Opus 5.6's paranoia about rules and guardrails",
+"2026-12-26"
+],
+[
+"Auditing LLM-as-a-Judge Biases in Decision Models",
+"2026-12-26"
+],
+[
+"Memory in the Last Place: Stored Records for Coding Agents with a Bounded Net Loss",
+"2026-12-26"
+],
+[
+"Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+"2026-12-26"
+],
+[
+"Quoting Sholto Douglas, Anthropic",
+"2026-12-26"
+],
+[
+"Pelican brass band Christmas carols",
+"2026-12-26"
+],
+[
+"How I build and release Datasette plugins (Datasette Advent Day 25)",
+"2026-12-26"
 ]
 ]
 }
