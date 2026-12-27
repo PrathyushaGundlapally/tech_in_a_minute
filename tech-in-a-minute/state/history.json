@@ -397,7 +397,13 @@
 "https://arxiv.org/abs/2612.41397": "2026-12-26",
 "https://simonwillison.net/2026/Dec/26/sholto-douglas": "2026-12-26",
 "https://simonwillison.net/2026/Dec/25/pelican-brass-band": "2026-12-26",
-"https://simonwillison.net/2026/Dec/25/building-datasette-plugins": "2026-12-26"
+"https://simonwillison.net/2026/Dec/25/building-datasette-plugins": "2026-12-26",
+"https://github.com/context-dot-dev/blood-browser": "2026-12-27",
+"https://github.com/pingdotgg/t3os": "2026-12-27",
+"https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna": "2026-12-27",
+"https://latent.space/p/goodfire-2": "2026-12-27",
+"https://news.ycombinator.com/item?id=51063238": "2026-12-27",
+"https://news.ycombinator.com/item?id=51061881": "2026-12-27"
 },
 "titles": [
 [
@@ -1943,6 +1949,30 @@
 [
 "How I build and release Datasette plugins (Datasette Advent Day 25)",
 "2026-12-26"
+],
+[
+"context-dot-dev/blood-browser: A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+"2026-12-27"
+],
+[
+"pingdotgg/t3os: An OS for your agents. Pretty sloppy. Early alpha. Be careful.",
+"2026-12-27"
+],
+[
+"Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+"2026-12-27"
+],
+[
+"Do AI Models Know When They\u2019re Cheating? \u2014 Daniel Balsam, Goodfire CTO",
+"2026-12-27"
+],
+[
+"Ask HN: What is with the whole stop reading code posts?",
+"2026-12-27"
+],
+[
+"Tell HN: Everyone is building something and no one is using anything",
+"2026-12-27"
 ]
 ]
 }
