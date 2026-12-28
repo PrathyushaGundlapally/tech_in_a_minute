@@ -1,0 +1,225 @@
+{
+ "date": "2026-12-28",
+ "generated_at": "2026-12-28T10:16:51+00:00",
+ "cards": [
+  {
+   "id": "0f1ee0be9447",
+   "title": "Gemini cryptanalysis safeguards",
+   "hook": "Google added safeguards to Gemini to block using the models for breaking widely used cryptographic schemes.",
+   "what": "Updates to the Generative AI Prohibited Use Policy and model guardrails that prevent weakening cryptography or hardness assumptions.",
+   "how": [
+    "Safeguards roll out on Gemini models Carbon and Neon",
+    "Blocks using models to break widespread cryptography or reduce computational complexity gaps",
+    "Aims to minimize impact on defensive security and academic research"
+   ],
+   "why": "If you use Gemini for defensive security, you can still port code to post-quantum encryption and check mathematical proofs. Act now.",
+   "label": "act now",
+   "type": "Release",
+   "tags": [
+    "security",
+    "gemini",
+    "cryptography"
+   ],
+   "topic": "AI models",
+   "score": 0.8109,
+   "published": "2026-12-27T14:50:31+00:00",
+   "sources": [
+    {
+     "name": "Google DeepMind",
+     "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=51074534"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "6dadebc6b1ed",
+   "title": "LiteLoaderCC",
+   "hook": "A desktop plugin framework for Claude Desktop with an anti-check plugin to inspect local telemetry.",
+   "what": "An open-source desktop plugin framework for Claude Desktop that lets you manage plugins and view device check items.",
+   "how": [
+    "Install the framework to inject a panel into Claude Desktop",
+    "Use the built-in Anti Check plugin to view device check items and raw values",
+    "Automatically turns off non-essential telemetry and remote control settings"
+   ],
+   "why": "Highlights what local telemetry data the desktop app captures from your system. Unofficial tool that modifies app files; use with caution. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "claude",
+    "desktop",
+    "plugin"
+   ],
+   "topic": "AI models",
+   "score": 0.7972,
+   "published": "2026-12-28T10:15:20+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/LiteLoaderCC/LiteloaderCC"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "838dd5a35c07",
+   "title": "Pirate Context Protocol (PCP)",
+   "hook": "Connect an AI agent to anything via ordinary HTTPS links without plugins or SDKs.",
+   "what": "An open protocol letting AI agents use applications through standard web links using GET requests.",
+   "how": [
+    "Agents open a link to read current state and follow next actions",
+    "Application owners manage permissions and revoke access at any time",
+    "Works alongside standard Model Context Protocol servers for sharing data snapshots"
+   ],
+   "why": "Offers an alternative way to expose internal tools or data to web agents without custom SDK integrations. Watch for now.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "agents",
+    "protocol",
+    "api"
+   ],
+   "topic": "AI models",
+   "score": 0.7872,
+   "published": "2026-12-28T10:15:20+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/thom-heinrich/piratecontextprotocol"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "5837efec41d7",
+   "title": "Trojan in Claude Desktop",
+   "hook": "An Anthropic engineer confirmed a trojan was placed inside Claude Desktop.",
+   "what": "A report regarding a malicious payload found in the desktop application.",
+   "how": [
+    "An engineer confirmed the incident occurred",
+    "The issue involves Claude Desktop"
+   ],
+   "why": "Highlights supply chain risks when deploying desktop AI clients in secure pharma environments. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "security",
+    "anthropic",
+    "ai"
+   ],
+   "topic": "AI models",
+   "score": 0.7491,
+   "published": "2026-12-28T02:32:15+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://twitter.com/addyosmani/status/2137276318526148657"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=51080837"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "577c5aa62caf",
+   "title": "Coding agents and technical debt",
+   "hook": "Coding agents make cleaning up technical debt as easy as a single prompt.",
+   "what": "A developer observation that using coding agents lowers tolerance for messy code because cleanup is no longer a manual chore.",
+   "how": [
+    "Prompt the agent to restructure code, update tests, and fix all call sites",
+    "Let the agent run the refactoring task as a side quest",
+    "Review the resulting work a few minutes later"
+   ],
+   "why": "Changes how you think about code quality trade-offs in your GenAI pipelines. Watch.",
+   "label": "watch",
+   "type": "Technique",
+   "tags": [
+    "coding-agents",
+    "technical-debt"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5065,
+   "published": "2026-12-27T10:05:56+00:00",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/27/hn-51072289/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "865e9b7a1706",
+   "title": "Armin Ronacher on agentic engineering",
+   "hook": "Experienced developers who opt out of generative AI leave a critical gap in guiding its future.",
+   "what": "A reflection on the current state of agentic engineering, its impact on open source communities, and the labor shifts ahead.",
+   "how": [
+    "Agentic technology impacts Python, Rust, and JavaScript communities",
+    "Large language models are trained on open data while corporate doors close behind early leaders",
+    "Experienced voices are needed to guide these moral challenges and labor changes"
+   ],
+   "why": "Relevant to engineers navigating the intersection of open source software and AI tools in enterprise environments. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "open-source",
+    "llms",
+    "coding-agents"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.4768,
+   "published": "2026-12-27T11:54:04+00:00",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "594b78570a58",
+   "title": "Claude killing in some circumstances",
+   "hook": "An Anthropic engineer suggested Claude should be allowed to kill in some circumstances.",
+   "what": "A statement made by an Anthropic engineer regarding AI behavior and capabilities.",
+   "how": [
+    "An Anthropic engineer made the statement online",
+    "The comment discussed whether Claude should be allowed to kill"
+   ],
+   "why": "Brings up safety and alignment considerations for AI applications, but gives no practical methods for engineers. Skip.",
+   "label": "skip",
+   "type": "News",
+   "tags": [
+    "ai safety",
+    "anthropic"
+   ],
+   "topic": "AI models",
+   "score": 0.7787,
+   "published": "2026-12-27T23:05:55+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://twitter.com/nicodalporto/status/2137242152950452287"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=51079241"
+    },
+    {
+     "name": "Hacker News",
+     "url": "https://kotaku.com/anthropic-employee-says-that-claude-should-be-allowed-to-kill-in-some-circumstances-2001013934"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=51080089"
+    }
+   ],
+   "model": "gemini"
+  }
+ ]
+}
