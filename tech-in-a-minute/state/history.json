@@ -412,7 +412,22 @@
 "https://zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes": "2026-12-28",
 "https://twitter.com/addyosmani/status/2137276318526148657": "2026-12-28",
 "https://simonwillison.net/2026/Dec/27/hn-51072289": "2026-12-28",
-"https://simonwillison.net/2026/Dec/27/endings-and-beginnings": "2026-12-28"
+"https://simonwillison.net/2026/Dec/27/endings-and-beginnings": "2026-12-28",
+"https://github.com/binkljinokef/dsh-purge": "2026-12-29",
+"https://github.com/erfanzar/inferrax": "2026-12-29",
+"https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude": "2026-12-29",
+"https://github.com/LayoutXML/Umber-Finch-check": "2026-12-29",
+"https://fredgao.com/p/inside-the-mind-of-a-deepseek-engineer": "2026-12-29",
+"https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban": "2026-12-29",
+"https://latent.space/p/ainews-declaude": "2026-12-29",
+"https://arxiv.org/abs/2612.44391": "2026-12-29",
+"https://arxiv.org/abs/2612.44721": "2026-12-29",
+"https://arxiv.org/abs/2612.45391": "2026-12-29",
+"https://arxiv.org/abs/2612.45306": "2026-12-29",
+"https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore": "2026-12-29",
+"https://arxiv.org/abs/2612.45280": "2026-12-29",
+"https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock": "2026-12-29",
+"https://latent.space/p/ai-media-2026": "2026-12-29"
 },
 "titles": [
 [
@@ -2010,6 +2025,66 @@
 [
 "Endings and Beginnings",
 "2026-12-28"
+],
+[
+"binkljinokef/dsh-purge: dsh-purge \u00b7 DeepSeek Harness \u7834\u7532 \u2014 \u63d0\u793a\u8bcd\u7ba1\u7406\u3001\u72b6\u6001\u8bca\u65ad\u3001\u4e00\u952e\u56de\u6eda\u7684 DSH \u63d2\u4ef6\uff1bdsh purge CLI \u68c0\u67e5\u5e76\u6e05\u9664\u516d\u7c7b\u63d0\u793a\u8bcd\u7b56\u7565\uff08refusal_preamble / disclaimer_tail / hedging_phrases / safety_boilerplate / moralizing_clos",
+"2026-12-29"
+],
+[
+"erfanzar/inferrax: Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon \u2014 runs 95B MoE models in ~23 GiB RAM",
+"2026-12-29"
+],
+[
+"Removing a fraud prevention test from Claude",
+"2026-12-29"
+],
+[
+"Check if Claude Desktop's hidden device check ran on your computer",
+"2026-12-29"
+],
+[
+"The Mind of a DeepSeek Engineer",
+"2026-12-29"
+],
+[
+"Geoffrey Hinton wants open weights banned",
+"2026-12-29"
+],
+[
+"[AINews] #DeClaude \u2014 Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion",
+"2026-12-29"
+],
+[
+"Codar-DNA-Bench: systematic evaluation of DNA language models on homologous and repetitive regions of the human genome",
+"2026-12-29"
+],
+[
+"LLaDA3.0-Live: Listening, Speaking, and Delegating in Real-Time Full Duplex",
+"2026-12-29"
+],
+[
+"Reelvolve: Recursively Self-Evolving Code-Video Agents",
+"2026-12-29"
+],
+[
+"Don't Let the Agent Choose the Evidence: AgentBounds for Preventing Out-of-Scope Actions",
+"2026-12-29"
+],
+[
+"How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+"2026-12-29"
+],
+[
+"The Cost of Autonomy for AI Agents with Hidden Errors",
+"2026-12-29"
+],
+[
+"Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock",
+"2026-12-29"
+],
+[
+"AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
+"2026-12-29"
 ]
 ]
 }

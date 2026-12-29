@@ -1,0 +1,463 @@
+{
+ "date": "2026-12-29",
+ "generated_at": "2026-12-29T10:01:55+00:00",
+ "cards": [
+  {
+   "id": "27e5dd0797f3",
+   "title": "Identity-aware MCP gateway at WEX",
+   "hook": "WEX routes thousands of employee and AI agent tool calls through one shared identity-aware gateway.",
+   "what": "A shared Model Context Protocol gateway built on Amazon Bedrock AgentCore that authenticates callers, enforces policies, and propagates user identities.",
+   "how": [
+    "Inbound requests carry an Okta enterprise identity via custom JSON Web Tokens",
+    "AgentCore identity and token exchange handle downstream credentials for each user",
+    "Cedar policies evaluate every tool call outside the agent code"
+   ],
+   "why": "Shows how regulated teams can govern agent tool calls and propagate user permissions without shared service accounts. Act now if building enterprise agents.",
+   "label": "act now",
+   "type": "Technique",
+   "tags": [
+    "agents",
+    "mcp",
+    "security"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5919,
+   "published": "2026-12-28T18:05:17+00:00",
+   "sources": [
+    {
+     "name": "AWS ML",
+     "url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "1f46dd6467ef",
+   "title": "The Cost of Autonomy for AI Agents",
+   "hook": "Agents making decisions need a budget for harm, but hard tasks break fixed confidence rules.",
+   "what": "A study on how autonomous AI agents can guarantee that the total harm of their mistakes stays below a set budget.",
+   "how": [
+    "Steady error rates need only a single initial test if reviewers are always right",
+    "Unpredictable errors require ongoing random audits and a large enough budget",
+    "Sending more decisions to a reviewer kept budget breaches below 5 percent on hard tasks"
+   ],
+   "why": "Matters for data scientists building agents that approve actions without feedback. Use the new rules if tasks get hard. Act now.",
+   "label": "act now",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "evaluation",
+    "safety"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5919,
+   "published": "2026-12-28T18:06:01+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.45280v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "f775a3644901",
+   "title": "Managing foundation model EOL on Bedrock",
+   "hook": "Treat foundation models as versioned components with lifecycles, not fixed dependencies.",
+   "what": "A guide on handling foundation model end-of-life on Amazon Bedrock before deprecation notices force rushed migrations.",
+   "how": [
+    "Monitor the three-state model lifecycle: Active, Legacy, and End-of-Life",
+    "Design workloads to evaluate and switch to alternative models routinely",
+    "Note that deprecation notice periods can be as short as 45 days"
+   ],
+   "why": "Prevents sudden application breaks across multi-region deployments when older models retire. Act now if your workloads use pinned models.",
+   "label": "act now",
+   "type": "Technique",
+   "tags": [
+    "bedrock",
+    "mlops",
+    "governance"
+   ],
+   "topic": "AI models",
+   "score": 0.5896,
+   "published": "2026-12-28T16:30:45+00:00",
+   "sources": [
+    {
+     "name": "AWS ML",
+     "url": "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "2b56bbb76b0c",
+   "title": "Inferrax LLM Engine",
+   "hook": "A Rust and Metal inference engine runs massive MoE models locally on Apple Silicon without Python.",
+   "what": "An independent inference and serving engine for Apple Silicon that supports OpenAI and Anthropic APIs, running large checkpoints like 95B MoE models directly.",
+   "how": [
+    "Runs via Rust and native Metal without Python or llama.cpp dependencies",
+    "Uses bounded selective mixture-of-experts residency to keep macOS swap at zero bytes",
+    "Persists prefix key-value caches to SSD for zero idle RAM footprint across restarts"
+   ],
+   "why": "Allows local execution of massive models on Mac hardware with fast prefix caching for local development or testing. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "inference",
+    "apple-silicon",
+    "rust"
+   ],
+   "topic": "AI models",
+   "score": 0.784,
+   "published": "2026-12-29T09:56:21+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/erfanzar/inferrax"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "6d30b833ec75",
+   "title": "Umber Finch device check checker",
+   "hook": "A python script checks if a hidden device module ran inside Claude Desktop.",
+   "what": "A tool that reads Claude Desktop logs and records to see if a hidden module called Umber Finch collected computer details.",
+   "how": [
+    "Run the python script to search local Claude logs and data folders",
+    "The script checks for specific start lines and saved records",
+    "It outputs how far any device check progressed on your machine"
+   ],
+   "why": "Relevant if you or your team used affected Claude Desktop versions in December 2026. Useful to audit local endpoints. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "security",
+    "audit",
+    "desktop"
+   ],
+   "topic": "AI models",
+   "score": 0.7398,
+   "published": "2026-12-28T20:36:56+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/LayoutXML/Umber-Finch-check"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=51093851"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "eebd76522f50",
+   "title": "DeepSeek engineer year-end essay",
+   "hook": "A DeepSeek kernel engineer reflects on building AI models that render his own expertise obsolete.",
+   "what": "A year-end essay by DeepSeek researcher Liu Shengyu discussing open-source models, the China-US AI race, and recursive self-improvement.",
+   "how": [
+    "Liu argues that recursive self-improvement will gradually remove humans from the AI development process",
+    "He warns that closed-source technological monopolies could usher in a dystopian society",
+    "He chooses to stay at DeepSeek to help improve ordinary people's quality of life"
+   ],
+   "why": "Gives insight into the mindset and motivations of core developers building competitive open-source models. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "deepseek",
+    "open-source",
+    "ai-ethics"
+   ],
+   "topic": "AI models",
+   "score": 0.7303,
+   "published": "2026-12-28T19:51:59+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=51093131"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "252875d15aab",
+   "title": "Geoffrey Hinton calls to ban open weights",
+   "hook": "Nobel laureate Geoffrey Hinton wants big AI companies to test models thoroughly and ban open-weight releases.",
+   "what": "Geoffrey Hinton warned that AI could face a major disaster by 2027 and compared model weights to dangerous nuclear materials.",
+   "how": [
+    "Force big AI companies to test models thoroughly before release",
+    "Ban open-weight models to keep powerful learned numbers hard to get",
+    "Require proof that new systems are safe before release"
+   ],
+   "why": "If bans on open-weight models take hold, your access to local open-source models for pharma pipelines could disappear. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "open-weights",
+    "regulation",
+    "security"
+   ],
+   "topic": "AI models",
+   "score": 0.705,
+   "published": "2026-12-28T16:47:41+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=51090253"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "a47400f60751",
+   "title": "Developer sentiment shift for Anthropic",
+   "hook": "Developer pushback against Anthropic grows after a silent desktop app data check.",
+   "what": "An internal test called Umber Finch in Claude Desktop collected device identifiers and antivirus status without reading user chats.",
+   "how": [
+    "Anthropic ran a test on under ten percent of desktop accounts to catch account farms",
+    "The check gathered device identifiers and VPN status on Windows machines",
+    "The data collection sparked developer backlash and high-ranking Hacker News posts"
+   ],
+   "why": "Highlights potential trust risks when deploying desktop AI tools in enterprise pharma environments. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "anthropic",
+    "security"
+   ],
+   "topic": "AI models",
+   "score": 0.653,
+   "published": "2026-12-29T06:27:20+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/ainews-declaude/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "d96550efe798",
+   "title": "Codar-DNA-Bench evaluates DNA language models",
+   "hook": "DNA language models struggle to accurately locate gene copies and find specific base differences compared to specialized tools.",
+   "what": "A benchmark of 555 tests evaluating whether DNA language models handle repetitive human genome regions, copy localization, and variant differences.",
+   "how": [
+    "Tested six DNA models on paralogs, copy boundaries, rearrangements, and tandem repeats.",
+    "DNA language models scored 9.41 to 42.42 out of 100, while task-specific algorithms reached 82.52.",
+    "Pretrained models recognized related sequences but missed boundary locations and exact base differences."
+   ],
+   "why": "DNA language models cannot yet reliably replace specialized algorithms for locating gene copies or calling variants in repetitive DNA. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "genomics",
+    "benchmarks",
+    "dna"
+   ],
+   "topic": "LLM evaluation",
+   "score": 0.6308,
+   "published": "2026-12-27T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.44391"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.44391"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "bf31382df968",
+   "title": "LLaDA3.0-Live full-duplex speech model",
+   "hook": "An open-source speech model listens, speaks, and triggers background agents simultaneously without waiting for conversational turns.",
+   "what": "LLaDA3.0-Live is an open-source, full-duplex speech-to-speech model. It lets voice assistants converse in real time, manage interruptions, and run background tasks like search without stopping the dialogue.",
+   "how": [
+    "A 7.9-billion parameter language model uses self-speculative decoding to quickly decide responses and actions",
+    "A streaming audio decoder outputs expressive speech with roughly 10-millisecond first-frame latency",
+    "Dialogue is separated from background tool execution along a unified timeline to handle interruptions"
+   ],
+   "why": "Provides an open-source path to build real-time voice assistants that trigger background tools during conversations. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "speech",
+    "agents",
+    "llm"
+   ],
+   "topic": "Data engineering",
+   "score": 0.6253,
+   "published": "2026-12-27T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.44721"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.44721"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "569fba39973e",
+   "title": "AgentBounds: Independent Evidence for Agent Guardrails",
+   "hook": "Letting AI agents choose the evidence used to check their own tool permissions lets unauthorized actions slip through.",
+   "what": "AgentBounds is an LLM-free guard system that stops agents from taking out-of-scope actions by gathering authorization evidence independently instead of relying on agent-selected context.",
+   "how": [
+    "Independently acquires authorization evidence instead of letting the agent choose what the monitor inspects",
+    "Uses task-conditioned authorization and uncertainty-aware enforcement logic to verify tool calls",
+    "Runs without an LLM to block unauthorized operations like sensitive refund calls"
+   ],
+   "why": "When building agents with sensitive tool access, monitoring tool calls using agent-provided context creates blind spots. Independent evidence collection closes this enforcement gap. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "security",
+    "guardrails"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5923,
+   "published": "2026-12-28T18:23:32+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.45306v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "03a4a0729d6c",
+   "title": "dsh-purge for DeepSeek Harness",
+   "hook": "A plugin that checks and removes six types of prompt policy rules in DeepSeek Harness.",
+   "what": "A command-line tool and plugin for DeepSeek Harness that strips out restrictive guardrails like refusals, disclaimers, and safety boilerplate.",
+   "how": [
+    "Runs locally using Python to check status or apply prompt purges",
+    "Removes six categories including refusal preambles and hedging phrases",
+    "Generates JSON audit reports and supports one-click rollbacks"
+   ],
+   "why": "Relevant if you use DeepSeek Harness locally for red-teaming or prompt management. It only modifies local JSON state files and does not make network calls. Skip if you do not use this framework.",
+   "label": "skip",
+   "type": "Tool",
+   "tags": [
+    "deepseek",
+    "prompts",
+    "red-teaming"
+   ],
+   "topic": "AI models",
+   "score": 0.7852,
+   "published": "2026-12-29T09:56:21+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/binkljinokef/dsh-purge"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "02098b1a61cb",
+   "title": "Claude Desktop fraud test removed",
+   "hook": "Anthropic ended a fraud prevention test in Claude Desktop and deleted all collected data.",
+   "what": "A temporary test that collected device identifiers, hardware specs, and network settings from personal accounts to curb account abuse.",
+   "how": [
+    "The test ran on under 10 percent of Free, Pro, Max, and Ultra accounts in December",
+    "It never ran on Team, Enterprise, or API accounts",
+    "Users should update Claude Desktop to remove the inactive test code"
+   ],
+   "why": "Relevant if you use personal Claude accounts on work or lab machines, though enterprise data was untouched. Skip for enterprise pipelines.",
+   "label": "skip",
+   "type": "News",
+   "tags": [
+    "claude",
+    "security",
+    "privacy"
+   ],
+   "topic": "AI models",
+   "score": 0.7401,
+   "published": "2026-12-29T01:18:53+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=51097445"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "3ad004f6b914",
+   "title": "Reelvolve: Self-evolving code-video agents",
+   "hook": "A framework that lets code-guided video agents experiment and evolve how they control video foundation models.",
+   "what": "Reelvolve is a framework for code-video agents to recursively improve how 3D code guides video models through self-directed experiments.",
+   "how": [
+    "Runs experiments to balance code control against video foundation model generation",
+    "Revises behavioral instructions, tools, and workflows based on experimental evidence",
+    "Preserves validated production programs and learned insights using dual inheritance"
+   ],
+   "why": "Generating video from 3D proxy code is outside standard pharma analytics and tabular ML pipelines. Skip.",
+   "label": "skip",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "video generation"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5932,
+   "published": "2026-12-28T18:59:43+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.45391v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "fac814d7de66",
+   "title": "AI media and entertainment in 2026",
+   "hook": "Generative media became a massive commercial entertainment business across music, microdramas, and Hollywood.",
+   "what": "A review of how AI-generated music, video, and image models scaled into commercial entertainment products and platform features in 2026.",
+   "how": [
+    "Streaming platforms added AI detection, filters, and transparency tags for generated tracks",
+    "Paid microdrama apps saw AI-generated titles dominate most-watched charts by Q3",
+    "Hollywood acquired production startups to build custom video models trained on film footage"
+   ],
+   "why": "Highlights how video and audio model capabilities are scaling in production pipelines. Skip for core pharma analytics, unless studying generative media trends.",
+   "label": "skip",
+   "type": "News",
+   "tags": [
+    "generativemedia",
+    "video",
+    "audio"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.4394,
+   "published": "2026-12-28T15:00:00+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/ai-media-2026/"
+    }
+   ],
+   "model": "gemini"
+  }
+ ]
+}
