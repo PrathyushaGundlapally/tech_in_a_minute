@@ -427,7 +427,22 @@
 "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore": "2026-12-29",
 "https://arxiv.org/abs/2612.45280": "2026-12-29",
 "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock": "2026-12-29",
-"https://latent.space/p/ai-media-2026": "2026-12-29"
+"https://latent.space/p/ai-media-2026": "2026-12-29",
+"https://github.com/andrew-babo/gflow4ai": "2026-12-30",
+"https://github.com/AgentlyLabs/OpenFactory": "2026-12-30",
+"https://arxiv.org/abs/2612.47147": "2026-12-30",
+"https://theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner": "2026-12-30",
+"https://twitter.com/GeorgeLubaretsi/status/2138044288638337072": "2026-12-30",
+"https://twitter.com/dennisivy11/status/2137618379943084101": "2026-12-30",
+"https://github.com/simeronAI/marlin": "2026-12-30",
+"https://arxiv.org/abs/2612.46746": "2026-12-30",
+"https://arxiv.org/abs/2612.43893": "2026-12-30",
+"https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective": "2026-12-30",
+"https://arxiv.org/abs/2612.47157": "2026-12-30",
+"https://arxiv.org/abs/2612.47153": "2026-12-30",
+"https://arxiv.org/abs/2612.47105": "2026-12-30",
+"https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room": "2026-12-30",
+"https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore": "2026-12-30"
 },
 "titles": [
 [
@@ -2085,6 +2100,66 @@
 [
 "AI Media in 2026: The Rise of AI Entertainment and Interactive Worlds",
 "2026-12-29"
+],
+[
+"andrew-babo/gflow4ai: GFlow for AI Agents \u2014 a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+"2026-12-30"
+],
+[
+"AgentlyLabs/OpenFactory: The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and",
+"2026-12-30"
+],
+[
+"PixelWorld: Physically Consistent Video Generation with Pixel Programming",
+"2026-12-30"
+],
+[
+"Anthropic removes Claude feature that silently scanned your devices",
+"2026-12-30"
+],
+[
+"Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+"2026-12-30"
+],
+[
+"I'm starting to feel like I need a lawyer present when talking to Claude",
+"2026-12-30"
+],
+[
+"Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+"2026-12-30"
+],
+[
+"LossSlice: Decoupling Context Access from Token Updates in Shared-KV Transformers",
+"2026-12-30"
+],
+[
+"HyperCLOVA X OMNI: Orchestrating Helpful and Reliable Agents for Real-World Services",
+"2026-12-30"
+],
+[
+"Datasette video advent calendar retrospective",
+"2026-12-30"
+],
+[
+"Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+"2026-12-30"
+],
+[
+"Trojan Workers in Decentralized LLM Inference",
+"2026-12-30"
+],
+[
+"EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
+"2026-12-30"
+],
+[
+"Reuse Layer: What compounds when AI engineers leave the room",
+"2026-12-30"
+],
+[
+"No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+"2026-12-30"
 ]
 ]
 }
