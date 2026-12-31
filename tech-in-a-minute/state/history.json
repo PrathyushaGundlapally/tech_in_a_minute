@@ -442,7 +442,22 @@
 "https://arxiv.org/abs/2612.47153": "2026-12-30",
 "https://arxiv.org/abs/2612.47105": "2026-12-30",
 "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room": "2026-12-30",
-"https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore": "2026-12-30"
+"https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore": "2026-12-30",
+"https://github.com/DeadInternetStudios/wet-pixels": "2026-12-31",
+"https://github.com/AliSharjeell/BUADive": "2026-12-31",
+"https://arxiv.org/abs/2612.48994": "2026-12-31",
+"https://arxiv.org/abs/2612.48633": "2026-12-31",
+"https://arxiv.org/abs/2612.48821": "2026-12-31",
+"https://imgur.com/a/3YQon9a": "2026-12-31",
+"https://github.com/xraymemory/shrooms.md": "2026-12-31",
+"https://declauding.org": "2026-12-31",
+"https://hallattorneys.com/dockets/anthropic": "2026-12-31",
+"https://arxiv.org/abs/2612.48151": "2026-12-31",
+"https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo": "2026-12-31",
+"https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure": "2026-12-31",
+"https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026": "2026-12-31",
+"https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore": "2026-12-31",
+"https://arxiv.org/abs/2612.49102": "2026-12-31"
 },
 "titles": [
 [
@@ -2160,6 +2175,66 @@
 [
 "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
 "2026-12-30"
+],
+[
+"DeadInternetStudios/wet-pixels: Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.",
+"2026-12-31"
+],
+[
+"AliSharjeell/BUADive: Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+"2026-12-31"
+],
+[
+"Omni Agents' Last Exam",
+"2026-12-31"
+],
+[
+"Youtu-VL-GUI: A Compact GUI-Only Agent Toward High-Performance Computer Use",
+"2026-12-31"
+],
+[
+"SkyCUA: Towards Real-Time Computer-Use Agents",
+"2026-12-31"
+],
+[
+"Claude 5.6 now bans genealogical research?",
+"2026-12-31"
+],
+[
+"Shrooms.md \u2013 recreational drugs for your agent",
+"2026-12-31"
+],
+[
+"Request Your Claude Data",
+"2026-12-31"
+],
+[
+"Anthropic Claude Desktop Privacy Class Action Complaint",
+"2026-12-31"
+],
+[
+"Multi-Turn FlowBalance: Outcome-Grounded Self-Improvement for Interactive Agents",
+"2026-12-31"
+],
+[
+"[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+"2026-12-31"
+],
+[
+"How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+"2026-12-31"
+],
+[
+"Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+"2026-12-31"
+],
+[
+"How Senpex built a logistics MCP server on Amazon Bedrock AgentCore",
+"2026-12-31"
+],
+[
+"Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
+"2026-12-31"
 ]
 ]
 }

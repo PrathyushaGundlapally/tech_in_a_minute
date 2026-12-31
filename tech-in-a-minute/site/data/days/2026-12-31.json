@@ -1,0 +1,476 @@
+{
+ "date": "2026-12-31",
+ "generated_at": "2026-12-31T09:49:44+00:00",
+ "cards": [
+  {
+   "id": "58bff79232dc",
+   "title": "Logistics MCP server on Amazon Bedrock",
+   "hook": "Dispatchers query delivery data in plain language using an MCP server built on Amazon Bedrock AgentCore.",
+   "what": "A Model Context Protocol server that lets logistics staff query an Amazon Redshift data warehouse using natural language instead of SQL.",
+   "how": [
+    "Dispatchers send plain language questions from an MCP-compatible client like Anthropic Claude",
+    "An Amazon Bedrock knowledge base turns the question into SQL and queries Redshift",
+    "AgentCore runtime handles managed hosting, Auth0 identity, and CloudWatch logs"
+   ],
+   "why": "Replaces manual SQL bottlenecks with self-serve operational intelligence for data teams supporting dispatchers. Act now if building agents on AWS.",
+   "label": "act now",
+   "type": "Tool",
+   "tags": [
+    "mcp",
+    "agents",
+    "aws"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5942,
+   "published": "2026-12-30T19:26:23+00:00",
+   "sources": [
+    {
+     "name": "AWS ML",
+     "url": "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "ed9446347bd7",
+   "title": "BUA Dive computer use agent",
+   "hook": "An ultra fast desktop automation agent built in Rust that lets you speak while it works.",
+   "what": "A free computer use agent for Windows, macOS, and Linux that connects to existing AI subscriptions and CLI tools.",
+   "how": [
+    "Connects to your existing AI subscriptions like ChatGPT via Codex, Claude Code, and others without extra fees",
+    "Allows you to speak commands and change your mind mid-task while seeing every move",
+    "Runs local speech recognition and desktop shortcuts directly on your machine"
+   ],
+   "why": "Relevant if you build local automation or test desktop workflows with AI agents. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "ai-agent",
+    "desktop-automation",
+    "rust"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7895,
+   "published": "2026-12-31T09:47:12+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/AliSharjeell/BUADive"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "0c3ae95cefd1",
+   "title": "Omni Agents' Last Exam",
+   "hook": "A new benchmark tests if AI agents can complete complex professional audio and video workflows.",
+   "what": "OmniALE is a benchmark of 88 long-horizon tasks across 8 domains needing both sound and vision.",
+   "how": [
+    "Agents run in a GPU environment with professional media software and 24 local specialist models",
+    "Host-side verifiers grade deliverables using integrity checks, re-rendering, and metrics",
+    "Top frontier models average low scores, with perception and understanding as leading errors"
+   ],
+   "why": "Relevant if you build agents for complex media or multimodal workflows. Shows current agent limits on long tasks. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "multimodal",
+    "benchmark"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7827,
+   "published": "2026-12-29T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.48994"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.48994"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "892ce15d2b6f",
+   "title": "Youtu-VL-GUI",
+   "hook": "A compact open model operates macOS, Windows, and Ubuntu using only screenshots, a mouse, and a keyboard.",
+   "what": "An open GUI-only computer-use agent that interacts with desktop operating systems through visual interfaces rather than shells or application APIs.",
+   "how": [
+    "Supervised fine-tuning on verified demonstrations, moving from short to long contexts",
+    "Training on live desktops using reinforcement learning with prefix trees for credit assignment",
+    "A single interaction harness for data collection, training, and evaluation"
+   ],
+   "why": "Relevant if you build desktop agents that need to share a screen with human users and use standard software interfaces. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "desktop",
+    "gui"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7807,
+   "published": "2026-12-29T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.48633"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.48633"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.48633v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "0ec21f968fb7",
+   "title": "SkyCUA dual-speed computer agents",
+   "hook": "A dual-speed framework predicts actions directly without generating a reasoning trace before every click.",
+   "what": "An approach for vision-language models to map screenshots to actions faster by eliminating pre-action rationales on routine steps.",
+   "how": [
+    "A fast policy predicts clicks in one forward pass using thinking slots",
+    "A slow teacher's hidden state is distilled into the fast action slot",
+    "Difficult steps route to a frozen model for a short plan"
+   ],
+   "why": "Relevant if you build UI automation agents that hit latency bottlenecks from chain-of-thought generation. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "vision-language",
+    "latency"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7756,
+   "published": "2026-12-29T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.48821"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.48821"
+    },
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.48821v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "0202f7295877",
+   "title": "Claude 5.6 blocks genealogical research",
+   "hook": "New safety guardrails in Claude 5.6 now block genealogical research and ancestry investigations.",
+   "what": "A user reports that updated safety filters prevent using the AI to investigate parental lineage and family health traits.",
+   "how": [
+    "New safeguards flag and block genealogical research workflows",
+    "Users lose the ability to investigate ancestry and lineage"
+   ],
+   "why": "Impacts workflows involving family lineage or health traits. Watch if your agents touch genealogy data.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "safety",
+    "lineage"
+   ],
+   "topic": "AI models",
+   "score": 0.735,
+   "published": "2026-12-30T19:13:52+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://imgur.com/a/3YQon9a"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=51122825"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "d4e6b146874f",
+   "title": "Claude Desktop Privacy Class Action",
+   "hook": "A privacy class action complaint was filed against Anthropic regarding the Claude Desktop app.",
+   "what": "A class action lawsuit titled Boswell v. Anthropic was filed in the Northern District of California.",
+   "how": [
+    "The complaint contains allegations only with no findings made",
+    "No class has been certified yet in this legal filing"
+   ],
+   "why": "Relevant for compliance and engineering teams evaluating desktop AI tools in enterprise settings. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "privacy",
+    "compliance",
+    "legal"
+   ],
+   "topic": "AI models",
+   "score": 0.7121,
+   "published": "2026-12-31T05:56:02+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://www.hallattorneys.com/dockets/anthropic"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=51129158"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "7d99acffd7ed",
+   "title": "Multi-Turn FlowBalance",
+   "hook": "Agents learn from their own complete interaction episodes to improve multi-turn reasoning and execution.",
+   "what": "Methods for outcome-grounded self-improvement that score policy actions against a frozen reference using complete episodes.",
+   "how": [
+    "Score only policy actions against a frozen reference and construct targets from complete episodes",
+    "Carry targets into training segments using fixed group offsets and action-token weights",
+    "Use terminal outcomes alone in FlowRL, while FlowBalance adds fixed guidance during updates"
+   ],
+   "why": "Improves task success for interactive agents over group relative policy optimization in ALFWorld and AppWorld settings. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "reinforcement learning"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6822,
+   "published": "2026-12-29T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.48151"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.48151"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "e0dbd7b60689",
+   "title": "Anthropic privacy and ZDR changes",
+   "hook": "Anthropic revoked broad zero-data-retention guarantees on Opus 5.6, driving enterprise migration to other models.",
+   "what": "Recent desktop builds of Claude added device fingerprinting systems that transmit multiple parameters to servers. Opus 5.6 zero-data-retention was rolled back.",
+   "how": [
+    "Direct API accounts return errors and Google Cloud blocks access without individual exceptions",
+    "Prompts face 30-day logging, extending up to two years for safety-flagged queries",
+    "Some enterprise platforms now block models lacking zero-data-retention entirely"
+   ],
+   "why": "Changes data governance and compliance rules for pharma workloads using Claude. Review your enterprise agreements immediately. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "privacy",
+    "governance",
+    "enterprise"
+   ],
+   "topic": "AI models",
+   "score": 0.6535,
+   "published": "2026-12-31T06:33:49+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "24f592463e8d",
+   "title": "AI agents for insurance appeals",
+   "hook": "Commure's AI agents now write and send seventy percent of insurance appeals.",
+   "what": "AI agents handle administrative tasks in healthcare billing, such as drafting insurance appeals and making phone calls to insurance companies.",
+   "how": [
+    "Agents draft and send appeals to insurers",
+    "Some insurer contracts explicitly ban bots from calling",
+    "More money may be made getting claims right initially"
+   ],
+   "why": "Highlights how AI agents are deployed in complex healthcare billing workflows. Watch how agent usage evolves given insurer contract bans on bots.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "agents",
+    "healthcare",
+    "automation"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.6395,
+   "published": "2026-12-30T22:45:31+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "edee93f30c08",
+   "title": "GitHub's top 2026 posts on coding agents",
+   "hook": "Top 2026 posts cover multi-agent coding workflows, shared agent memory, and Git scale.",
+   "what": "A year-in-review of how developers built tools using coding agents, automated tasks, and managed Git repositories.",
+   "how": [
+    "Use the GitHub Copilot SDK to give custom apps a planning and editing agent",
+    "Run coding agents inside GitHub Actions via Agentic Workflows for recurring repo jobs",
+    "Explore multi-model workflows where different models handle planning, reasoning, or code review"
+   ],
+   "why": "Relevant if you build apps with embedded agents or manage multi-agent git workflows on Databricks or internal platforms. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "agents",
+    "github",
+    "git"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.619,
+   "published": "2026-12-30T16:00:00+00:00",
+   "sources": [
+    {
+     "name": "GitHub Blog AI",
+     "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "da05b126b9c8",
+   "title": "Latent communication in multi-agent LLMs",
+   "hook": "Reading peer answers brings multi-agent hidden states closer by sharing more linear directions.",
+   "what": "A study on how reading shared answers reshapes hidden states in same-model agents on math datasets, and why private labels fail.",
+   "how": [
+    "Compare final-layer states by dispersion and variance outside shared linear subspaces",
+    "Test agents reading their own history, one shared answer, or all three",
+    "Evaluate sparse-dictionary features labeled private across initializations and thresholds"
+   ],
+   "why": "Clarifies how multi-agent context sharing alters internal representations and warns that private labels do not guarantee agent-specific data. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "llms",
+    "interpretability"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5932,
+   "published": "2026-12-30T18:47:00+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.49102v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "073bf38c5572",
+   "title": "Wet Pixels agent skill",
+   "hook": "Point your coding agent to this repo to add pixel art and real-time lighting capabilities.",
+   "what": "A Python toolkit and AI agent skill for game engines that handles pixel art generation, sprite sheets, and real-time 3D lighting in Godot.",
+   "how": [
+    "Point your agent to the repository and install the skill",
+    "Use chat commands like pixel to generate sprite sheets or fix animations",
+    "Call the Python toolkit locally to process art packs and export frames"
+   ],
+   "why": "Relevant if you build game prototypes with AI agents, but largely outside standard pharma data science workflows. Skip.",
+   "label": "skip",
+   "type": "Tool",
+   "tags": [
+    "ai-agents",
+    "python",
+    "tooling"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.8084,
+   "published": "2026-12-31T09:47:12+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/DeadInternetStudios/wet-pixels"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "6396aec831b3",
+   "title": "Shrooms.md for AI agents",
+   "hook": "Give your stuck agent a dose of random context to stimulate new ideas and break loops.",
+   "what": "A skill that feeds unrelated documents, like tax law or bird calls, into your agent's context window to spark creativity.",
+   "how": [
+    "Clone the repository into your skills directory",
+    "Run the command to dose your agent with a common, light, or heroic amount",
+    "The agent ingests a mixture to recontextualize its current task"
+   ],
+   "why": "Might help when building creative agents on Databricks that get stuck in loops, but it is entirely a joke concept. Skip.",
+   "label": "skip",
+   "type": "Buzzword",
+   "tags": [
+    "agents",
+    "creativity"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7236,
+   "published": "2026-12-30T16:34:35+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/xraymemory/shrooms.md"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=51120843"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "c9994b9250a6",
+   "title": "Request your Claude data",
+   "hook": "You can request your Claude data and ask to preserve any test records.",
+   "what": "A way for users to request their data from Anthropic by emailing privacy at anthropic.com.",
+   "how": [
+    "Email privacy at anthropic.com from your account address",
+    "State your residence in the email",
+    "Ask for confirmation and preservation of any test records"
+   ],
+   "why": "Relevant if you need to audit or manage data privacy for enterprise accounts. Skip for daily model training workflows.",
+   "label": "skip",
+   "type": "News",
+   "tags": [
+    "privacy",
+    "anthropic",
+    "governance"
+   ],
+   "topic": "AI models",
+   "score": 0.7198,
+   "published": "2026-12-31T04:22:03+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://declauding.org/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=51128612"
+    }
+   ],
+   "model": "gemini"
+  }
+ ]
+}
