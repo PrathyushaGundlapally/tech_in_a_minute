@@ -457,7 +457,21 @@
 "https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure": "2026-12-31",
 "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026": "2026-12-31",
 "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore": "2026-12-31",
-"https://arxiv.org/abs/2612.49102": "2026-12-31"
+"https://arxiv.org/abs/2612.49102": "2026-12-31",
+"https://github.com/colombo-77/Trapman": "2027-01-01",
+"https://github.com/anomalyco/bleed": "2027-01-01",
+"https://github.com/DavidBellamy/claude-sift-beacon-evidence": "2027-01-01",
+"https://simonwillison.net/2026/Dec/31/grok-5-river-1": "2027-01-01",
+"https://river.ai/river-1-base": "2027-01-01",
+"https://news.ycombinator.com/item?id=51139409": "2027-01-01",
+"https://news.ycombinator.com/item?id=51140488": "2027-01-01",
+"https://latent.space/p/ainews-grok-5": "2027-01-01",
+"https://arxiv.org/abs/2612.51184": "2027-01-01",
+"https://arxiv.org/abs/2612.51117": "2027-01-01",
+"https://arxiv.org/abs/2612.51095": "2027-01-01",
+"https://arxiv.org/abs/2612.51192": "2027-01-01",
+"https://latent.space/p/2026-recap": "2027-01-01",
+"https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters": "2027-01-01"
 },
 "titles": [
 [
@@ -2235,6 +2249,62 @@
 [
 "Understanding Hidden-State Structure for Latent Communication in Multi-Agent LLMs",
 "2026-12-31"
+],
+[
+"colombo-77/Trapman: Endless honeypot maze for AI attack agents",
+"2027-01-01"
+],
+[
+"anomalyco/bleed: A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
+"2027-01-01"
+],
+[
+"Claude Sift Beacon Evidence",
+"2027-01-01"
+],
+[
+"Grok 5 and River-1-Base",
+"2027-01-01"
+],
+[
+"River-1-Base: 2.66T-parameter open-weight model",
+"2027-01-01"
+],
+[
+"Ask HN: Good alternatives to Claude?",
+"2027-01-01"
+],
+[
+"Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+"2027-01-01"
+],
+[
+"[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+"2027-01-01"
+],
+[
+"Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior",
+"2027-01-01"
+],
+[
+"Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning",
+"2027-01-01"
+],
+[
+"Generalization Under Imperfect Geometry: An Empirical Study of LLM-Based Robot Coding Agents",
+"2027-01-01"
+],
+[
+"DreamOne: Video-Only Dreaming Enables Self-Improving Unified World-Action Models",
+"2027-01-01"
+],
+[
+"Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+"2027-01-01"
+],
+[
+"Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+"2027-01-01"
 ]
 ]
 }

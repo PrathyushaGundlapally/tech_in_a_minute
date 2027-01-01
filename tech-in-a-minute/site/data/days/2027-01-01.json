@@ -1,0 +1,429 @@
+{
+ "date": "2027-01-01",
+ "generated_at": "2027-01-01T10:10:58+00:00",
+ "cards": [
+  {
+   "id": "d7759425874d",
+   "title": "SageMaker inference recommendations for HyperPod",
+   "hook": "Automated LLM load testing and tuning now runs directly on your Amazon SageMaker HyperPod clusters.",
+   "what": "A feature that finds the best way to serve a large language model on your own cluster by testing settings against your traffic.",
+   "how": [
+    "You provide your model, traffic shape, and goal for throughput, latency, or cost",
+    "The job temporarily adds a node to your cluster to benchmark candidate settings",
+    "It outputs ranked, deployment-ready Kubernetes manifests to Amazon S3"
+   ],
+   "why": "Removes manual trial and error when tuning LLM serving parameters on Databricks or Kubernetes. Act now if you manage LLM serving on HyperPod.",
+   "label": "act now",
+   "type": "Tool",
+   "tags": [
+    "inference",
+    "llm",
+    "kubernetes"
+   ],
+   "topic": "AI models",
+   "score": 0.5181,
+   "published": "2026-12-30T23:30:18+00:00",
+   "sources": [
+    {
+     "name": "AWS ML",
+     "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "abf09fdc6044",
+   "title": "Trapman honeypot maze",
+   "hook": "An endless fake network traps AI attack agents by leaking clues that lead nowhere.",
+   "what": "A deterministic, low-interaction honeynet that wastes an automated agent's time and tokens by providing endless simulated services of an invented freight company.",
+   "how": [
+    "Services leak small tokens, addresses, and handover notes that always open one more service",
+    "Everything is computed from a secret and never stored, using Node.js with no dependencies",
+    "Files, vaults, and networks are completely simulated with no real system or shell behind them"
+   ],
+   "why": "Relevant if you test agent security against prompt injection or autonomous scraping. Watch.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "security",
+    "agents",
+    "honeypot"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7936,
+   "published": "2027-01-01T10:06:45+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/colombo-77/Trapman"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "f1c446d32d64",
+   "title": "Bleed browser design tool",
+   "hook": "A browser design tool with built-in MCP support so AI agents can edit layouts alongside people.",
+   "what": "A free browser-based design tool supporting layout, photo editing, live shaders, and code on a single canvas without accounts.",
+   "how": [
+    "Connect AI agents via MCP to let them call document tools and project commands",
+    "Set agent access limits like read, comment, or edit for a fixed time window",
+    "Undo an entire agent turn with a single click in the editor"
+   ],
+   "why": "Demonstrates how multimodal tools expose complete MCP toolsets for agents. Watch if you build interactive agent workflows.",
+   "label": "watch",
+   "type": "Tool",
+   "tags": [
+    "mcp",
+    "agents",
+    "design"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.7896,
+   "published": "2027-01-01T10:06:45+00:00",
+   "sources": [
+    {
+     "name": "GitHub",
+     "url": "https://github.com/anomalyco/bleed"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "30ad3e9051d1",
+   "title": "Claude Desktop telemetry reveals data leakage",
+   "hook": "Raw cache files show Claude Desktop sent private chat titles and device fingerprints to a fraud tracker.",
+   "what": "Evidence from macOS Claude Desktop cache files demonstrates that a third-party fraud tracker received plaintext conversation titles, account UUIDs, and hardware fingerprints.",
+   "how": [
+    "Anthropic uses a third-party tracker called Sift Science for fraud and abuse detection",
+    "A default beacon sent plaintext chat titles, account IDs, and roughly 75 browser fingerprint parameters",
+    "Users can inspect their own local macOS cache files to verify outbound beacon data"
+   ],
+   "why": "Highlights privacy risks when passing sensitive clinical queries or patient data through desktop AI tools. Watch how platform telemetry is handled.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "privacy",
+    "security",
+    "telemetry"
+   ],
+   "topic": "AI models",
+   "score": 0.7791,
+   "published": "2026-12-31T08:50:46+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=51130170"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=51134890"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "8b75178096b7",
+   "title": "Grok 5 and River-1-Base",
+   "hook": "Two new frontier models dropped, sharing rare details on training compute and infrastructure.",
+   "what": "Announcements for Grok 5, a 1.8 trillion parameter proprietary looped transformer, and River-1-Base, a 2.66 trillion parameter open-weight model.",
+   "how": [
+    "Grok 5 was trained on 100 trillion tokens using 220,000 NVIDIA GPUs in 11 days",
+    "River-1-Base is a mixture-of-experts model with 52.8B active parameters and 1M context",
+    "River-1-Base was built by a team of four in about 60 days on GB300 GPUs"
+   ],
+   "why": "Provides rare hardware and training transparency for massive models. Skip for daily analytics work unless you study giant cluster scaling. Watch.",
+   "label": "watch",
+   "type": "Release",
+   "tags": [
+    "llms",
+    "training-data",
+    "grok"
+   ],
+   "topic": "AI models",
+   "score": 0.7388,
+   "published": "2026-12-31T23:33:36+00:00",
+   "sources": [
+    {
+     "name": "Simon Willison",
+     "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=51140320"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "90f724a692a3",
+   "title": "River-1-Base",
+   "hook": "A massive 2.66-trillion-parameter open-weight model runs with extreme sparsity to cut training costs.",
+   "what": "A 2.66-trillion-parameter open-weight foundation model featuring 50 times sparsity and a native one-million-token context window.",
+   "how": [
+    "Routes across 1,536 fine-grained experts with only 16 active parameters per token",
+    "Sustains 57 percent model floating-point efficiency across 2,304 NVIDIA GB300 GPUs",
+    "Trained on 15.42 trillion tokens in roughly 60 days by a 4-person team"
+   ],
+   "why": "Offers an efficient open-weight foundation model for internal pharma deployments without relying solely on proprietary APIs. Watch.",
+   "label": "watch",
+   "type": "Release",
+   "tags": [
+    "foundation-models",
+    "moe",
+    "open-weight"
+   ],
+   "topic": "AI models",
+   "score": 0.7364,
+   "published": "2026-12-31T18:35:42+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://river.ai/river-1-base"
+    },
+    {
+     "name": "HN discussion",
+     "url": "https://news.ycombinator.com/item?id=51136885"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "a9aeabbf6af6",
+   "title": "Alternatives to Claude",
+   "hook": "Engineers are looking for alternatives to Opus 5.5 due to safety changes, unannounced edits, and privacy breaches.",
+   "what": "A discussion on Hacker News exploring alternative AI models like Astra, Neon, and Grok 5 to replace Claude.",
+   "how": [
+    "Users report Opus 5.5 makes unannounced changes under the guise of safety or improvement",
+    "Astra is viewed as okay but not matching previous performance",
+    "Neon and Grok 5 are discussed as potential alternatives"
+   ],
+   "why": "Relevant if you rely on specific models for your GenAI pipelines and need to evaluate fallback options. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "llm",
+    "models"
+   ],
+   "topic": "AI models",
+   "score": 0.7175,
+   "published": "2026-12-31T22:05:00+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51139409"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "289ee55cfadf",
+   "title": "Anthropic decisions and restrictions",
+   "hook": "Recent Anthropic choices, including stricter safety limits and an undisclosed test, sparked pushback.",
+   "what": "A summary of recent unpopular decisions by Anthropic that changed how some users view the company.",
+   "how": [
+    "An RL researcher posted controversial personal views on AI control and safety",
+    "An undisclosed test in Claude Desktop collected device data before being ended",
+    "Expanded safeguards on Claude Opus 5.6 blocked legitimate work and outside pretraining research"
+   ],
+   "why": "Directly impacts teams using Claude models for sensitive research or internal development due to heavier refusals. Watch.",
+   "label": "watch",
+   "type": "News",
+   "tags": [
+    "anthropic",
+    "safeguards",
+    "models"
+   ],
+   "topic": "AI models",
+   "score": 0.6873,
+   "published": "2026-12-31T23:58:38+00:00",
+   "sources": [
+    {
+     "name": "Hacker News",
+     "url": "https://news.ycombinator.com/item?id=51140488"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "44ad8013e6c9",
+   "title": "Grok 5 release",
+   "hook": "A massive architectural jump puts Grok 5 among the top tier of frontier models.",
+   "what": "A 1.8-trillion parameter looped foundation model from SpaceXSI with a 500K token context window and adjustable reasoning effort tiers.",
+   "how": [
+    "Uses a 1.8T looped foundation architecture with a larger 3.6T model currently in pre-training",
+    "Scores well on independent agentic, coding, and AI research benchmarks",
+    "Features standard and long-context pricing tiers with a 90 percent cache discount"
+   ],
+   "why": "Expands your options for high-context and agentic pharma analytics tasks, with unrestrictive positioning for AI research. Watch.",
+   "label": "watch",
+   "type": "Release",
+   "tags": [
+    "llm",
+    "architecture",
+    "pricing"
+   ],
+   "topic": "AI models",
+   "score": 0.6445,
+   "published": "2027-01-01T02:03:22+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/ainews-grok-5/"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "3d5549298cd0",
+   "title": "Silent Influence in LLMs",
+   "hook": "A single sentence about a past rating alters how an agent scores the exact same text.",
+   "what": "A study showing that minimal inter-agent context changes subsequent model behavior without appearing in the model's explanations.",
+   "how": [
+    "Researchers varied one sentence telling a scorer model it gave a prior low or high rating",
+    "Scorers assigned lower scores on ninety-four percent of matched tasks when given a low prior rating",
+    "Mechanistic analysis traced partial causal contributions to representations around layer twenty-four"
+   ],
+   "why": "Warns you that explanations in scalable oversight can hide interaction-driven biases. Important for agent evaluations. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "evaluation",
+    "llms"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5929,
+   "published": "2026-12-31T18:57:20+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.51184v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "6049c69b86ad",
+   "title": "State Tracking in Multimodal LLMs",
+   "hook": "Order of updates changes model confidence even when final accuracy is perfect.",
+   "what": "A study shows multimodal large language models violate final-state sufficiency, meaning their answer confidence depends on update order.",
+   "how": [
+    "Test matched histories that add graph edges in opposite orders",
+    "Measure the log-likelihood margin of the correct answer over other candidates",
+    "Use activation patching to trace order effects to final prompt token hidden states"
+   ],
+   "why": "Accuracy alone misses hidden biases in graph reasoning and state tracking tasks. Compare margins across orders when evaluating models. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "multimodal",
+    "reasoning",
+    "evaluation"
+   ],
+   "topic": "AI models",
+   "score": 0.5925,
+   "published": "2026-12-31T18:41:19+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.51117v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "543b89895e6b",
+   "title": "Robustness of robot coding agents",
+   "hook": "GPT-based robot coding agents can complete tasks even when target coordinates are missing or biased.",
+   "what": "An empirical study of how LLM-based robot-use agents handle unreliable spatial information and degraded visual inputs in simulated tasks.",
+   "how": [
+    "Agents approach targets using shorter, incremental movements to observe the gripper frequently",
+    "Visual feedback allows the agent to correct its trajectory dynamically",
+    "Models with higher clean success rates maintained better performance under translation bias"
+   ],
+   "why": "Informs how you build vision-based agents for physical or lab automation workflows under noisy sensor data. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "agents",
+    "robotics",
+    "robustness"
+   ],
+   "topic": "Agents & MCP",
+   "score": 0.5923,
+   "published": "2026-12-31T18:32:10+00:00",
+   "sources": [
+    {
+     "name": "arXiv",
+     "url": "https://arxiv.org/abs/2612.51095v1"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "cc7e8e18758b",
+   "title": "DreamOne for world-action models",
+   "hook": "Imagined video futures improve robot action predictions without needing physical execution or action labels.",
+   "what": "A test-time self-improvement framework for unified world-action models that uses video generation and understanding for self-rewarded video dreaming.",
+   "how": [
+    "Generates imagined future trajectories for unseen tasks",
+    "Uses video understanding to evaluate and select successful rollouts",
+    "Incorporates selected videos into test-time finetuning"
+   ],
+   "why": "Relevant if you build robotics or vision-action models needing generalization to unseen tasks without new action labels. Watch.",
+   "label": "watch",
+   "type": "Paper",
+   "tags": [
+    "robotics",
+    "world-action-models"
+   ],
+   "topic": "AI models",
+   "score": 0.586,
+   "published": "2026-12-30T19:00:00+00:00",
+   "sources": [
+    {
+     "name": "Hugging Face Papers",
+     "url": "https://arxiv.org/abs/2612.51192"
+    },
+    {
+     "name": "HF paper page",
+     "url": "https://huggingface.co/papers/2612.51192"
+    }
+   ],
+   "model": "gemini"
+  },
+  {
+   "id": "36bb13ccfdd5",
+   "title": "Latent Space 2026 recap",
+   "hook": "A review of podcast episodes covering AI engineering, models, and biology topics over the year.",
+   "what": "A year-in-review summary of the Latent Space podcast, covering episodes with guests like Sean Lie, Richard Socher, and Jeff Dean.",
+   "how": [
+    "Discussed top downloaded episodes featuring Marc Andreessen, OpenAI, and Anthropic studies",
+    "Highlighted popular essays such as How to Kill the Code Review",
+    "Reviewed biology and AI topics including AlphaFold and GPUs for biology"
+   ],
+   "why": "Highlights trending topics and popular reads in the AI community. Skip this card if you want technical implementation details.",
+   "label": "skip",
+   "type": "News",
+   "tags": [
+    "podcast",
+    "ai"
+   ],
+   "topic": "AI models",
+   "score": 0.5559,
+   "published": "2026-12-31T21:37:40+00:00",
+   "sources": [
+    {
+     "name": "Latent Space",
+     "url": "https://latent.space/p/2026-recap/"
+    }
+   ],
+   "model": "gemini"
+  }
+ ]
+}
