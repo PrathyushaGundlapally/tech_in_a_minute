@@ -471,7 +471,19 @@
 "https://arxiv.org/abs/2612.51095": "2027-01-01",
 "https://arxiv.org/abs/2612.51192": "2027-01-01",
 "https://latent.space/p/2026-recap": "2027-01-01",
-"https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters": "2027-01-01"
+"https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters": "2027-01-01",
+"https://simonwillison.net/2027/Jan/1/2026-in-llms": "2027-01-02",
+"https://github.com/SenmuuuuW/dsh-Grind": "2027-01-02",
+"https://github.com/yasirnoori/unslop-dashboard": "2027-01-02",
+"https://lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking": "2027-01-02",
+"https://news.ycombinator.com/item?id=51139671": "2027-01-02",
+"https://news.ycombinator.com/item?id=51145835": "2027-01-02",
+"https://github.com/openai/codex/issues/71902": "2027-01-02",
+"https://arxiv.org/abs/2612.51084": "2027-01-02",
+"https://arxiv.org/abs/2612.51079": "2027-01-02",
+"https://arxiv.org/abs/2612.51073": "2027-01-02",
+"https://simonwillison.net/2027/Jan/2/trivial": "2027-01-02",
+"https://simonwillison.net/2026/Dec/31/unkernel": "2027-01-02"
 },
 "titles": [
 [
@@ -2305,6 +2317,54 @@
 [
 "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
 "2027-01-01"
+],
+[
+"2026 in LLMs: The year of tools in a loop",
+"2027-01-02"
+],
+[
+"SenmuuuuW/dsh-Grind: DSH-Grind\uff1aDeepSeek Harness \u7684\u767d\u677f\u5bfc\u5e08\u3002\u6ca1\u61c2\u7684\u5730\u65b9\u5708\u4f4f\u5c31\u80fd\u95ee\uff0c\u542c\u5b8c\u6362\u4f60\u8bb2\u4e00\u904d\u3002",
+"2027-01-02"
+],
+[
+"yasirnoori/unslop-dashboard: A Claude skill that turns a vibecoded dashboard into one that looks designed.",
+"2027-01-02"
+],
+[
+"Newer Claude seems more willing to implement user tracking",
+"2027-01-02"
+],
+[
+"Tell HN: Opus 5.5 is aggressively checking licenses",
+"2027-01-02"
+],
+[
+"Tell HN: You can't ever change your Anthropic email",
+"2027-01-02"
+],
+[
+"Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+"2027-01-02"
+],
+[
+"Understanding the Principles and Techniques of Efficient LLM Inference",
+"2027-01-02"
+],
+[
+"When Does Scheduling Help? Rules, Fixed Periods and a Learning Agent for Delta-CRDT Synchronization on Battery-Constrained Replicas",
+"2027-01-02"
+],
+[
+"PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+"2027-01-02"
+],
+[
+"No more trivial problems",
+"2027-01-02"
+],
+[
+"unkernel",
+"2027-01-02"
 ]
 ]
 }
